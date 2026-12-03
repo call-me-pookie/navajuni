@@ -84,7 +84,7 @@ def panchang(d: dt.date) -> dict:
         day = d + dt.timedelta(days=k)
         s = sunrise(day)
         t, sign = tithi_no(s), int(lon(s, swe.SUN) // 30)
-        if t in (11, 26): out["coming_up"].append({"date": day.isoformat(), "name": tithi_name(t) + " (Ekadashi)"})
+        if t in (11, 26): out["coming_up"].append({"date": day.isoformat(), "name": tithi_name(t)})
         if t in (15, 30): out["coming_up"].append({"date": day.isoformat(), "name": tithi_name(t)})
         if sign != prev_sign: out["coming_up"].append({"date": day.isoformat(), "name": RASHI[sign] + " Sankranti"})
         prev_sign = sign
