@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T13:56:43Z",
+ "sections": [
+  {
+   "id": "packaging",
+   "title": "Advanced packaging",
+   "stories": [
+    {
+     "headline": "Cleaning tools for advanced packaging draw attention",
+     "summary": "Taiwan's Semtek is promoting its flux and FOUP cleaning technology for advanced packaging as it prepares to list on the Emerging Stock Board on December 1.",
+     "source": "Digitimes",
+     "url": "https://www.digitimes.com/news/a20261130PD232/packaging-revenue-capacity-demand-2026.html",
+     "why": "Residue cleaning between bonding and assembly steps is a yield lever as pitches shrink and packaging capacity expands."
+    },
+    {
+     "headline": "UCIe 4.0 aims to firm up chiplet connections",
+     "summary": "A SemiEngineering piece covers the building blocks of the UCIe 4.0 standard, which defines how chiplets talk to each other in AI and high-performance computing.",
+     "source": "SemiEngineering",
+     "url": "https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0",
+     "why": "A common die-to-die standard decides how mixed-vendor chiplets are sourced and which interconnect densities packaging must deliver."
+    }
+   ]
+  },
+  {
+   "id": "chips",
+   "title": "Semiconductor industry",
+   "stories": [
+    {
+     "headline": "Nvidia chief lobbies Congress on AI chips for China",
+     "summary": "Nvidia CEO Jensen Huang and the company's general counsel met lawmakers on Capitol Hill about AI chip sales reaching China.",
+     "source": "Wikipedia Current Events (citing wire reports)",
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2"
+    },
+    {
+     "headline": "Dutch PM criticizes proposed US limit on ASML exports",
+     "summary": "Netherlands Prime Minister Rob Jetten, speaking in Paris, objected to a proposed US law that could restrict ASML's chip equipment exports to China.",
+     "source": "Wikipedia Current Events (citing wire reports)",
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2"
+    }
+   ]
+  },
+  {
+   "id": "visa",
+   "title": "Immigration & visa",
+   "stories": [
+    {
+     "headline": "December Visa Bulletin holds steady, warns of retrogression",
+     "summary": "Cutoff dates barely moved from November, and the State Department warned they could slip back. USCIS will keep using the Dates for Filing chart for employment-based adjustment filings in December.",
+     "source": "National Law Review",
+     "url": "https://natlawreview.com/article/december-2026-visa-bulletin-dates-hold-steady-state-department-warns-retrogression"
+    },
+    {
+     "headline": "US lawmaker proposes cutting the H-1B cap",
+     "summary": "A US congressman has proposed lowering the annual H-1B limit of 85,000 and expanding H-2 visas. It is a proposal, not law.",
+     "source": "Business Standard",
+     "url": "https://business-standard.com/amp/immigration/h-1b-visa-cap-us-lawmaker-seeks-cut-from-85-000-expansion-of-h-2-visas-126120100250_1.html"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "US & world",
+   "stories": [
+    {
+     "headline": "Senate votes to force release of more Epstein files",
+     "summary": "The Senate unanimously approved a measure requiring release of more Jeffrey Epstein-related files. It now goes to President Trump to sign or not.",
+     "source": "Wikipedia Current Events (citing wire reports)",
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2"
+    },
+    {
+     "headline": "UAE quits group mediating Sudan war",
+     "summary": "The United Arab Emirates withdrew from a four-country group trying to broker an end to the war in Sudan, leaving the effort uncertain.",
+     "source": "Wikipedia Current Events (citing wire reports)",
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2"
+    },
+    {
+     "headline": "South Korea upholds Kim Keon Hee sentence",
+     "summary": "South Korea's Supreme Court upheld a five-year sentence for Kim Keon Hee, wife of ousted president Yoon Suk Yeol.",
+     "source": "Wikipedia Current Events (citing wire reports)",
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2"
+    },
+    {
+     "headline": "Russian strike on Kyiv kills at least ten",
+     "summary": "A Russian attack on Kyiv killed at least ten people and damaged the German embassy and the Kyiv Opera House, according to the current-events log.",
+     "source": "Wikipedia Current Events (citing wire reports)",
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2"
+    }
+   ]
+  },
+  {
+   "id": "india",
+   "title": "India: politics & policy",
+   "right": [
+    {
+     "headline": "Modi defends delimitation package in special session",
+     "summary": "Republic World's live coverage has PM Modi saying he never called anyone a traitor, as he answered Congress attacks over the DMK and NCP (SP) while the Rajya Sabha took up the Delimitation Bill.",
+     "source": "Republic World",
+     "url": "https://www.republicworld.com/india/special-parliament-session-live-rajya-sabha-takes-up-delimitation-bill-today-will-centre-secure-another-big-win-live-news-2026-12-02-142339"
+    },
+    {
+     "headline": "Delhi government to finish stalled school projects",
+     "summary": "OpIndia reports the Delhi BJP government plans to complete school projects left pending from the previous AAP government's term.",
+     "source": "OpIndia",
+     "url": "https://www.opindia.com/"
+    }
+   ],
+   "left": []
+  },
+  {
+   "id": "mumbai",
+   "title": "Mumbai",
+   "stories": [
+    {
+     "headline": "Maharashtra tightens rules for spas and massage centres",
+     "summary": "The state has brought in strict rules, including an end to locked-door services, to prevent unlawful activity at spas and massage centres.",
+     "source": "Free Press Journal",
+     "url": "https://www.freepressjournal.in/india/fpj-quick-take-at-12-pm-no-more-locked-door-spa-services-in-maharashtra-nvidia-shares-fall-3-december-2026"
+    },
+    {
+     "headline": "Navi Mumbai to host first Formula 4 street race",
+     "summary": "The race runs December 5 and 6 on a 3.73 km circuit near Nerul Lake, with sessions between 4 pm and 10 pm.",
+     "source": "Free Press Journal",
+     "url": "https://www.freepressjournal.in/india/fpj-quick-take-at-12-pm-no-more-locked-door-spa-services-in-maharashtra-nvidia-shares-fall-3-december-2026"
+    }
+   ]
+  }
+ ],
+ "panchang": {
+  "tithi": "Krishna Dashami",
+  "paksha": "Krishna",
+  "nakshatra": "Hasta",
+  "masa": "Kartika",
+  "coming_up": [
+   {
+    "date": "2026-12-04",
+    "name": "Krishna Ekadashi"
+   },
+   {
+    "date": "2026-12-08",
+    "name": "Amavasya"
+   }
+  ]
+ },
+ "deep_dive": null
+}
