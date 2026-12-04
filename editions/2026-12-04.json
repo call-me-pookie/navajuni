@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T22:32:56Z",
+  "sections": [
+    {
+      "id": "packaging",
+      "title": "Advanced packaging",
+      "stories": [
+        {
+          "headline": "Intel begins mass production of 9-reticle AI chip packages",
+          "summary": "Intel says it has started initial volume production of very large packages after certifying HBM memory from Samsung, SK hynix and Micron. TSMC's largest CoWoS packages are about 5.5 reticles today.",
+          "source": "GuruFocus",
+          "url": "https://www.gurufocus.com/news/9239649/intc-intel-certifies-three-hbm-suppliers-for-9x-reticle-ai-packaging",
+          "why": "Larger packages mean bigger substrates and tougher warpage limits, which is the main pressure pushing glass cores."
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "title": "Semiconductor industry",
+      "stories": [
+        {
+          "headline": "Broadcom CEO: TSMC wafer supply still trails AI demand",
+          "summary": "Broadcom's chief says advanced packaging and wafer supply remain bottlenecks for AI chips. Shortages are expected to last into 2027 and 2028.",
+          "source": "TokenPost",
+          "url": "https://www.tokenpost.com/news/technology/68735"
+        }
+      ]
+    },
+    {
+      "id": "visa",
+      "title": "Immigration & visa",
+      "stories": []
+    },
+    {
+      "id": "world",
+      "title": "US & world",
+      "stories": [
+        {
+          "headline": "Trump signs permitting reform law for energy and infrastructure",
+          "summary": "The White House says the new law will speed up energy and infrastructure projects. The signing took place on December 3.",
+          "source": "Daily Herald",
+          "url": "https://www.dailyherald.com/2026/12/03/trump-promenade/"
+        },
+        {
+          "headline": "India's parliament approves Modi's plan to redraw electoral map",
+          "summary": "Parliament passed a revised delimitation package. The government links it to a women's quota; rivals warn it could favor the ruling party.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/india-modi-democracy-parliament-expansion.html"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India: politics & policy",
+      "right": [],
+      "left": []
+    },
+    {
+      "id": "mumbai",
+      "title": "Mumbai",
+      "stories": [
+        {
+          "headline": "Mumbai traffic curbs for Mahaparinirvan Diwas, December 5 to 7",
+          "summary": "Police restrict traffic around Shivaji Park, Dadar and Chaityabhoomi from 11 am December 5 to just after midnight December 7.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-traffic-update-for-mahaparinirvan-diwas-2026-road-closures-diversions-and-parking-restrictions-from-december-5-to-7"
+        },
+        {
+          "headline": "BMC clears illegal structures at three sites for road work",
+          "summary": "The civic body removed encroachments in Santacruz, Borivali and Chembur to make room for roads and pedestrian space.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-bmc-removes-illegal-structures-at-3-locations-in-santacruz-borivali-and-chembur-for-road-development"
+        },
+        {
+          "headline": "Mumbai nights to cool to about 17C from December 6",
+          "summary": "Forecasters expect northerly winds to bring cooler nights, with the chill lasting until about December 10.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-weather-update-minimum-temperature-likely-to-drop-to-17c-from-december-6-as-northerly-winds-set-in"
+        }
+      ]
+    }
+  ],
+  "panchang": null,
+  "deep_dive": null
+}
