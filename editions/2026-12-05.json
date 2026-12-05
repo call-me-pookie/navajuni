@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T22:41:21Z",
+  "sections": [
+    {
+      "id": "packaging",
+      "title": "Advanced packaging",
+      "stories": []
+    },
+    {
+      "id": "chips",
+      "title": "Semiconductor industry",
+      "stories": []
+    },
+    {
+      "id": "visa",
+      "title": "Immigration & visa",
+      "stories": [
+        {
+          "headline": "Dec visa bulletin shows little movement; student work checks tighten",
+          "summary": "A Dec 3 immigration digest says employment-based green card categories barely moved in the December Visa Bulletin, and federal authorities are looking harder at employer arrangements involving F-1 students on CPT, OPT and STEM OPT.",
+          "source": "Wolfsdorf Rosenberg",
+          "url": "https://wolfsdorf.com/?p=10791"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "US & world",
+      "stories": [
+        {
+          "headline": "World roundup for December 3, 2026",
+          "summary": "A daily roundup of the day's main international stories, including Ukraine diplomacy and tensions between Russia and Western countries.",
+          "source": "Foreign Exchanges",
+          "url": "https://www.foreignexchanges.news/p/world-roundup-december-3-2026"
+        },
+        {
+          "headline": "Early Edition: December 3, 2026",
+          "summary": "A daily digest of national security and foreign policy news from the previous day.",
+          "source": "Just Security",
+          "url": "https://www.justsecurity.org/166729/early-edition-december-3-2026/"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India: politics & policy",
+      "right": [],
+      "left": []
+    },
+    {
+      "id": "mumbai",
+      "title": "Mumbai",
+      "stories": []
+    }
+  ],
+  "panchang": null,
+  "deep_dive": null
+}
