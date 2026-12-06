@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T22:42:39Z",
+  "sections": [
+    {
+      "id": "packaging",
+      "title": "Advanced packaging",
+      "stories": [
+        {
+          "headline": "SCHMID launches panel-level plating tool for glass-core substrates",
+          "summary": "SCHMID introduced QuantumLine P+, a platform for filling through-glass vias on panels up to 510 x 515 mm. It claims void-free filling at aspect ratios up to 50:1.",
+          "why": "Void-free TGV copper fill on large panels is a key step toward glass cores and panel-level processing.",
+          "source": "Semiconductor Engineering",
+          "url": "https://semiengineering.com/chip-industry-week-in-review-166"
+        },
+        {
+          "headline": "imec and partners study flash-lamp die release for hybrid bonding",
+          "summary": "Brewer Science, imec and EV Group outlined research on releasing dies with a flash lamp for die-to-wafer hybrid bonding. It is research, not a product.",
+          "why": "Cleaner, gentler die handling could improve yield in die-to-wafer hybrid bonding, where particles and surface damage matter.",
+          "source": "Semiconductor Engineering",
+          "url": "https://semiengineering.com/chip-industry-week-in-review-166"
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "title": "Semiconductor industry",
+      "stories": [
+        {
+          "headline": "Nvidia executives questioned by Congress on chip smuggling",
+          "summary": "Lawmakers pressed Nvidia's CEO and general counsel on smuggling and export-control compliance, saying their accounts of who oversees compliance differed. A classified hearing is requested for Dec. 9.",
+          "source": "Semiconductor Engineering",
+          "url": "https://semiengineering.com/chip-industry-week-in-review-166"
+        },
+        {
+          "headline": "EU and Netherlands push back on proposed US MATCH Act",
+          "summary": "The European Commission and the Netherlands told US trade officials the bill, which could further limit ASML equipment exports to China, should be negotiated between allies.",
+          "source": "Semiconductor Engineering",
+          "url": "https://semiengineering.com/chip-industry-week-in-review-166"
+        }
+      ]
+    },
+    {
+      "id": "visa",
+      "title": "Immigration & visa",
+      "stories": [
+        {
+          "headline": "Labor Department watchdog announces audit of H-1B and green card programs",
+          "summary": "The Labor Department's inspector general announced an audit on Dec. 4 as part of a wider fraud crackdown. One report notes it does not itself change H-1B eligibility rules or the cap.",
+          "source": "IBTimes India",
+          "url": "https://ibtimes.co.in/us-h-1b-visa-audit-6-things-indian-it-professionals-employees-green-card-applicants-need-know-908956"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "US & world",
+      "stories": []
+    },
+    {
+      "id": "india",
+      "title": "India: politics & policy",
+      "right": [],
+      "left": []
+    },
+    {
+      "id": "mumbai",
+      "title": "Mumbai",
+      "stories": [
+        {
+          "headline": "Mumbai street-vendor committees still incomplete as High Court warns on grants",
+          "summary": "The seven zone Town Vending Committees remain unformed because the state has not answered the BMC's proposed list. The Bombay High Court suggested withholding civic grants; BMC has issued QR ID cards to 99,435 hawkers.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-bmcs-town-vending-committees-remain-in-limbo-as-bombay-hc-warns-of-withholding-civic-grants"
+        }
+      ]
+    }
+  ],
+  "panchang": {
+    "tithi": "Krishna Trayodashi",
+    "paksha": "Krishna",
+    "nakshatra": "Vishakha",
+    "masa": "Kartika",
+    "coming_up": [
+      {
+        "date": "2026-12-08",
+        "name": "Amavasya"
+      }
+    ]
+  },
+  "deep_dive": null
+}
