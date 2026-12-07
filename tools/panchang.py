@@ -9,7 +9,15 @@ differ by a day from sunrise-tithi dates. Add an adhika check if that ever matte
 """
 import datetime as dt, json, sys
 from zoneinfo import ZoneInfo
-import swisseph as swe
+try:
+    import swisseph as swe
+except ImportError:  # ponytail: the cloud sandbox can't always build pyswisseph; fall back to the table (ends 2027-12-31, regenerate yearly)
+    if __name__ == "__main__" and sys.argv[1:] != ["--test"]:
+        from pathlib import Path
+        day = sys.argv[1] if sys.argv[1:] else dt.datetime.now(ZoneInfo("America/New_York")).date().isoformat()
+        table = json.load(open(Path(__file__).with_name("panchang_table.json"), encoding="utf-8"))
+        print(json.dumps(table[day], ensure_ascii=False)); sys.exit(0)
+    raise
 
 TZ = ZoneInfo("America/New_York")
 GEO = (-74.006, 40.713, 10)  # lon, lat, alt (m): New York City, i.e. the Eastern time zone's reference city
