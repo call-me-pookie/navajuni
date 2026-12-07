@@ -1,0 +1,226 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T10:34:48Z",
+  "sections": [
+    {
+      "id": "packaging",
+      "title": "Advanced packaging",
+      "stories": [
+        {
+          "headline": "Dai Nippon Printing to build a glass core substrate line in Japan",
+          "summary": "DNP said on December 3 it will add a production line at its Kuki plant in Saitama to mass-produce through-glass-via (TGV) glass core substrates. The headline puts the investment at about 43 billion yen.",
+          "why": "A large Japanese substrate maker committing to TGV glass cores adds real supply-chain depth for glass-core packages.",
+          "source": "Digitimes",
+          "url": "https://www.digitimes.com/news/a20261204PD229/substrate-dai-nippon-printing-production-tgv-plant.html"
+        },
+        {
+          "headline": "Co-packaged optics enters mass production, and glass substrates are eyed next",
+          "summary": "Broadcom has begun volume production of co-packaged optics switches. Korean firm Inoptics is developing glass-substrate packaging for CPO, expecting an early market after 2028 as per-lane speeds move from 200 to 400 Gbps.",
+          "why": "Optical engines sit millimeters from switch chips, so precise alignment and flat glass substrates become a TGV and metallization opportunity.",
+          "source": "Seoul Economic Daily",
+          "url": "https://en.sedaily.com/business/2026/12/02/precision-becomes-the-battleground-as-cpo-mass-production"
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "title": "Semiconductor industry",
+      "stories": [
+        {
+          "headline": "Nvidia misses its quarterly filing deadline, citing control weaknesses",
+          "summary": "Nvidia told the SEC it needs more time for its 10-Q, citing material weaknesses in internal financial controls, a board review of CEO conduct and a re-check of some chip shipments in Taiwan. Shares fell about 7.8% on Friday.",
+          "source": "The National",
+          "url": "https://www.thenationalnews.com/future/technology/2026/12/04/nvidia-misses-10q-deadline-sec/"
+        },
+        {
+          "headline": "Kioxia plans a US listing, following SK Hynix",
+          "summary": "Japanese memory maker Kioxia is targeting a US listing of American depositary shares, reportedly seeking around $10 billion, after SK Hynix made its US debut earlier this year. Details such as the listing venue are not yet decided.",
+          "source": "MarketWatch",
+          "url": "https://www.morningstar.com/news/marketwatch/20261204161/a-new-memory-stock-could-soon-be-headed-to-the-us-market"
+        }
+      ]
+    },
+    {
+      "id": "visa",
+      "title": "Immigration & visa",
+      "stories": [
+        {
+          "headline": "DHS premium processing proposal clears White House review",
+          "summary": "A proposed rule to change USCIS premium processing timeframes has finished federal review and is the last step before public release. Its text is not yet public and it could lengthen the current 15, 30 or 45 business-day windows.",
+          "source": "Fragomen",
+          "url": "https://www.fragomen.com/insights/united-states-dhs-proposal-to-amend-premium-processing-timeframes-clears-federal-review.html"
+        },
+        {
+          "headline": "Foreign worker fast-track processing changes clear White House",
+          "summary": "Bloomberg Government reports the DHS proposal on premium processing timelines cleared regulatory review. Premium processing currently costs $2,965 for a 15-day review of petitions and $1,780 for work-permit applications.",
+          "source": "Bloomberg Government",
+          "url": "https://news.bgov.com/daily-labor-report/foreign-worker-fast-track-processing-changes-clear-white-house"
+        },
+        {
+          "headline": "Paying more for faster H-1B visas and green cards may mean longer waits",
+          "summary": "Business Standard looks at the pending premium processing proposal and what it could mean for H-1B and green card applicants who pay for speed. Details of the rule are not yet published.",
+          "source": "Business Standard",
+          "url": "https://www.business-standard.com/amp/immigration/paying-more-for-faster-h-1b-visas-and-green-cards-waits-may-get-longer-126120700228_1.html"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "US & world",
+      "stories": [
+        {
+          "headline": "Eisenkot says he has formed an Israeli government to replace Netanyahu",
+          "summary": "Opposition leader Gadi Eisenkot announced an emergency government backed by 46 of 120 lawmakers, short of the 61 needed. The Knesset must vote by next Sunday.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next"
+        },
+        {
+          "headline": "Pakistan blames India for Balochistan mine attack; India rejects it",
+          "summary": "Pakistan says a 2,000 kg car bomb hit the Reko Diq mine, killing seven civilians and a soldier, and blames India's intelligence agency. India's foreign ministry called the claim baseless.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india"
+        },
+        {
+          "headline": "Nipah virus alert issued in Telangana after new infections",
+          "summary": "Authorities issued an alert after several people fell ill from contaminated palm toddy, and a federal health team went to Hyderabad. The virus has no approved vaccine or cure.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/7/nipah-virus-alert-issued-in-southern-india-amid-new-infections"
+        },
+        {
+          "headline": "Israeli air strike in Gaza kills at least two Palestinians",
+          "summary": "Gaza's Civil Defence recovered two bodies after a new Israeli strike, even though a ceasefire agreement remains in place.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India: politics & policy",
+      "right": [
+        {
+          "headline": "Rajya Sabha clears delimitation package 177-65",
+          "summary": "Swarajya reports the upper house passed the bills, opening the way to a larger Lok Sabha and a women's quota by 2029. It gives prominent space to Amit Shah's appeal for cross-party support and casts Congress as the obstacle.",
+          "source": "Swarajya",
+          "url": "https://swarajyamag.com/news-brief/rajya-sabha-clears-delimitation-package-177-65-opening-way-for-850-seat-lok-sabha-and-womens-quota-by-2029"
+        },
+        {
+          "headline": "India and Canada set to wrap up trade pact talks during Modi visit",
+          "summary": "Swarajya reports the two countries are nearing the end of trade agreement talks during Modi's first bilateral visit since 2015, targeting $70 billion in trade by 2030.",
+          "source": "Swarajya",
+          "url": "https://swarajyamag.com/news-brief/india-and-canada-set-to-conclude-trade-pact-talks-during-modis-first-bilateral-visit-since-2015-eye-70-billion-by-2030"
+        },
+        {
+          "headline": "Railways to trial mandatory catering charges on 39 Vande Bharat trains",
+          "summary": "Swarajya reports a two-year trial in which catering charges become mandatory on 39 Vande Bharat services.",
+          "source": "Swarajya",
+          "url": "https://swarajyamag.com/infrastructure/indian-railways-to-make-catering-charges-mandatory-on-39-vande-bharat-trains-under-two-year-trial"
+        },
+        {
+          "headline": "Delhi plans a fourth inter-state bus terminal in Burari",
+          "summary": "Swarajya reports the Delhi government plans a new terminal at Burari partly to ease congestion at Kashmere Gate.",
+          "source": "Swarajya",
+          "url": "https://swarajyamag.com/news-brief/delhi-plans-new-isbt-in-burari-to-become-capitals-fourth-inter-state-bus-terminal-and-ease-kashmere-gate-gridlock"
+        }
+      ],
+      "left": [
+        {
+          "headline": "BJP-ruled Assam, Bihar and Madhya Pradesh ratify delimitation bill",
+          "summary": "Scroll notes the contentious bill passed Parliament last week and needs ratification by at least half the states before presidential assent.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1097583/delimitation-bjp-ruled-assam-bihar-madhya-pradesh-ratify-bill"
+        },
+        {
+          "headline": "DMK expels leader who opposed the party's support for delimitation bill",
+          "summary": "Scroll reports the DMK expelled Mano Thangaraj, who said he would keep speaking against fascism and for the rights of states and minorities.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1097558/dmk-expels-leader-for-publicly-opposing-partys-support-of-delimitation-bill"
+        },
+        {
+          "headline": "INDIA bloc hardens stance on NCP(SP) and RJD after delimitation vote",
+          "summary": "The Wire reports Derek O'Brien said the bloc has closed its doors to NCP(SP) and cannot go on as usual with the RJD, whose MPs backed the bills.",
+          "source": "The Wire",
+          "url": "https://m.thewire.in/article/politics/india-bloc-draws-hard-line-for-ncpsp-rjd-ahead-of-upcoming-winter-session-of-parliament"
+        },
+        {
+          "headline": "Mamata Banerjee moves Supreme Court against poll commissioner appointment law",
+          "summary": "Scroll reports she seeks to join a plea against the law, which gives the Union government a 2:1 majority on the selection panel if it disagrees with the Opposition leader.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1097578/mamata-banerjee-moves-sc-to-join-plea-against-poll-commissioner-appointment-act"
+        },
+        {
+          "headline": "India calls Pakistan's mine-attack claim 'poorly orchestrated gimmicks'",
+          "summary": "Scroll reports the foreign ministry told Islamabad to stop blaming others for its internal failures.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1097571/poorly-orchestrated-gimmicks-mea-rejects-pakistan-claim-linking-india-to-balochistan-mine-attack"
+        }
+      ]
+    },
+    {
+      "id": "mumbai",
+      "title": "Mumbai",
+      "stories": [
+        {
+          "headline": "BMC chief orders faster takeover of encroached amenity plots",
+          "summary": "Commissioner Ashwini Bhide asked departments to compile a ward-wise list of amenity plots and speed up takeover. She also ordered faster road widening at J.K. Kapoor Chowk for the Sewri-Worli connector.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-bmc-chief-ashwini-bhide-directs-expedited-takeover-of-encroached-amenity-plots-across-city"
+        },
+        {
+          "headline": "BMC to install six sensors at Kanjurmarg dumping ground",
+          "summary": "After Bombay High Court directions, the BMC is buying sensors for round-the-clock air and gas monitoring. NEERI will study methane for two years; residents question whether it will fix the odour.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/bmc-to-install-six-sensors-at-kanjurmarg-dumping-ground-for-247-methane-and-air-pollution-monitoring"
+        },
+        {
+          "headline": "Mumbai air quality reaches 'Satisfactory' for first time since November 20",
+          "summary": "The city's AQI was 95 on Sunday. The BMC credited action on construction violations, curbs on open burning, water sprinkling and shifting winds.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-breathes-easier-as-aqi-improves-to-satisfactory-at-95-borivali-records-cleanest-air"
+        },
+        {
+          "headline": "Mahim traffic eases after police act on school-bus double parking",
+          "summary": "Traffic on Cadell Road has improved after police penalised school buses for double-parking.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbais-mahim-sees-traffic-relief-after-police-act-against-illegal-double-parking-by-school-buses"
+        },
+        {
+          "headline": "Chemical factory fire in Ambernath draws 15 fire engines",
+          "summary": "A large blaze at a chemical factory raised safety concerns because a CNG station stands nearby.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/massive-fire-engulfs-chemical-factory-in-ambernath-15-fire-engines-battle-blaze-as-nearby-cng-station-raises-safety-fears-watch"
+        }
+      ]
+    }
+  ],
+  "panchang": {
+    "tithi": "Krishna Chaturdashi",
+    "paksha": "Krishna",
+    "nakshatra": "Anuradha",
+    "masa": "Kartika",
+    "coming_up": [
+      {
+        "date": "2026-12-08",
+        "name": "Amavasya"
+      }
+    ]
+  },
+  "deep_dive": {
+    "title": "This week's deep dive",
+    "intro": "One technical read on hybrid bonding and bumpless stacking, a refresher on CTE mismatch and warpage, and an interview question.",
+    "papers": [
+      {
+        "title": "Advanced packaging: hybrid bonding and bumpless bonding roadmap",
+        "venue": "TrendForce Insights",
+        "url": "https://www.trendforce.com/insights/advanced-packaging-hybrid-bonding",
+        "explainer": "As transistor scaling slows, chips are being stacked in 3D. Micro-bumps are nearing their limit at roughly 8 um pitch, so bumpless bonding, which can reach about 5 um, is gaining attention. TSMC says its SoIC offers 56x the interconnect density and 5x the power efficiency of CoWoS, and began mass production at 6 um bond pitch in 2025, aiming for 4.5 um by 2029. Hybrid bonding is the only commercial option but is costly and needs very clean fabs, so SK hynix places bumpless thermocompression bonding as an interim step.",
+        "takeaway": "Plan surface flatness and particle control for sub-6 um pitch now, since cleanliness, not alignment alone, will gate hybrid bonding yield."
+      }
+    ],
+    "concept": {
+      "name": "CTE mismatch and warpage",
+      "explainer": "Every material expands when heated, at a rate called the coefficient of thermal expansion (CTE). Silicon expands about 3 ppm per degree, while organic substrates expand several times more. When a package cools from assembly temperature, the mismatch bends it like a bimetal strip, causing warpage that can crack bumps or stop bonds from forming. Warpage is worst on large packages, which is why AI chips are pushing the issue. Glass can be tuned to a CTE close to silicon and is stiff, so glass cores warp less. The engineer's tools are material choice, thickness balance, and cure and reflow profiles."
+    },
+    "question": "Explain in 60-90 seconds why CTE mismatch causes warpage in a large package, and how a glass core or a change in process would reduce it."
+  }
+}
