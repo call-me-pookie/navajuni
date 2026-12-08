@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T10:42:44Z",
+  "sections": [
+    {
+      "id": "packaging",
+      "title": "Advanced packaging",
+      "stories": [
+        {
+          "headline": "MediaTek patent mixes TSMC CoWoS-L with Intel EMIB bridges",
+          "summary": "A published MediaTek patent application describes an organic substrate with an embedded Intel EMIB bridge under a CoWoS-L interposer. TrendForce also reports Google may seek an EMIB-like option for 2028-29; nothing is confirmed.",
+          "source": "TrendForce",
+          "url": "https://trendforce.com/news/2026/12/07/news-mediatek-patent-combines-tsmc-cowos-l-intel-emib-google-reportedly-eyes-emib-like-tech-for-2028-29",
+          "why": "Mixing packaging flows raises substrate accuracy and warpage demands, and shows buyers want a second source for large multi-die packages."
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "title": "Semiconductor industry",
+      "stories": [
+        {
+          "headline": "China drafts export-license rule for 3D NAND wafer-bonding technology",
+          "summary": "A proposed Chinese rule would require Beijing's approval to export wafer-bonding technology for 3D NAND, which could complicate reported patent deals with YMTC.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-draft-export-rule-threatens-samsung-and-sk-hynixs-reported-patent-licensing-deals-with-countrys-premier-flash-fab-exporting-3d-nand-wafer-bonding-tech-would-need-beijings-approval"
+        },
+        {
+          "headline": "TSMC leader presses equipment makers over tool shortages",
+          "summary": "TSMC's leader publicly challenged the heads of ASML, Lam Research and Applied Materials, arguing that chipmaking tool shortages are the root cause of limited wafer supply.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/remember-his-face-tsmc-leader-puts-ceos-of-asml-lam-research-and-applied-materials-on-the-spot-for-global-compute-shortage-points-out-that-fab-chipmaking-tool-shortages-are-root-cause-of-maxed-out-wafer-supply"
+        }
+      ]
+    },
+    {
+      "id": "visa",
+      "title": "Immigration & visa",
+      "stories": [
+        {
+          "headline": "Labor Department auditor opens nationwide review of H-1B and PERM programs",
+          "summary": "The Labor Department's Inspector General announced an audit of H-1B and green card labor certifications, citing fraud concerns. Law firms note it does not change existing visas or rules.",
+          "source": "Business Today",
+          "url": "https://businesstoday.in/world/story/us-opens-sweeping-probe-into-h-1b-and-green-card-hiring-practices-to-uncover-visa-fraud-571466-2026-12-06"
+        },
+        {
+          "headline": "Premium processing changes could lengthen H-1B and green card waits",
+          "summary": "A DHS proposal on premium processing timeframes cleared White House review on December 2 but its text is unpublished. Lawyers expect some timelines may get longer.",
+          "source": "Business Standard",
+          "url": "https://business-standard.com/amp/immigration/paying-more-for-faster-h-1b-visas-and-green-cards-waits-may-get-longer-126120700228_1.html"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "US & world",
+      "stories": [
+        {
+          "headline": "Coalition strikes hit Yemen's ports as Iran presses for a peace deal",
+          "summary": "Coalition air strikes hit Yemen's ports and a Qatari vessel was reportedly struck near Hormuz. Iran says it wants a real peace deal but will fight back hard.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
+        },
+        {
+          "headline": "NASA releases first images from the Roman Space Telescope",
+          "summary": "NASA shared the first pictures from the Nancy Grace Roman telescope, including views toward the center of the Milky Way and distant galaxies.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope"
+        },
+        {
+          "headline": "Brazil proposes a tax on big technology companies",
+          "summary": "Brazil has put forward a tax aimed at large technology firms.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/8/brazil-proposes-tax-on-big-tech-companies"
+        },
+        {
+          "headline": "Pakistani air strike kills three Afghan soldiers in Nimroz",
+          "summary": "An official says a Pakistani air strike killed three Afghan soldiers in Nimroz province.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India: politics & policy",
+      "right": [
+        {
+          "headline": "Bihar becomes first state to ratify the delimitation bill",
+          "summary": "Republic reports Bihar ratified the delimitation bill first and asks who benefits, noting opposition from Tejashwi Yadav and Prashant Kishor.",
+          "source": "Republic World",
+          "url": "https://www.republicworld.com/india/bihar-becomes-first-state-to-ratify-delimitation-bill-but-why-are-tejashwi-yadav-and-prashant-kishor-opposing-the-move-2026-12-07-142737"
+        },
+        {
+          "headline": "BJP MP says INDIA bloc is in its last breaths",
+          "summary": "A BJP MP argues Congress and the Samajwadi Party distrust each other and the opposition alliance is nearing collapse.",
+          "source": "Republic World",
+          "url": "https://www.republicworld.com/india/congress-sp-filled-with-distrust-toward-each-other-bjp-mp-says-indi-bloc-in-its-last-breaths-2026-12-07-142732"
+        },
+        {
+          "headline": "Modi accuses Congress and AAP of opposing 33% women's quota",
+          "summary": "At a Punjab rally, Modi said Congress and AAP do not want women to get reservation.",
+          "source": "Republic World",
+          "url": "https://www.republicworld.com/india/pm-modi-targets-congress-aap-over-33-women-s-quota-says-panja-and-broom-don-t-want-punjab-s-daughters-to-get-reservation-2026-12-08-142821"
+        }
+      ],
+      "left": [
+        {
+          "headline": "NCP(SP) spokesperson resigns over party's support for delimitation bill",
+          "summary": "Anish Gawande quit after the Sharad Pawar faction broke from INDIA bloc ranks to back the legislation.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1097597/ncp-sp-spokesperson-anish-gawande-resigns-over-partys-support-for-delimitation-bill"
+        },
+        {
+          "headline": "ED arrests TMC MP; party links it to his vote against delimitation",
+          "summary": "The agency alleges his newspaper inflated circulation to win state government ads. The party ties the arrest to his delimitation vote.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1097604/ed-arrests-tmc-mp-in-money-laundering-case-party-links-it-to-his-vote-against-delimitation"
+        },
+        {
+          "headline": "Report alleges BJP rigged a Muslim-majority seat in Bengal",
+          "summary": "Residents quoted by Scroll say their votes were taken away. These are allegations in the report.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/article/1097589/did-not-vote-votes-taken-away-from-us-how-bjp-rigged-a-muslim-majority-seat-in-bengal"
+        },
+        {
+          "headline": "Delhi rejects Pakistan's remarks on Babri Mosque demolition",
+          "summary": "Islamabad called the demolition a chapter of intolerance; India called the remarks unwarranted.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1097599/pakistan-remark-on-babri-mosque-demolition-religious-minorities-in-india-unwarranted-says-delhi"
+        }
+      ]
+    },
+    {
+      "id": "mumbai",
+      "title": "Mumbai",
+      "stories": [
+        {
+          "headline": "MVA protests in assembly, seeks Rs 1 lakh per hectare for drought-hit farmers",
+          "summary": "The opposition protested at the Maharashtra winter session demanding higher drought aid.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/maharashtra-assembly-winter-session-mva-protests-against-fadnavis-government-demands-1-lakh-per-hectare-aid-for-drought-hit-farmers"
+        },
+        {
+          "headline": "Rohit Pawar calls state's Rs 15,000 crore drought relief inadequate",
+          "summary": "He called the allocation 'height of insensitivity' given the scale of the drought.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/height-of-insensitivity-rohit-pawar-says-maharashtras-15000-crore-drought-relief-provision-is-inadequate"
+        },
+        {
+          "headline": "How EV owners can claim refunds for 2025 tolls on Mumbai-Pune Expressway and Samruddhi",
+          "summary": "Explains the process for electric vehicle owners who paid tolls in 2025 to seek refunds.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/maharashtra-ev-toll-refund-paid-toll-on-mumbai-pune-expressway-samruddhi-mahamarg-in-2025-heres-how-to-claim"
+        },
+        {
+          "headline": "KDMC demolishes over 85 illegal shops in Ambivli",
+          "summary": "Kalyan-Dombivli civic body ran an anti-encroachment drive in Ambivli's Irani settlement.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/kalyan-kdmc-launches-major-anti-encroachment-drive-in-ambivlis-irani-settlement-demolishes-over-85-illegal-shops"
+        },
+        {
+          "headline": "Supreme Court sets aside conviction in 2010 Kurla assault and murder case",
+          "summary": "The court overturned the life sentence of the man accused.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/supreme-court-sets-aside-conviction-life-sentence-of-man-accused-in-2010-kurla-sexual-assault-murder-case"
+        }
+      ]
+    }
+  ],
+  "panchang": {
+    "tithi": "Amavasya",
+    "paksha": "Krishna",
+    "nakshatra": "Anuradha",
+    "masa": "Kartika",
+    "coming_up": []
+  },
+  "deep_dive": null
+}
