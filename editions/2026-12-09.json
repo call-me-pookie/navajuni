@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T10:44:09Z",
+  "sections": [
+    {
+      "id": "packaging",
+      "title": "Advanced packaging",
+      "stories": [
+        {
+          "headline": "LG Innotek supplies PC CPU chip substrates to a US tech firm",
+          "summary": "LG Innotek is reportedly shipping FC-BGA substrates for PC processors to a major US tech company and is aiming at AI server substrates in 2027.",
+          "source": "TrendForce",
+          "url": "https://www.trendforce.com/news/2026/12/09/news-lg-innotek-reportedly-supplies-pc-cpu-fc-bga-substrates-to-a-u-s-tech-giant-targets-ai-servers-in-2027/",
+          "why": "Substrate supply and yield at large body sizes sets the pace for the organic-to-glass core transition."
+        },
+        {
+          "headline": "Passive alignment could cut optical packaging tool counts sharply",
+          "summary": "A TrendForce analysis says passive alignment could cut the number of co-packaged optics assembly tools needed from about 1,500 to 12 by the 2028 ramp.",
+          "source": "TrendForce Insights",
+          "url": "https://insights.trendforce.com/p/weekly-radar-013",
+          "why": "Co-packaged optics adds a fiber-attach step to advanced packages, so alignment throughput decides how fast it can scale."
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "title": "Semiconductor industry",
+      "stories": [
+        {
+          "headline": "Rapidus and Nvidia team up on chip production and digital-twin fabs",
+          "summary": "Japan's Rapidus is working with Nvidia to speed chip production and build autonomous fabs using digital twins.",
+          "source": "TrendForce",
+          "url": "https://www.trendforce.com/news/2026/12/09/news-rapidus-teams-up-with-nvidia-to-accelerate-chip-production-eyes-autonomous-fabs-with-digital-twins/"
+        },
+        {
+          "headline": "TSMC and Samsung reportedly pause some Chinese auto chip projects",
+          "summary": "Both foundries are reportedly holding 4nm and 5nm automotive chip projects for Chinese customers as a US license backlog grows.",
+          "source": "TrendForce",
+          "url": "https://www.trendforce.com/news/2026/12/09/news-tsmc-samsung-reportedly-pause-chinese-4nm-5nm-auto-chip-projects-as-u-s-license-backlog-mounts/"
+        },
+        {
+          "headline": "New US curbs hit Taiwan chip design houses",
+          "summary": "TSMC has reportedly paused China-bound shipments after new US rules, putting some first-quarter 2027 wafer starts at risk.",
+          "source": "TrendForce",
+          "url": "https://www.trendforce.com/news/2026/12/08/news-new-u-s-curbs-hit-taiwans-asic-design-houses-as-tsmc-reportedly-pauses-chinese-shipments-wafer-starts-at-risk-in-1q27/"
+        },
+        {
+          "headline": "Samsung reportedly raises fourth-quarter DRAM prices about 20%",
+          "summary": "Samsung is said to have lifted DRAM prices roughly 20% quarter on quarter, led by HBM and server memory.",
+          "source": "TrendForce",
+          "url": "https://www.trendforce.com/news/2026/12/08/news-samsung-reportedly-raises-4q-dram-prices-by-around-20-qoq-with-hbm-and-server-dram-leading-gains/"
+        },
+        {
+          "headline": "Why SK Hynix shelved its New York NAND fab plan",
+          "summary": "EE Times looks at the reasons SK Hynix put a planned NAND fab in New York on hold.",
+          "source": "EE Times",
+          "url": "https://www.eetimes.com/why-sk-hynix-shelved-plan-to-build-nand-fab-in-new-york/"
+        }
+      ]
+    },
+    {
+      "id": "visa",
+      "title": "Immigration & visa",
+      "stories": [
+        {
+          "headline": "USCIS: 31 foreign nationals indicted in $730 million ACA fraud scheme",
+          "summary": "USCIS announced indictments of 31 foreign nationals, including people in the country illegally, over a $730 million health-insurance enrollment fraud scheme.",
+          "source": "USCIS",
+          "url": "https://www.uscis.gov/newsroom/news-releases/31-foreign-nationals-including-illegal-aliens-indicted-in-730-million-aca-enrollment-fraud-scheme"
+        },
+        {
+          "headline": "Premium processing for H-1B and green cards may get slower",
+          "summary": "The White House cleared a DHS proposal to change premium processing timelines; current fees run from $1,780 to $2,965 and H-1B still uses 15 business days.",
+          "source": "Business Standard",
+          "url": "https://business-standard.com/amp/immigration/paying-more-for-faster-h-1b-visas-and-green-cards-waits-may-get-longer-126120700228_1.html"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "US & world",
+      "stories": [
+        {
+          "headline": "Trump threatens to cut Ukraine aid and pull troops if shutdown occurs",
+          "summary": "Trump said a government shutdown would force the US to move troops from Europe and stop foreign aid, including to Ukraine.",
+          "source": "The Washington Post",
+          "url": "https://washingtonpost.com/world/2026/12/08/trump-threatens-halt-ukraine-aid-withdraw-troops-case-shutdown"
+        },
+        {
+          "headline": "NATO's Rutte keeps 'every trust' in Trump after troop threat",
+          "summary": "NATO's chief said the US is still providing intelligence and essential equipment to Ukraine despite the budget-linked troop threat.",
+          "source": "U.S. News (AP)",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-08/natos-rutte-retains-every-trust-in-trump-after-troop-threat-over-budget-deal"
+        },
+        {
+          "headline": "Zelenskyy urges US to pressure Russia after aid threat",
+          "summary": "Ukraine's president asked Washington to press Moscow harder after Trump's warning about cutting aid.",
+          "source": "PBS NewsHour",
+          "url": "https://pbs.org/newshour/world/zelenskyy-urges-u-s-to-pressure-russia-after-trump-threatens-to-cut-aid-to-ukraine"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India: politics & policy",
+      "right": [],
+      "left": [
+        {
+          "headline": "Maharashtra ratifies delimitation bill",
+          "summary": "Maharashtra's legislature ratified the constitutional amendment on delimitation and women's reservation, which would expand the Lok Sabha.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1097625/maharashtra-ratifies-delimitation-bill"
+        },
+        {
+          "headline": "Akhilesh Yadav's convoy vandalised during Ayodhya Ram temple visit",
+          "summary": "Scroll reports the Samajwadi Party chief's convoy was vandalised during his visit to the Ayodhya temple.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1097622/sp-chief-akhilesh-yadavs-convoy-vandalised-during-ayodhya-ram-temple-visit"
+        },
+        {
+          "headline": "Uttar Pradesh added 12 lakh voters in six weeks, mostly Gen Z",
+          "summary": "Election Commission data shows 12 lakh voters were added in Uttar Pradesh in six weeks, most of them young first-time voters.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/article/1097623/uttar-pradesh-added-12-lakh-voters-in-six-weeks-most-were-gen-z-shows-ec-data"
+        }
+      ]
+    },
+    {
+      "id": "mumbai",
+      "title": "Mumbai",
+      "stories": [
+        {
+          "headline": "Remaining part of Andheri Lokhandwala twin tower building demolished",
+          "summary": "The remaining portion of the twin tower building in Andheri's Lokhandwala was demolished.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-remaining-portion-of-twin-tower-building-in-andheris-lokhandwala-demolished-video"
+        },
+        {
+          "headline": "Mumbai airport's self baggage drop passes 1 million users",
+          "summary": "The hybrid self-baggage drop facility has crossed 1 million users in nine months.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-airports-hybrid-self-baggage-drop-facility-crosses-1-million-users-in-9-months"
+        },
+        {
+          "headline": "Maharashtra clears bill giving government voting powers in co-ops",
+          "summary": "The state cleared a cooperative societies bill; NCP (SP)'s Jayant Patil said it undermines democratic values.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/maharashtra-clears-bill-giving-govt-voting-powers-in-co-ops-ncp-sps-jayant-patil-alleges-it-kills-democratic-values"
+        },
+        {
+          "headline": "Fadnavis dismisses talk of NCP (SP) joining Mahayuti",
+          "summary": "The chief minister said there is no proposal from either side on NCP (SP) joining the ruling alliance.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/maharashtra-cm-devendra-fadnavis-dismisses-speculations-around-ncp-sp-joining-mahayuti-says-no-proposal-from-either-side"
+        },
+        {
+          "headline": "Mumbai wakes to hazy skies and unhealthy air",
+          "summary": "Cold winds and haze greeted the city, with the air quality index remaining in the unhealthy range.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-weather-update-city-wakes-up-to-hazy-skies-with-cold-winds-aqi-remains-unhealthy-mumbai-news"
+        }
+      ]
+    }
+  ],
+  "panchang": {
+    "tithi": "Shukla Pratipada",
+    "paksha": "Shukla",
+    "nakshatra": "Jyeshtha",
+    "masa": "Margashirsha",
+    "coming_up": [
+      {
+        "date": "2026-12-16",
+        "name": "Dhanu Sankranti"
+      }
+    ]
+  },
+  "deep_dive": null
+}
