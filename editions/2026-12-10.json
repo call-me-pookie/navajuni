@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T10:42:33Z",
+  "sections": [
+    {
+      "id": "packaging",
+      "title": "Advanced packaging",
+      "stories": [
+        {
+          "headline": "Intel, TSMC and JCET lay out packaging roadmaps",
+          "summary": "Intel cited panel-level EMIB and Foveros Direct hybrid bonding under 10 microns. TSMC plans CoPoS panel pilot in 2027 and mass production in late 2028, with glass cores after 2030. JCET's glass and panel projects remain at pilot stage.",
+          "source": "Longbridge",
+          "url": "https://longbridge.com/en/news/308075414",
+          "why": "Glass cores look like a post-2030 step for TSMC, so panel-level processing and hybrid bonding arrive first."
+        },
+        {
+          "headline": "SK hynix reportedly plans Malaysia memory back-end hub for 2028",
+          "summary": "The report says SK hynix wants a large packaging and test hub in Malaysia to support higher wafer output and reduce reliance on China.",
+          "source": "TrendForce",
+          "url": "https://www.trendforce.com/news/2026/12/10/news-sk-hynix-reportedly-plans-malaysia-conventional-memory-back-end-hub-for-2028-diversifying-beyond-china/",
+          "why": "Memory back-end capacity is shifting across Asia, which affects where HBM stacking and packaging talent and tools are needed."
+        },
+        {
+          "headline": "Photonics qualification faces high-volume test",
+          "summary": "Optical performance can shift after assembly, forcing manufacturers to rethink how they qualify photonic packages at volume.",
+          "source": "SemiEngineering",
+          "url": "https://semiengineering.com/photonics-qualification-faces-high-volume-test/",
+          "why": "Co-packaged optics adds post-assembly drift as a new yield and reliability concern for package process engineers."
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "title": "Semiconductor industry",
+      "stories": [
+        {
+          "headline": "Nvidia filing says H200 China shipments have stopped",
+          "summary": "Nvidia's delayed quarterly report reportedly discloses government investigations and says H200 shipments to China halted, with no pursuit of successor licenses.",
+          "source": "TrendForce",
+          "url": "https://www.trendforce.com/news/2026/12/10/news-nvidias-delayed-10-q-h200-china-shipments-halted-successor-licenses-not-being-pursued-key-takeaways/"
+        },
+        {
+          "headline": "TSMC reportedly pauses some China-bound shipments",
+          "summary": "New US curbs are reportedly hitting Taiwanese chip design firms, and first-quarter 2027 wafer starts may be at risk.",
+          "source": "TrendForce",
+          "url": "https://www.trendforce.com/news/2026/12/08/news-new-u-s-curbs-hit-taiwans-asic-design-houses-as-tsmc-reportedly-pauses-chinese-shipments-wafer-starts-at-risk-in-1q27/"
+        },
+        {
+          "headline": "US defense bill eyes 18-month Blackwell ban on China",
+          "summary": "The defense bill heading to a House vote would tighten China's access to advanced AI chips and chipmaking equipment, including curbs tied to ASML.",
+          "source": "TrendForce",
+          "url": "https://www.trendforce.com/news/2026/12/10/news-u-s-ndaa-heads-for-house-vote-eyes-18-month-blackwell-ban-on-china-and-tighter-curbs-on-asml/"
+        },
+        {
+          "headline": "Broadcom raises fiscal 2027 AI revenue outlook to $125 billion",
+          "summary": "Broadcom reportedly lifted its forecast from $115 billion as demand for custom AI processors outstrips supply.",
+          "source": "TrendForce",
+          "url": "https://www.trendforce.com/news/2026/12/10/news-broadcom-lifts-fy2027-ai-revenue-outlook-to-125b-eyes-5-xpus-for-four-customers-in-fy2028/"
+        },
+        {
+          "headline": "Samsung reportedly raises fourth-quarter DRAM prices about 20%",
+          "summary": "HBM and server DRAM led the reported gains in Samsung's quarterly price increase.",
+          "source": "TrendForce",
+          "url": "https://www.trendforce.com/news/2026/12/08/news-samsung-reportedly-raises-4q-dram-prices-by-around-20-qoq-with-hbm-and-server-dram-leading-gains/"
+        }
+      ]
+    },
+    {
+      "id": "visa",
+      "title": "Immigration & visa",
+      "stories": [
+        {
+          "headline": "USCIS changes how noncitizens must report address changes",
+          "summary": "USCIS will recognize only address changes filed through its own procedures, not USPS updates. Most noncitizens must report within 10 days; the guidance takes effect January 8, 2027.",
+          "source": "USCIS",
+          "url": "https://www.uscis.gov/newsroom/alerts/uscis-updated-guidance-on-address-reporting-requirements"
+        },
+        {
+          "headline": "Paying more for faster H-1B visas and green cards? Waits may get longer",
+          "summary": "Coverage of the cleared premium-processing proposal says changes to fees and timelines could lengthen some waits.",
+          "source": "Business Standard",
+          "url": "https://www.business-standard.com/immigration/paying-more-for-faster-h-1b-visas-and-green-cards-waits-may-get-longer-126120700228_1.html"
+        },
+        {
+          "headline": "31 foreign nationals indicted in $730 million ACA enrollment fraud scheme",
+          "summary": "USCIS says defendants obtained insurance broker licenses and enrolled fictitious people in subsidized health plans.",
+          "source": "USCIS",
+          "url": "https://www.uscis.gov/newsroom/news-releases/31-foreign-nationals-including-illegal-aliens-indicted-in-730-million-aca-enrollment-fraud-scheme"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "US & world",
+      "stories": [
+        {
+          "headline": "Trump says US cannot quit war with Iran",
+          "summary": "The president argues the war is going well and American troops cannot come home; Rubio says economic pressure on Iran will continue.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue"
+        },
+        {
+          "headline": "North Korea launches ballistic missiles for a second day",
+          "summary": "Pyongyang carried out a second consecutive day of ballistic missile launches.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles"
+        },
+        {
+          "headline": "Global temperatures exceed 2 degrees for first time on record",
+          "summary": "Worldwide temperatures have passed the 2-degree threshold for the first time in recorded history.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record"
+        },
+        {
+          "headline": "WHO calls for six-month truce to contain DR Congo Ebola outbreak",
+          "summary": "The World Health Organization wants a half-year cease-fire to help control the outbreak.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak"
+        },
+        {
+          "headline": "Storms batter Gaza's displaced population",
+          "summary": "Severe weather is causing further deaths among Palestinians living in displacement camps.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/storms-claim-more-victims-as-they-batter-gazas-displaced-population"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India: politics & policy",
+      "right": [
+        {
+          "headline": "Karnataka Assembly passes bills keeping non-Hindu ministers out of temple bodies",
+          "summary": "Swarajya reports the bills passed after a BJP objection.",
+          "source": "Swarajya",
+          "url": "https://swarajyamag.com/news-brief/non-hindu-ministers-to-be-kept-out-of-temple-bodies-after-bjp-objection-karnataka-assembly-passes-bills"
+        },
+        {
+          "headline": "Supreme Court bars dargah from hoisting flag at disputed tree on Thiruparankundram hill",
+          "summary": "Swarajya frames the ruling as part of the hill row, with the flag barred during the Urs festival.",
+          "source": "Swarajya",
+          "url": "https://swarajyamag.com/legal/thiruparankundram-hill-row-supreme-court-bars-dargah-from-hoisting-flag-at-disputed-tree-during-urs-festival"
+        },
+        {
+          "headline": "Supreme Court reiterates EWS quota must come from unreserved category",
+          "summary": "Swarajya reports the court said the quota cannot extend to SC, ST or OBC beneficiaries.",
+          "source": "Swarajya",
+          "url": "https://swarajyamag.com/legal/supreme-court-reiterates-ews-quota-must-be-carved-out-of-unreserved-category-cannot-extend-to-scstobc-beneficiaries"
+        }
+      ],
+      "left": [
+        {
+          "headline": "Supreme Court bars Madurai dargah from hoisting flag at disputed site",
+          "summary": "Scroll notes the court let the Uroos festival go ahead but prohibited animal sacrifice and cooking of meat.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1097673/supreme-court-bars-madurai-dargah-from-hoisting-flag-at-disputed-site-amid-temple-row"
+        },
+        {
+          "headline": "Delhi: 859 false Form 7s filed against Muslim voters in Mustafabad, The Hindu reports",
+          "summary": "Scroll cites an inquiry finding only 10 of the applications to delete electors were genuine and says BJP agents filed them.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1097675/delhi-bjp-agents-filed-859-false-form-7s-against-muslim-voters-in-mustafabad-reports-the-hindu"
+        },
+        {
+          "headline": "Bihar to end Friday holiday in Urdu-medium schools",
+          "summary": "Scroll reports the move to make Sunday the weekly day off has drawn opposition from ruling-alliance partner JD(U).",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1097656/bihar-to-end-friday-holiday-in-urdu-medium-schools-make-sunday-weekly-day-off"
+        },
+        {
+          "headline": "DMK hints at conditional support for FCRA bill",
+          "summary": "DMK MP A Raja said the party may back the bill if the government accepts its amendments.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1097653/dmk-hints-at-conditional-support-to-fcra-bill"
+        }
+      ]
+    },
+    {
+      "id": "mumbai",
+      "title": "Mumbai",
+      "stories": [
+        {
+          "headline": "BMC to issue stop-work notices to 400 construction sites",
+          "summary": "The civic body plans to halt work at about 400 sites over failures in air-quality monitoring.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-air-pollution-bmc-to-issue-stop-work-notices-to-400-construction-sites-over-monitor-lapses"
+        },
+        {
+          "headline": "Western Railway plans 670 crowd-control 'pushers' by 2027",
+          "summary": "Marshals would help commuters board overcrowded local trains at 34 stations.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/attention-commuters-mumbai-local-trains-to-get-670-pushers-by-2027-as-wr-plans-crowd-control-force-at-34-stations"
+        },
+        {
+          "headline": "Mumbai air quality index rises to 158",
+          "summary": "The city's AQI reached 158, with the BKC area recording a higher reading.",
+          "source": "Mumbai Live",
+          "url": "https://www.mumbailive.com/en/environment/air-quality-rises-to-158-bkc-records-262-as-pollution-worsens-95277"
+        },
+        {
+          "headline": "Maharashtra FDA suspends licences of 18 food establishments",
+          "summary": "Regulators cited hygiene violations in Mumbai and Navi Mumbai, including Zepto and Shawarmaji.",
+          "source": "Mumbai Live",
+          "url": "https://www.mumbailive.com/en/civic/maharashtra-fda-suspends-18-food-establishments-over-hygiene-violations-zepto-shawarmaji-among-those-penalised-in-mumbai-navi-mumbai-95274"
+        },
+        {
+          "headline": "BMC fines contractor and plans CCTV at 5 gardens after Kurla assault",
+          "summary": "The BMC fined a security contractor Rs 1 lakh after a couple was assaulted in a Kurla garden.",
+          "source": "Mumbai Live",
+          "url": "https://www.mumbailive.com/en/civic/bmc-fines-security-contractor-inr-1-lakh-of-kurla-garden-assault-plans-cctv-cameras-at-5-mumbai-gardens-by-december-95265"
+        }
+      ]
+    }
+  ],
+  "panchang": {
+    "tithi": "Shukla Dwitiya",
+    "paksha": "Shukla",
+    "nakshatra": "Mula",
+    "masa": "Margashirsha",
+    "coming_up": [
+      {
+        "date": "2026-12-16",
+        "name": "Dhanu Sankranti"
+      }
+    ]
+  },
+  "deep_dive": null
+}
