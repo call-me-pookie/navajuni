@@ -1,0 +1,241 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T10:43:25Z",
+  "sections": [
+    {
+      "id": "packaging",
+      "title": "Advanced packaging",
+      "stories": [
+        {
+          "headline": "Rapidus unveils digital twin platform for its fab",
+          "summary": "Rapidus announced DREAM, combining manufacturing simulation, a digital twin and AI for its Hokkaido foundry, to test fab changes virtually and shorten development time.",
+          "source": "3D InCites",
+          "url": "https://www.3dincites.com/2026/12/rapidus-unveils-digital-twin-integration-platform/",
+          "why": "Virtual process testing could speed ramp of new packaging and chiplet-related flows at new fabs."
+        },
+        {
+          "headline": "Toppan adds next-generation FC-BGA substrate line in Singapore",
+          "summary": "Toppan is adding a production line for advanced flip-chip BGA substrates at its Singapore site.",
+          "source": "SemiEngineering (Toppan release)",
+          "url": "https://www.holdings.toppan.com/ja/news/2026/12/newsrelease261208_1.html",
+          "why": "More substrate capacity outside Japan and Taiwan eases a key supply limit for large AI chip packages."
+        },
+        {
+          "headline": "AT&S signs $400M+ substrate capacity deal with a US hyperscaler",
+          "summary": "AT&S said a major US hyperscaler secured IC substrate capacity in a deal worth over $400 million, covering plants in Malaysia and China.",
+          "source": "AT&S",
+          "url": "https://ats.net/en/press/major-us-hyperscaler-secures-ats-capacity-in-usd-400-million-deal/",
+          "why": "Customers are now pre-buying substrate capacity, a sign substrates remain a bottleneck for AI packages."
+        },
+        {
+          "headline": "Japan's NEDO reports void-free 300mm hybrid bonding at 200C or below",
+          "summary": "NEDO and partners reported void-free 300mm wafer bonding at or below 200C, plus low-resistance hybrid bonding for 3D stacking.",
+          "source": "NEDO",
+          "url": "https://www.nedo.go.jp/news/press/AA5_101985.html",
+          "why": "Lower bonding temperature reduces thermal stress and warpage, which matters for stacking dissimilar materials."
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "title": "Semiconductor industry",
+      "stories": [
+        {
+          "headline": "Nvidia's Huang pledges new safeguards against chip diversion to China",
+          "summary": "Huang told a House committee Nvidia will keep ownership of systems supplied to regional cloud providers, inspect them and require end-user disclosure.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china"
+        },
+        {
+          "headline": "Asian chip stocks plunge on AI doubts and US rate hike",
+          "summary": "Taiwan's Taiex fell 5.3% and Korea's Kospi 5.4%, with SK Hynix down 8.1%, after the Fed raised rates to 4-4.25% and signaled more hikes.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors"
+        },
+        {
+          "headline": "SEMI sees chip equipment sales hitting $279B in 2028",
+          "summary": "SEMI forecasts equipment sales of $182B in 2026, up 35%, and a record Q3 billings figure of about $49B, up 45%.",
+          "source": "SEMI",
+          "url": "https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-279-billion-dollars-in-2028-semi-reports"
+        },
+        {
+          "headline": "Bel Fuse expands manufacturing in India to diversify from China",
+          "summary": "Bel Fuse is adding production capacity and a sales office in India, targeting data center, rail and industrial customers.",
+          "source": "EE Times",
+          "url": "https://www.eetimes.com/bel-fuse-expands-india-manufacturing-as-it-diversifies-from-china/"
+        }
+      ]
+    },
+    {
+      "id": "visa",
+      "title": "Immigration & visa",
+      "stories": [
+        {
+          "headline": "DHS ends family reunification parole for seven countries",
+          "summary": "From Dec 11, parole ends for nationals of Colombia, Cuba, Ecuador, El Salvador, Guatemala, Haiti and Honduras, with termination notices and 60 days to leave.",
+          "source": "USCIS",
+          "url": "https://www.uscis.gov/newsroom/news-releases/dhs-terminates-chain-migration-loopholes-prone-to-fraud-and-abuse-threats-to-national-security"
+        },
+        {
+          "headline": "DHS terminates Temporary Protected Status for Lebanon",
+          "summary": "DHS said hostilities have eased enough that the 2024 designation no longer applies; it ends 60 days after the Federal Register notice.",
+          "source": "USCIS",
+          "url": "https://www.uscis.gov/newsroom/news-releases/dhs-terminates-temporary-protected-status-for-lebanon"
+        },
+        {
+          "headline": "New rule: report address changes to USCIS within 10 days",
+          "summary": "Most noncitizens must report address changes directly to USCIS within 10 days from Jan 8, 2027; failure is a misdemeanor with fines up to $5,000.",
+          "source": "USCIS",
+          "url": "https://www.uscis.gov/newsroom/alerts/uscis-updated-guidance-on-address-reporting-requirements"
+        },
+        {
+          "headline": "Labor Dept rule raising H-1B and PERM wages clears White House review",
+          "summary": "A proposed rule to raise required wages for H-1B and PERM hires has cleared White House review and can now be published.",
+          "source": "Bloomberg Law",
+          "url": "https://news.bloomberglaw.com/daily-labor-report/h-1b-mandated-worker-wage-overhaul-clears-white-house-review"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "US & world",
+      "stories": [
+        {
+          "headline": "Iran guard says two oil tankers hit mines in Hormuz Strait",
+          "summary": "Iran's Revolutionary Guards say two tankers exploded after hitting mines, one near Qeshm Island and one in the eastern strait.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit"
+        },
+        {
+          "headline": "US House votes again to end war on Iran",
+          "summary": "Four Republicans backed the House measure to end the Iran war in another vote.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans"
+        },
+        {
+          "headline": "Eisenkot replaces Netanyahu as Israeli prime minister",
+          "summary": "World leaders reacted as Gadi Eisenkot moved to lead Israel after Netanyahu was removed as prime minister.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel"
+        },
+        {
+          "headline": "US and South Korea to resume nuclear submarine and fuel talks",
+          "summary": "The two countries agreed to restart stalled talks, about six months after the first round in Seoul.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks"
+        },
+        {
+          "headline": "Sindarov, 21, wins World Chess Championship",
+          "summary": "Uzbekistan's Javokhir Sindarov beat India's Gukesh Dommaraju to become world champion.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India: politics & policy",
+      "right": [
+        {
+          "headline": "Yogi Adityanath hails delimitation bill, seeks all-party support",
+          "summary": "The UP chief minister called the bill a historic decision and asked all parties in the assembly to back it.",
+          "source": "Republic World",
+          "url": "https://www.republicworld.com/india/a-historic-decision-cm-yogi-hails-delimitation-bill-seeks-all-party-support-in-up-assembly-2026-12-11-143026"
+        },
+        {
+          "headline": "Congress sets Dec 17 deadline for SP seat-sharing deal",
+          "summary": "Congress gave the Samajwadi Party until December 17 to settle UP 2027 seats or it may contest alone.",
+          "source": "Republic World",
+          "url": "https://www.republicworld.com/india/up-elections-2027-congress-sets-december-17-deadline-for-sp-seat-sharing-deal-warns-it-may-contest-alone-2026-12-11-143028"
+        },
+        {
+          "headline": "West Bengal Assembly passes resolution to rename state Paschimbanga",
+          "summary": "The proposal now goes to the Centre.",
+          "source": "Republic World",
+          "url": "https://www.republicworld.com/india/west-bengal-assembly-passes-resolution-to-rename-state-as-paschimbanga-proposal-sent-to-centre-2026-12-10-142975"
+        },
+        {
+          "headline": "Election Commission to webcast all 3,078 Manipur polling stations",
+          "summary": "The EC announced webcasting at every polling station for the 2027 Manipur elections.",
+          "source": "Republic World",
+          "url": "https://www.republicworld.com/india/manipur-polls-2027-ec-announces-webcasting-at-all-3078-polling-stations-2026-12-11-143034"
+        }
+      ],
+      "left": [
+        {
+          "headline": "Rahul Gandhi warns corporates 'you're next' over Tata Sons listing",
+          "summary": "Gandhi called the listing forced after Tata Sons told the RBI it would meet the listing requirement within 180 days.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1097690/youre-next-guys-rahul-gandhi-to-corporates-on-forced-listing-of-tata-sons"
+        },
+        {
+          "headline": "FIR against AISA's Neha Bora over delimitation bill and SIR protest",
+          "summary": "Delhi police filed a case against the student leader and others; at least 10 demonstrators were told to appear for questioning.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1097686/fir-against-aisas-neha-bora-others-over-delimitation-bill-sir-protest-in-delhi"
+        },
+        {
+          "headline": "US panel says Modi's Canada visit comes amid religious freedom curbs",
+          "summary": "A US panel cites mob attacks, expulsions of Muslims and transnational repression of Sikhs.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1097693/modis-canada-visit-happening-amid-indias-curbs-of-religious-freedom-says-us-panel"
+        },
+        {
+          "headline": "Historian Faisal Devji withdraws from Kolkata lectures",
+          "summary": "Devji pulled out after a Hindutva campaign objected, mainly to a talk on Muhammad Iqbal.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1097695/historian-faisal-devji-withdraws-from-kolkata-lectures-after-hindutva-campaigns-opposition-reports"
+        }
+      ]
+    },
+    {
+      "id": "mumbai",
+      "title": "Mumbai",
+      "stories": [
+        {
+          "headline": "Congress's Patole questions FDA food outlet crackdown in Mumbai",
+          "summary": "Patole asks if the drive is driven by publicity and notes less enforcement in Vidarbha.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/focusing-on-gaining-popularity-nana-patole-questions-tukaram-mundhe-led-fdas-crackdown-on-food-outlets-in-mumbai-cites-lack-of-similar-action-in-vidarbha"
+        },
+        {
+          "headline": "Gauri Khan moves Bombay High Court over Torii licence suspension",
+          "summary": "She is challenging the FDA's suspension after an inspection reportedly found food safety violations.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/gauri-khan-moves-bombay-high-court-against-fda-over-suspension-of-torii-restaurants-licence-mumbai-news"
+        },
+        {
+          "headline": "Bhiwandi warehouse fire controlled after nearly 12 hours",
+          "summary": "The blaze at a plastics storage facility was contained, but two people remain critical.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/bhiwandi-warehouse-fire-brought-under-control-after-nearly-12-hours-of-firefighting-2-remain-critical-with-severe-burns"
+        },
+        {
+          "headline": "NCP (SP) cancels Sharad Pawar's birthday events amid drought",
+          "summary": "The party will run drought relief activities across the state instead.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/ncp-sp-cancels-sharad-pawars-87th-birthday-celebrations-amid-maharashtra-drought-announces-relief-activities-across-the-state"
+        },
+        {
+          "headline": "Aarey Music Festival opens for three days",
+          "summary": "Mumbai's open-air music festival began Friday.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/lifestyle/aarey-music-festival-2026-mumbais-three-day-open-air-music-celebration-begins-today-all-you-need-to-know"
+        }
+      ]
+    }
+  ],
+  "panchang": {
+    "tithi": "Shukla Tritiya",
+    "paksha": "Shukla",
+    "nakshatra": "Purva Ashadha",
+    "masa": "Margashirsha",
+    "coming_up": [
+      {
+        "date": "2026-12-16",
+        "name": "Dhanu Sankranti"
+      }
+    ]
+  },
+  "deep_dive": null
+}
