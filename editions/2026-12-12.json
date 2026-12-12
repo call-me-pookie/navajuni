@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T10:32:38Z",
+  "sections": [
+    {
+      "id": "packaging",
+      "title": "Advanced packaging",
+      "stories": [
+        {
+          "headline": "AT&S signs $400M+ IC substrate capacity deal with US hyperscaler",
+          "summary": "Austrian substrate maker AT&S said a major US hyperscaler will secure capacity in a deal worth more than $400 million, expanding IC substrate production in Malaysia and China.",
+          "source": "AT&S",
+          "url": "https://ats.net/en/press/major-us-hyperscaler-secures-ats-capacity-in-usd-400-million-deal/",
+          "why": "Large substrate orders show AI package demand is tying up organic substrate supply, one reason glass cores are being pushed."
+        },
+        {
+          "headline": "Japan groups show void-free wafer bonding at 200C or below",
+          "summary": "NEDO and partners reported void-free 300mm wafer bonding at 200C or lower, along with low-resistance hybrid bonding results.",
+          "source": "NEDO",
+          "url": "https://www.nedo.go.jp/news/press/AA5_101985.html",
+          "why": "Lower-temperature bonding eases warpage and thermal budget limits for stacked chiplets and hybrid bonding lines."
+        },
+        {
+          "headline": "Nikon and Deca team up on maskless lithography for packages",
+          "summary": "The two firms signed an agreement to combine Deca's adaptive patterning with Nikon's maskless lithography, so wiring can adjust to die shifts in fan-out packages.",
+          "source": "Nikon",
+          "url": "https://www.nikon.com/company/news/2026/1207_01/",
+          "why": "Adaptive patterning targets die-shift error, a yield limiter in panel-level and large-format fan-out processing."
+        },
+        {
+          "headline": "TOPPAN adds next-generation FC-BGA substrate line in Singapore",
+          "summary": "TOPPAN plans a new production line for advanced FC-BGA substrates at its Singapore site.",
+          "source": "TOPPAN",
+          "url": "https://www.holdings.toppan.com/ja/news/2026/12/newsrelease261208_1.html",
+          "why": "More substrate capacity outside Taiwan and Japan eases a key chokepoint in the AI chiplet supply chain."
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "title": "Semiconductor industry",
+      "stories": [
+        {
+          "headline": "Nvidia to lease advanced AI chips to regional clouds to curb smuggling",
+          "summary": "Nvidia plans to keep ownership of its newest chips, starting with Vera Rubin, and lease them to regional cloud providers rather than sell them outright.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin"
+        },
+        {
+          "headline": "Nvidia warns of possible export-control fines over Taiwan shipments",
+          "summary": "Nvidia said it could face material penalties over chip shipments to a customer in Taiwan and plans to self-report any violations.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-warns-it-may-face-export-control-fines-over-shipments-to-taiwan-customer-company-vows-to-self-report-any-violations-says-penalties-reasonably-possible-and-could-be-material"
+        },
+        {
+          "headline": "Chip Industry Week in Review: Intel 14A yields, record equipment sales",
+          "summary": "This week's roundup covers Intel's better-than-expected 14A SRAM yields, record chip equipment sales and growing regulatory scrutiny of Nvidia.",
+          "source": "SemiEngineering",
+          "url": "https://semiengineering.com/chip-industry-week-in-review-167/"
+        }
+      ]
+    },
+    {
+      "id": "visa",
+      "title": "Immigration & visa",
+      "stories": [
+        {
+          "headline": "DHS ends Temporary Protected Status for Lebanon",
+          "summary": "DHS announced it is terminating TPS for Lebanon, saying the status was meant to be temporary.",
+          "source": "USCIS",
+          "url": "https://www.uscis.gov/newsroom/news-releases/dhs-terminates-temporary-protected-status-for-lebanon"
+        },
+        {
+          "headline": "DHS ends Family Reunification Parole for seven countries",
+          "summary": "Starting December 11, DHS ends the Family Reunification Parole program for nationals of seven countries, citing fraud and national security concerns.",
+          "source": "USCIS",
+          "url": "https://www.uscis.gov/newsroom/news-releases/dhs-terminates-chain-migration-loopholes-prone-to-fraud-and-abuse-threats-to-national-security"
+        },
+        {
+          "headline": "USCIS updates address-change reporting guidance",
+          "summary": "USCIS clarified the duty of noncitizens in the US to report address changes and the consequences of not doing so.",
+          "source": "USCIS",
+          "url": "https://www.uscis.gov/newsroom/alerts/uscis-updated-guidance-on-address-reporting-requirements"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "US & world",
+      "stories": [
+        {
+          "headline": "US stocks fall sharply as inflation stays high",
+          "summary": "The S&P 500 fell about 2.9% after November inflation stayed elevated, with investors worried about AI spending and higher interest rates.",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise"
+        },
+        {
+          "headline": "Oil falls to lowest since August on hopes Iran conflict eases",
+          "summary": "Oil dropped on hopes the Iran conflict could ease, while global stocks fell on fears of further US rate increases.",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates"
+        },
+        {
+          "headline": "At least 29 killed in attacks in Ukraine",
+          "summary": "Attacks killed at least 29 people, including 25 in strikes on buses in one city; President Zelensky condemned the Russian strikes.",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do"
+        },
+        {
+          "headline": "Ryanair reports breach affecting about 500,000 passengers",
+          "summary": "Ryanair disclosed a data breach affecting roughly 500,000 passengers; UK site Gumtree reported a separate incident.",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India: politics & policy",
+      "right": [
+        {
+          "headline": "Organiser: new delimitation and women's quota bills strengthen North-South trust",
+          "summary": "The pro-government weekly argues the bills passed by Parliament enable 33% women's reservation by 2029 and, by freezing inter-state seat ratios until 2051, ease southern fears of losing representation.",
+          "source": "Organiser",
+          "url": "https://organiser.org/2026/12/09/431605/bharat/expanding-the-house-consolidating-growth-how-the-delimitation-nari-shakti-bills-reshape-unity-growth-and-politics/"
+        }
+      ],
+      "left": [
+        {
+          "headline": "Karnataka passes bill to repeal BJP's anti-conversion law",
+          "summary": "The Congress-led government is repealing the 2022 law that set jail terms for forced conversion; the BJP and Hindu groups oppose the move.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1097702/karnataka-passes-bill-to-repeal-bjps-anti-conversion-law"
+        },
+        {
+          "headline": "Ahead of polls, UP announces Rs 20,000 aid scheme for three crore women",
+          "summary": "Uttar Pradesh announced a cash aid scheme; opposition leader Akhilesh Yadav accused the BJP government of loading debt onto women.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1097709/ahead-of-polls-up-announces-rs-20000-aid-scheme-for-three-crore-women"
+        },
+        {
+          "headline": "Maharashtra records 1,216 farmer suicides in six months",
+          "summary": "Farmer suicides were reported from January to June, and a later monsoon deficit has caused drought across 88% of the state.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1097707/maharashtra-records-1216-farmer-suicides-in-six-months"
+        },
+        {
+          "headline": "Bail pleas of Umar Khalid and Sharjeel Imam questioned",
+          "summary": "An analysis asks whether bail decisions in these cases are being shaped by public image more than by legal precedent.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/article/1097652/in-bail-pleas-of-umar-khalid-and-sharjeel-imam-is-face-law-overriding-case-law"
+        }
+      ]
+    },
+    {
+      "id": "mumbai",
+      "title": "Mumbai",
+      "stories": [
+        {
+          "headline": "BMC floats Rs 142.59 crore tenders for nullah desilting",
+          "summary": "Bids invited for drain and nullah desilting in the eastern suburbs, with a May 31 completion target.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-bmc-floats-14259-crore-tenders-for-nullah-desilting-in-eastern-suburbs-targets-may-31-deadline"
+        },
+        {
+          "headline": "Bombay HC: civic bodies cannot reserve private land indefinitely",
+          "summary": "The court held that civic bodies cannot keep private land reserved for public projects without acquiring it.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/civic-bodies-cannot-indefinitely-reserve-private-land-for-public-projects-without-acquisition-bombay-hc"
+        },
+        {
+          "headline": "Mumbai haze persists, air quality in unhealthy range",
+          "summary": "A cooler 24C morning came with haze and an unhealthy air quality index.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-weather-update-city-wakes-up-to-cooler-morning-at-24c-but-haze-persists-aqi-stands-in-unhealthy-range"
+        },
+        {
+          "headline": "Mumbai to host 70th All India Police Duty Meet from December 15",
+          "summary": "About 1,500 personnel from 29 forces will take part.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-to-host-70th-all-india-police-duty-meet-from-december-15-nearly-1500-personnel-from-29-forces-to-participate"
+        }
+      ]
+    }
+  ],
+  "panchang": {
+    "tithi": "Shukla Chaturthi",
+    "paksha": "Shukla",
+    "nakshatra": "Uttara Ashadha",
+    "masa": "Margashirsha",
+    "coming_up": [
+      {
+        "date": "2026-12-16",
+        "name": "Dhanu Sankranti"
+      }
+    ]
+  },
+  "deep_dive": null
+}
