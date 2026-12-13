@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T10:33:46Z",
+  "sections": [
+    {
+      "id": "packaging",
+      "title": "Advanced packaging",
+      "stories": [
+        {
+          "headline": "Intel sets January opening for Penang packaging plant",
+          "summary": "Intel's first plant at its Penang, Malaysia advanced packaging complex opens in January 2027, with about $2.7 billion planned for 2027-2028. It also finished its first EMIB-T customer tape-out, with volume ramp in 2027.",
+          "source": "TrendForce",
+          "url": "https://www.trendforce.com/news/2026/12/11/news-intel-sets-january-opening-for-penang-plant-inside-its-global-advanced-packaging-push/",
+          "why": "More non-Taiwan packaging capacity and a bridge-based option beyond CoWoS for chiplet products."
+        },
+        {
+          "headline": "AT&S signs $400 million substrate capacity deal with US hyperscaler",
+          "summary": "Austrian substrate maker AT&S agreed a deal worth over $400 million with a major US cloud company to expand IC substrate capacity in Malaysia and China.",
+          "source": "AT&S",
+          "url": "https://ats.net/en/press/major-us-hyperscaler-secures-ats-capacity-in-usd-400-million-deal/",
+          "why": "Substrate supply is a bottleneck for large AI packages, so customer-funded capacity shapes who gets parts."
+        },
+        {
+          "headline": "Japanese project shows void-free wafer bonding at 200C or below",
+          "summary": "NEDO and RaaS reported void-free 300mm wafer bonding at or below 200 degrees C, plus low-resistance hybrid bonding.",
+          "source": "NEDO",
+          "url": "https://www.nedo.go.jp/news/press/AA5_101985.html",
+          "why": "Lower bonding temperature eases warpage and thermal budget limits for hybrid-bonded stacks."
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "title": "Semiconductor industry",
+      "stories": [
+        {
+          "headline": "Nvidia filing: H200 China shipments halted, $400M inventory charge",
+          "summary": "Nvidia's delayed 10-Q shows it stopped H200 shipments to China, is not pursuing licenses for the successor chip, and took a $400 million charge. It also discloses SEC, DOJ and Commerce probes.",
+          "source": "TrendForce",
+          "url": "https://www.trendforce.com/news/2026/12/10/news-nvidias-delayed-10-q-h200-china-shipments-halted-successor-licenses-not-being-pursued-key-takeaways/"
+        },
+        {
+          "headline": "SanDisk sees softer consumer demand, flat 2027 bit demand",
+          "summary": "SanDisk said consumer demand weakened over the past 2-3 months and expects flat to slightly lower bit demand growth in 2027.",
+          "source": "TrendForce",
+          "url": "https://www.trendforce.com/news/2026/12/11/news-sandisk-flags-softer-consumer-demand-over-past-2-3-months-sees-flat-to-slightly-lower-bit-demand-in-2027/"
+        },
+        {
+          "headline": "US trade body opens DDR5 and SSD patent probe",
+          "summary": "The US International Trade Commission launched a patent investigation into DDR5 memory and SSDs, raising import risk for Kingston and Lenovo.",
+          "source": "TrendForce",
+          "url": "https://www.trendforce.com/news/2026/12/11/news-u-s-itc-launches-ddr5-and-ssd-patent-probe-raising-import-risks-for-kingston-and-lenovo/"
+        },
+        {
+          "headline": "GlobalFoundries finalizes $300M CHIPS award for silicon photonics",
+          "summary": "GlobalFoundries and the Commerce Department finalized a CHIPS research award of up to $300 million for American silicon photonics.",
+          "source": "GlobalFoundries",
+          "url": "https://gf.com/news-and-events/news/globalfoundries-and-u-s-department-of-commerce-finalize-300-million-rd-award-to-advance-american-silicon-photonics-leadership/"
+        }
+      ]
+    },
+    {
+      "id": "visa",
+      "title": "Immigration & visa",
+      "stories": [
+        {
+          "headline": "DHS ends family-reunification parole programs for seven countries",
+          "summary": "DHS announced it is terminating parole programs it calls chain migration loopholes, covering nationals of Colombia, Cuba, Ecuador, El Salvador, Guatemala, Haiti and Honduras. Parole ends 60 days after individual notices.",
+          "source": "USCIS",
+          "url": "https://www.uscis.gov/newsroom/news-releases/dhs-terminates-chain-migration-loopholes-prone-to-fraud-and-abuse-threats-to-national-security"
+        },
+        {
+          "headline": "DHS terminates Temporary Protected Status for Lebanon",
+          "summary": "DHS announced the end of Temporary Protected Status designation for Lebanon on December 10.",
+          "source": "USCIS",
+          "url": "https://www.uscis.gov/newsroom/news-releases/dhs-terminates-temporary-protected-status-for-lebanon"
+        },
+        {
+          "headline": "Two Louisville men indicted in visa fraud conspiracy",
+          "summary": "A federal grand jury returned an indictment against two Louisville men in a visa fraud conspiracy, USCIS said on December 11.",
+          "source": "USCIS",
+          "url": "https://www.uscis.gov/newsroom/news-releases/federal-grand-jury-returns-indictment-against-two-louisville-men-in-visa-fraud-conspiracy"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "US & world",
+      "stories": [
+        {
+          "headline": "Trump says Putin agreed to two holiday ceasefires in Ukraine",
+          "summary": "Trump said Putin agreed to pauses from Dec 31 to Jan 2 and Jan 6 to 8, and that a 3,404-person prisoner exchange was finalized. Zelenskyy backed the plan and Moscow confirmed.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
+        },
+        {
+          "headline": "Canada and India conclude trade talks",
+          "summary": "Canada and India reached a free trade deal, which Canada's prime minister said will cut or eliminate tariffs on over 95 percent of trade.",
+          "source": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/canada-and-india-conclude-trade-talks-to-cut-or-eliminate-tariffs-on-over-95-of-trade-carney-says"
+        },
+        {
+          "headline": "Blast levels Serbian explosives factory",
+          "summary": "A huge explosion at a Serbian explosives factory killed at least 11 people and injured more than 1,700.",
+          "source": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1700"
+        },
+        {
+          "headline": "Ethel Caterham, the world's oldest person, dies at 117",
+          "summary": "Ethel Caterham, recognized as the world's oldest person, has died at age 117.",
+          "source": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/ethel-caterham-the-worlds-oldest-person-dies-at-117"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India: politics & policy",
+      "right": [
+        {
+          "headline": "UP Congress in-charge pays tribute to Jinnah at Rahul Gandhi rally",
+          "summary": "OpIndia reports that at a Dec 10 Mathura rally, Congress's Rajendra Pal Gautam addressed Jinnah as 'Jinnah Ji' among national leaders, and says Rahul Gandhi did not correct it and no leader present objected.",
+          "source": "OpIndia",
+          "url": "https://www.opindia.com/news-updates/up-congress-chief-pays-tribute-to-pakistans-founder/"
+        }
+      ],
+      "left": [
+        {
+          "headline": "Delimitation bill becomes law after president's assent",
+          "summary": "Scroll reports the delimitation bill became law after the president's assent. Opposition parties have said they back women's reservation but object to the delimitation provisions.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1097718/delimitation-bill-becomes-law-after-presidents-assent"
+        },
+        {
+          "headline": "Ramachandra Guha: unpopular regimes cannot be saved by gerrymandering",
+          "summary": "Scroll carries historian Ramachandra Guha arguing that if a regime is deeply unpopular, redrawing constituencies cannot help it.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/article/1097717/ramachandra-guha-if-a-regime-is-deeply-unpopular-gerrymandering-cant-help"
+        },
+        {
+          "headline": "Abhishek Banerjee's convoy attacked near Kolkata",
+          "summary": "Scroll reports the convoy was attacked near Kolkata, with the TMC alleging the BJP planted hooligans.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1097711/bengal-abhishek-banerjees-convoy-attacked-near-kolkata-tmc-alleges-bjp-planted-hooligans"
+        },
+        {
+          "headline": "Reliance agrees to pay Centre Rs 16,371 crore to settle KG basin gas dispute",
+          "summary": "Reliance agreed to pay the Centre Rs 16,371 crore to settle the long-running KG basin gas dispute, Scroll reports.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1097699/reliance-agrees-to-pay-centre-rs-16371-crore-to-settle-kg-basin-gas-dispute"
+        }
+      ]
+    },
+    {
+      "id": "mumbai",
+      "title": "Mumbai",
+      "stories": [
+        {
+          "headline": "Metro 4 launch eyed for early 2027",
+          "summary": "MMRDA targets early 2027 for Phase 1 of Metro 4 and 4A in Thane after nearly 15 months of trials. Unfinished stairs, lifts and escalators at 10 stations are holding up the safety clearance.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-metro-4-update-mmrda-eyes-early-2027-launch-after-nearly-15-months-of-trials-as-10-stations-remain-incomplete"
+        },
+        {
+          "headline": "Fadnavis targets Congress over Jinnah remark",
+          "summary": "Maharashtra CM Devendra Fadnavis attacked the Congress over the Jinnah controversy on December 13.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/what-is-in-the-congress-heart-has-now-come-to-its-lips-cm-devendra-fadnavis-targets-party-over-jinnah-controversy"
+        },
+        {
+          "headline": "13 detained at Rolling Loud India in Navi Mumbai",
+          "summary": "Thirteen people, including a customs officer, were detained at the Rolling Loud India festival over suspected intoxication.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/navi-mumbai-13-detained-at-rolling-loud-india-including-customs-officer-over-suspected-intoxication"
+        },
+        {
+          "headline": "Two killed in Samruddhi Expressway crash near Shahapur",
+          "summary": "Two people died after a car rammed a heavy vehicle and caught fire on the Samruddhi Expressway near Shahapur in Thane district.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/thane-2-killed-after-car-rams-into-heavy-vehicle-bursts-into-flames-on-samruddhi-expressway-near-shahapur"
+        }
+      ]
+    }
+  ],
+  "panchang": {
+    "tithi": "Shukla Panchami",
+    "nakshatra": "Shravana",
+    "paksha": "Shukla",
+    "masa": "Margashirsha",
+    "coming_up": [
+      {
+        "date": "2026-12-16",
+        "name": "Dhanu Sankranti"
+      },
+      {
+        "date": "2026-12-20",
+        "name": "Shukla Ekadashi"
+      }
+    ]
+  },
+  "deep_dive": null
+}
