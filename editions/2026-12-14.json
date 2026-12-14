@@ -1,0 +1,245 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T10:34:09Z",
+  "sections": [
+    {
+      "id": "packaging",
+      "title": "Advanced packaging",
+      "stories": [
+        {
+          "headline": "Japan's NEDO backs void-free wafer bonding at 200C or below",
+          "summary": "A NEDO-funded project with RaaS reports void-free 300mm wafer bonding at 200C or lower, plus low-resistance hybrid bonding for 3D stacking.",
+          "source": "NEDO",
+          "url": "https://www.nedo.go.jp/news/press/AA5_101985.html",
+          "why": "Low-temperature bonding reduces thermal stress and warpage, a key limit for stacking dies on mixed-material substrates."
+        },
+        {
+          "headline": "Resonac and NEDO show 10 micron bumps and 140mm substrates",
+          "summary": "Research outputs include 10 micron-pitch bump bonding, 1/1 micron line/space wiring and 140mm-square substrates for advanced packages.",
+          "source": "Resonac",
+          "url": "https://eu.resonac.com/0712_26/",
+          "why": "Fine RDL and larger square substrates point toward panel-level processing for chiplet packages."
+        },
+        {
+          "headline": "Nikon and Deca team up to fix die shift in packaging",
+          "summary": "The two firms signed an MOU to combine Deca's adaptive patterning with Nikon's maskless lithography to correct die placement shifts.",
+          "source": "Nikon",
+          "url": "https://www.nikon.com/company/news/2026/1207_01/",
+          "why": "Die shift in fan-out and panel processes limits RDL yield; maskless correction could help panel-level flows."
+        },
+        {
+          "headline": "AT&S signs $400M+ deal with a US hyperscaler for IC substrates",
+          "summary": "AT&S says a major US hyperscaler secured capacity in a deal worth over $400 million, expanding IC substrate output in Malaysia and China.",
+          "source": "AT&S",
+          "url": "https://ats.net/en/press/major-us-hyperscaler-secures-ats-capacity-in-usd-400-million-deal/",
+          "why": "Substrate capacity remains a bottleneck for chiplet-based AI packages; buyers are now pre-booking it."
+        },
+        {
+          "headline": "Data center scaling exposes an interconnect gap",
+          "summary": "SemiEngineering looks at how growing AI data centers are straining interconnects between chips, packages and racks.",
+          "source": "SemiEngineering",
+          "url": "https://semiengineering.com/scaling-data-centers-exposes-an-interconnect-gap/",
+          "why": "Package-level bandwidth and optical co-packaging are becoming the limit, driving 2.5D/3D and photonics integration."
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "title": "Semiconductor industry",
+      "stories": [
+        {
+          "headline": "Three charged over diverting Nvidia servers to China",
+          "summary": "The Justice Department filed a superseding indictment charging three defendants with conspiring to divert US technology, Nvidia-chip servers, to China.",
+          "source": "US Dept of Justice",
+          "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+        },
+        {
+          "headline": "Dutch lobby against US bill that could restrict ASML DUV exports",
+          "summary": "The proposed MATCH Act could tighten limits on immersion DUV tool exports to China; the Dutch trade minister is lobbying against it.",
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/asml-match-act-netherlands-washington-china-nvidia-d0054b543e6cc7ce79021e20a7278af8"
+        },
+        {
+          "headline": "Huang outlines how Nvidia would track AI chips",
+          "summary": "Jensen Huang told Congress Nvidia would keep ownership of integrated systems at regional cloud providers so it can track location and users.",
+          "source": "Business Insider",
+          "url": "https://www.businessinsider.com/jensen-huang-tells-congress-how-nvidia-will-track-ai-chips-2026-12"
+        },
+        {
+          "headline": "SEMI sees chip equipment sales hitting $279B in 2028",
+          "summary": "SEMI projects equipment sales of $182B in 2026, up 35%, and a record $279B in 2028.",
+          "source": "SEMI",
+          "url": "https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-279-billion-dollars-in-2028-semi-reports"
+        },
+        {
+          "headline": "GlobalFoundries finalizes $300M CHIPS award for photonics",
+          "summary": "GlobalFoundries and the Commerce Department finalized up to $300 million for silicon photonics R&D.",
+          "source": "GlobalFoundries",
+          "url": "https://gf.com/news-and-events/news/globalfoundries-and-u-s-department-of-commerce-finalize-300-million-rd-award-to-advance-american-silicon-photonics-leadership/"
+        }
+      ]
+    },
+    {
+      "id": "visa",
+      "title": "Immigration & visa",
+      "stories": [
+        {
+          "headline": "Labor Dept H-1B wage rule clears White House review",
+          "summary": "Bloomberg Law reports the rule, expected to raise required wages for many H-1B workers, has cleared White House review, the last step before release.",
+          "source": "Bloomberg Law",
+          "url": "https://news.bloomberglaw.com/daily-labor-report/h-1b-mandated-worker-wage-overhaul-clears-white-house-review"
+        },
+        {
+          "headline": "Tracker: most H-1B and OPT changes still proposed, not final",
+          "summary": "One tracker says wage-weighted H-1B selection is in effect, while the OPT fee rule and other changes remain proposed. Check official sources before acting.",
+          "source": "F1Jobs",
+          "url": "https://www.f1jobs.io/resources/blog/immigration-rule-status-tracker-december-2026"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "US & world",
+      "stories": [
+        {
+          "headline": "Rival rallies for and against Eisenkot's new Israeli government",
+          "summary": "Thousands rallied in Tel Aviv for and against the new government of Prime Minister Gadi Eisenkot; police said some protesters threw stones and burned tyres.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government"
+        },
+        {
+          "headline": "Vance tells CEOs the era of globalism is over",
+          "summary": "US Vice President JD Vance told business leaders that globalism is over and warned rising inequality would push the US toward socialism.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over"
+        },
+        {
+          "headline": "Israeli forces kill Palestinian girl in Gaza despite ceasefire",
+          "summary": "Al Jazeera reports Israeli forces shot a girl in central Gaza and an attack on a tent killed three more, over a year into the ceasefire.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza"
+        },
+        {
+          "headline": "Five flashpoints ahead of Trump's G20 summit",
+          "summary": "Trade, energy and wars are expected to dominate the G20 leaders' summit hosted by Trump at his Doral resort, running Dec 14-15.",
+          "source": "Malay Mail",
+          "url": "https://www.malaymail.com/news/world/2026/12/12/trade-energy-and-wars-five-flashpoints-ahead-of-trumps-g20-summit/246801"
+        },
+        {
+          "headline": "Who is attending the G20 summit in Miami",
+          "summary": "A guide to the leaders expected at the Trump-hosted G20 summit in Miami.",
+          "source": "Valley News Live",
+          "url": "https://www.valleynewslive.com/2026/12/11/see-who-is-attending-g20-summit-trump-is-hosting-miami/"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India: politics & policy",
+      "right": [],
+      "left": [
+        {
+          "headline": "Rajasthan passes Uniform Civil Code bill",
+          "summary": "Scroll reports the Rajasthan assembly passed its Uniform Civil Code bill.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1097740/rajasthan-passes-uniform-civil-code-bill"
+        },
+        {
+          "headline": "Mamata Banerjee, TMC leaders booked after attack on Abhishek convoy",
+          "summary": "Scroll reports Bengal police booked Mamata Banerjee and TMC leaders for blocking a road after an attack on Abhishek Banerjee's convoy.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1097727/bengal-mamata-banerjee-tmc-leaders-booked-for-blocking-road-after-attack-on-abhishek-convoy"
+        },
+        {
+          "headline": "Fadnavis says Adani was '100% at fault' in project cost row",
+          "summary": "Maharashtra's chief minister said the company was fully at fault in a project cost revision dispute, Scroll reports.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1097723/maharashtra-on-adani-project-cost-revision-row-fadnavis-says-company-was-100-at-fault"
+        },
+        {
+          "headline": "Sanjay Kumar Jha replaces Nitish Kumar as JD(U) chief",
+          "summary": "Scroll reports Jha takes over the party presidency from Nitish Kumar.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1097724/sanjay-kumar-jha-replaces-nitish-kumar-as-jd-u-chief"
+        }
+      ]
+    },
+    {
+      "id": "mumbai",
+      "title": "Mumbai",
+      "stories": [
+        {
+          "headline": "BMC orders probe into Kandivali's Trident Hospital approval",
+          "summary": "BMC ordered an inquiry into whether the 45-bed hospital got approval without mandatory clearances.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-bmc-orders-probe-into-kandivlis-trident-hospital-for-allegedly-securing-approval-without-mandatory-clearances"
+        },
+        {
+          "headline": "Azure outage disrupts IndiGo flights at Mumbai airport",
+          "summary": "Long queues and stranded passengers, including 12 Maharashtra MLAs, as a Microsoft outage hit IndiGo; the airline said services were stabilising.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-airport-sees-long-queues-amid-microsoft-azure-outage-indigo-says-services-gradually-stabilising-videos"
+        },
+        {
+          "headline": "Mumbai air stays poor as smog persists",
+          "summary": "The city had a cool morning but smog lingered; AQI improved slightly but stayed in the poor range.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-weather-update-city-wakes-up-to-cool-morning-but-smog-persists-aqi-improves-slightly-but-remains-poor"
+        },
+        {
+          "headline": "Central Railway night blocks at Panvel until Dec 20",
+          "summary": "Night blocks will affect several express trains through December 20.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/cr-to-operate-night-blocks-at-panvel-till-december-20-list-of-express-trains-that-will-be-affected"
+        },
+        {
+          "headline": "Gauri Khan withdraws Bombay HC plea over Torii licence action",
+          "summary": "She withdrew her petition against the FDA action on the Mumbai restaurant's licence.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/gauri-khan-withdraws-bombay-hc-plea-against-fda-action-on-mumbais-torii-restaurant-licence"
+        }
+      ]
+    }
+  ],
+  "panchang": {
+    "tithi": "Shukla Panchami",
+    "paksha": "Shukla",
+    "nakshatra": "Dhanishta",
+    "masa": "Margashirsha",
+    "coming_up": [
+      {
+        "date": "2026-12-16",
+        "name": "Dhanu Sankranti"
+      },
+      {
+        "date": "2026-12-20",
+        "name": "Shukla Ekadashi"
+      }
+    ]
+  },
+  "deep_dive": {
+    "title": "This week's deep dive",
+    "intro": "Two packaging research items (self-assembly, low-temperature bonding), a refresher on seed and barrier layers, and one interview question.",
+    "papers": [
+      {
+        "title": "Fluidic self-assembly of microLEDs at over 12,000 chiplets per minute",
+        "venue": "Nature",
+        "url": "https://www.nature.com/articles/s41586-026-11402-w",
+        "explainer": "Placing millions of tiny dies one at a time with pick-and-place is slow. German researchers instead let 18 micron by 18 micron by 2 micron microLEDs assemble themselves in a fluid onto target sites. They placed over 12,000 chiplets per minute and reached 99.92 percent yield after 75 seconds.",
+        "takeaway": "If your flow has many tiny dies, ask whether site design and fluid-driven alignment could replace serial placement."
+      },
+      {
+        "title": "Void-free 300mm wafer bonding at 200C or below",
+        "venue": "NEDO / RaaS project release",
+        "url": "https://www.nedo.go.jp/news/press/AA5_101985.html",
+        "explainer": "Wafer-to-wafer bonding normally needs heat, which adds stress and warpage in stacks of mixed materials. This NEDO project reports void-free bonding of 300mm wafers at 200C or lower, along with low-resistance hybrid bonding for 3D stacking. Lower temperature widens the choice of materials that can be stacked.",
+        "takeaway": "Track bonding anneal temperature against warpage in your own stack; a lower thermal budget may be possible."
+      }
+    ],
+    "concept": {
+      "name": "Seed and barrier layers for copper metallization",
+      "explainer": "Copper fills vias and traces by electroplating, but plating needs a conductive surface and copper must not diffuse into the surrounding material. A barrier layer, often titanium or tantalum based, blocks diffusion and helps adhesion. A thin copper seed layer on top carries the plating current. On glass, adhesion is hard because glass is smooth and chemically different from silicon, so the barrier and seed process matters a lot. Poor sidewall coverage in a deep via leaves voids, so engineers watch step coverage, seed continuity and aspect ratio."
+    },
+    "question": "A through-glass via shows voids after copper plating. Walk me through how you would find out whether the cause is the seed layer, the plating chemistry, or the via shape, in 60-90 seconds."
+  }
+}
