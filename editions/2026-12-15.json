@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T10:32:41Z",
+  "sections": [
+    {
+      "id": "packaging",
+      "title": "Advanced packaging",
+      "stories": [
+        {
+          "headline": "Gain-cell memory studied for 2.5D AI accelerators",
+          "summary": "Semiconductor Engineering's Dec. 15 technical paper roundup covers research on compact gain-cell memory placed beside compute chiplets on 2.5D packages for AI chips.",
+          "source": "Semiconductor Engineering",
+          "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-15/",
+          "why": "Shows memory and compute are being co-designed around 2.5D packages, which raises interposer and chiplet bonding demands."
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "title": "Semiconductor industry",
+      "stories": [
+        {
+          "headline": "US sets worldwide export limits on backside power chip tools",
+          "summary": "Tom's Hardware reports new US export controls on design software and process recipes for backside power delivery, affecting Intel's overseas fabs and TSMC A16 customers.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/u-s-imposes-worldwide-export-curbs-on-backside-power-delivery-eda-tools-and-process-node-recipes-rules-hit-intels-overseas-fabs-and-tsmc-a16-customers"
+        },
+        {
+          "headline": "SMIC co-founder says China is 5-6 years behind TSMC",
+          "summary": "A co-founder of SMIC says China's chipmaking gap with TSMC has grown from about one year at its best, and blames US limits on chipmaking equipment.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment"
+        }
+      ]
+    },
+    {
+      "id": "visa",
+      "title": "Immigration & visa",
+      "stories": [
+        {
+          "headline": "Proposed H-1B fee could leave 55,000 places unused yearly",
+          "summary": "Business Standard reports on a proposed H-1B fee of roughly Rs 95 lakh (about $103,000) and estimates around 55,000 places could go unused each year.",
+          "source": "Business Standard",
+          "url": "https://www.business-standard.com/immigration/rs-95-lakh-h-1b-visa-fee-plan-55-000-places-may-go-unused-every-year-126121500370_1.html"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "US & world",
+      "stories": [
+        {
+          "headline": "Iran says more tankers hit mines",
+          "summary": "Iran mocks a US claim that it is protecting shipping as more tankers reportedly strike mines, in Al Jazeera's live coverage of the Iran war.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks"
+        },
+        {
+          "headline": "Israel strikes Lebanon under new government",
+          "summary": "Israel carried out its first attack in Lebanon since the new Eisenkot government took office.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government"
+        },
+        {
+          "headline": "Colombia cuts ties with Cuba and Nicaragua",
+          "summary": "Colombia ended diplomatic relations with both countries and ordered their diplomats to leave.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave"
+        },
+        {
+          "headline": "Venezuela announces its largest presidential pardon",
+          "summary": "Acting President Delcy Rodriguez announced a major pardon amid US and opposition pressure to free political prisoners.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon"
+        },
+        {
+          "headline": "North Korea sets nuclear programme goals",
+          "summary": "North Korea announced goals for its nuclear programme, rejecting calls to give up its weapons.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India: politics & policy",
+      "right": [],
+      "left": [
+        {
+          "headline": "Fadnavis says Adani was '100% at fault' on project cost row",
+          "summary": "Scroll reports Maharashtra's chief minister placed full blame on Adani over a revised project cost figure.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1097723/maharashtra-on-adani-project-cost-revision-row-fadnavis-says-company-was-100-at-fault"
+        }
+      ]
+    },
+    {
+      "id": "mumbai",
+      "title": "Mumbai",
+      "stories": [
+        {
+          "headline": "BJP MLA seeks QR codes and fire marshals in big Mumbai buildings",
+          "summary": "Mihir Kotecha wants mandatory QR codes, quarterly audits and fire marshals in major buildings.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-fire-safety-overhaul-bjp-mla-mihir-kotecha-seeks-mandatory-qr-codes-quarterly-audits-fire-marshals-in-major-buildings"
+        },
+        {
+          "headline": "Youths do stunts on moving Ajmer Express at Bandra Terminus",
+          "summary": "A video of the dangerous stunts went viral amid the Urs rush.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-youth-perform-dangerous-stunts-on-moving-ajmer-express-at-bandra-terminus-video-goes-viral-amid-urs-rush"
+        },
+        {
+          "headline": "Over 80 evacuated after part of Thane building collapses",
+          "summary": "Part of the 40-year-old Sangam Sadan in Wagle Estate collapsed, injuring a woman.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/thane-over-80-residents-evacuated-after-portion-of-40-year-old-sangam-sadan-in-wagle-estate-collapses-injuring-woman"
+        },
+        {
+          "headline": "Bhiwandi retired cop loses Rs 95 lakh in digital arrest scam",
+          "summary": "Fake NIA officers cheated the retired police officer; one person was arrested.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/bhiwandi-digital-arrest-scam-fake-nia-officers-dupe-retired-cop-of-95-lakh-using-250-crore-pfi-claim-1-arrested"
+        },
+        {
+          "headline": "MSRTC adds 200 Tuljai luxury Volvo AC buses",
+          "summary": "The state bus corporation launched sleeper and seating Volvo buses.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/maharashtra-msrtc-launches-tuljai-luxury-volvo-sleeper-seating-buses-to-add-200-modern-ac-buses-to-its-fleet"
+        }
+      ]
+    }
+  ],
+  "panchang": {
+    "tithi": "Shukla Shashthi",
+    "paksha": "Shukla",
+    "nakshatra": "Shatabhisha",
+    "masa": "Margashirsha",
+    "coming_up": [
+      {
+        "date": "2026-12-16",
+        "name": "Dhanu Sankranti"
+      },
+      {
+        "date": "2026-12-20",
+        "name": "Shukla Ekadashi"
+      }
+    ]
+  },
+  "deep_dive": null
+}
