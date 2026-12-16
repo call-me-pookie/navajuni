@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T10:32:51Z",
+  "sections": [
+    {
+      "id": "packaging",
+      "title": "Advanced packaging",
+      "stories": [
+        {
+          "headline": "TSMC roadmap aims for big AI memory bandwidth jump by 2029",
+          "summary": "TSMC's roadmap reportedly targets about 830x more AI memory bandwidth by 2029 using 3D-stacked SRAM, with CoWoS scaling to 24 HBM5E stacks on very large interposers.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram-cowos-roadmap-scales-to-24-hbm5e-stacks-on-massive-interposers-over-12-000-mm2",
+          "why": "Larger interposers and stacked memory raise demand for panel-level and glass-based substrates."
+        },
+        {
+          "headline": "Huawei details 5-layer hybrid-bonded custom HBM design",
+          "summary": "Huawei will present a custom HBM with 64 channels and a 4,096-bit interface, double the width of HBM4, built from five hybrid-bonded layers.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits",
+          "why": "Shows hybrid bonding being used to widen memory interfaces when leading-edge process nodes are out of reach."
+        },
+        {
+          "headline": "Gain-cell memory studied for efficient LLM inference on 2.5D chiplets",
+          "summary": "A USC, Stanford and Yale paper explores gain-cell memory in 2.5D chiplet packages to cut the energy used for running large language models.",
+          "source": "SemiEngineering",
+          "url": "https://semiengineering.com/gain-cell-memory-for-energy-efficient-llm-inference-on-2-5d-chiplet-architectures-usc-stanford-yale/",
+          "why": "Memory-on-package choices drive interposer routing and chiplet partitioning decisions."
+        },
+        {
+          "headline": "Microscopic LED chiplets assembled by fluid self-assembly",
+          "summary": "Researchers describe integrating microLED chiplets using fluidic self-assembly, letting tiny parts settle into place without pick-and-place.",
+          "source": "SemiEngineering",
+          "url": "https://semiengineering.com/integration-of-microled-chiplets-using-fluidic-self-assembly/",
+          "why": "Self-assembly is one path to placing very small chiplets at high density and yield."
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "title": "Semiconductor industry",
+      "stories": [
+        {
+          "headline": "Nvidia suspends China shipments of permitted AI chips",
+          "summary": "Nvidia has paused shipments of AI chips that US export rules allow in China and cancelled planned RTX Pro 5500 servers, amid more scrutiny of its China business.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business"
+        },
+        {
+          "headline": "US adds worldwide export curbs on backside power chip design tools",
+          "summary": "New US rules limit exports of backside power delivery design software and process recipes, affecting Intel's overseas fabs and TSMC A16 customers.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/u-s-imposes-worldwide-export-curbs-on-backside-power-delivery-eda-tools-and-process-node-recipes-rules-hit-intels-overseas-fabs-and-tsmc-a16-customers"
+        },
+        {
+          "headline": "Samsung reportedly speeds up 48GB HBM4E to March 2027",
+          "summary": "Samsung is said to have pulled in its 48GB HBM4E timeline, keeping a head start over SK hynix despite reported Nvidia Rubin Ultra cuts.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts"
+        },
+        {
+          "headline": "SMIC co-founder says China is five or six years behind TSMC",
+          "summary": "A SMIC co-founder says the gap has grown from about one year at best, blaming US limits on chipmaking equipment.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment"
+        }
+      ]
+    },
+    {
+      "id": "visa",
+      "title": "Immigration & visa",
+      "stories": [
+        {
+          "headline": "India says US trade deal does not cover H-1B visas or green cards",
+          "summary": "Commerce Minister Piyush Goyal said the interim India-US trade agreement leaves out H-1B and green card matters, since immigration is not part of trade deals.",
+          "source": "Business Today",
+          "url": "https://businesstoday.in/nri/visa/story/immigration-is-not-part-of-trade-deal-piyush-goyal-clarifies-on-h-1b-visas-green-cards-573562-2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "US & world",
+      "stories": [
+        {
+          "headline": "Russia hits Ukraine as biggest prisoner swap goes on",
+          "summary": "Deadly Russian attacks continued on Ukraine while the largest prisoner exchange of the war was under way.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
+        },
+        {
+          "headline": "Iranian army official threatens preemptive action against US vessels",
+          "summary": "An Iranian army official warned of preemptive operations against US ships as Tehran moves to break a blockade, per Al Jazeera's live coverage.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out"
+        },
+        {
+          "headline": "India coal mine blast death toll rises to 18",
+          "summary": "The death toll from a coal mine blast in India has climbed to 18.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18"
+        },
+        {
+          "headline": "Australia probes cyberattacks as PM urges AI safeguards",
+          "summary": "Australia is investigating a wave of cyberattacks while Prime Minister Albanese calls for safeguards on AI.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India: politics & policy",
+      "right": [
+        {
+          "headline": "TMC files fresh disqualification pleas against 21 MPs",
+          "summary": "Republic World reports the TMC has filed new petitions to disqualify 21 MPs over the delimitation vote; Kirti Azad says he will name the 'real traitor' on Dec 17.",
+          "source": "Republic World",
+          "url": "https://www.republicworld.com/india/tmc-moves-fresh-disqualification-pleas-against-21-mps-kirti-azad-vows-to-expose-real-traitor-on-dec-17-2026-12-16-143461"
+        },
+        {
+          "headline": "Police flag Sonia Gandhi electoral roll entry as cognizable offence",
+          "summary": "Republic World reports Delhi Police say a prima facie cognizable offence is made out over the entry and a probe can establish the truth.",
+          "source": "Republic World",
+          "url": "https://www.republicworld.com/india/sonia-gandhi-s-electoral-roll-entry-delhi-police-flags-prima-facie-cognizable-offence-says-probe-can-establish-truth-2026-12-15-143401"
+        },
+        {
+          "headline": "Tribal protesters storm Chhattisgarh Assembly; police use tear gas",
+          "summary": "Republic World reports protesters entered the Assembly premises and vandalised it, and police used tear gas and water cannons; security was later tightened.",
+          "source": "Republic World",
+          "url": "https://www.republicworld.com/india/tribal-protesters-storm-chhattisgarh-assembly-vandalise-premises-police-use-tear-gas-water-cannons-2026-12-15-143370"
+        }
+      ],
+      "left": [
+        {
+          "headline": "TMC moves to disqualify 21 MPs who backed delimitation bill",
+          "summary": "Scroll reports the TMC has moved to disqualify 21 MPs, including Kirti Azad, for supporting the delimitation bill.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1097790/tmc-moves-to-disqualify-21-mps-including-kirti-azad-for-backing-delimitation-bill"
+        },
+        {
+          "headline": "Supreme Court declines interim bail for Umar Khalid, Sharjeel Imam",
+          "summary": "In the 2020 Delhi riots case, the Supreme Court declined to consider interim bail for the two accused.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1097791/2020-delhi-riots-case-sc-declines-to-consider-interim-bail-for-umar-khalid-sharjeel-imam"
+        },
+        {
+          "headline": "UP challenges quashing of journalist's NSA detention",
+          "summary": "Scroll reports Uttar Pradesh has moved the Supreme Court against a High Court order that quashed the NSA detention of journalist Satyam Verma.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1097782/up-moves-sc-against-high-court-order-quashing-nsa-detention-of-journalist-satyam-verma"
+        }
+      ]
+    },
+    {
+      "id": "mumbai",
+      "title": "Mumbai",
+      "stories": [
+        {
+          "headline": "AI CCTV catches man dumping garbage in Dadar; BMC acts",
+          "summary": "A camera with automated warnings recorded a man dumping garbage in Dadar despite the alert, and the BMC took action.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-ai-enabled-cctv-camera-catches-man-dumping-garbage-in-dadar-despite-automated-warning-bmc-takes-action"
+        },
+        {
+          "headline": "IndiGo to restore daily Mumbai-Tbilisi flights from Feb 1",
+          "summary": "IndiGo will resume daily non-stop Mumbai-Tbilisi service from February 1 after a year-long suspension.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/indigo-to-restore-daily-non-stop-mumbai-tbilisi-flights-from-february-1-after-year-long-suspension"
+        },
+        {
+          "headline": "Dharavi redevelopment tied to skills, jobs and women's empowerment",
+          "summary": "Free Press Journal looks at how the project's social mission is linked to skill development, jobs and women's empowerment.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/dharavi-redevelopment-project-how-social-mission-is-transforming-lives-through-skill-development-jobs-and-women-empowerment"
+        },
+        {
+          "headline": "Bollywood security concerns rise after firing and threats",
+          "summary": "Frequent gun firings and death threats to celebrities have raised fears about safety in Mumbai's film industry.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-no-longer-safe-for-bollywood-frequent-gun-firings-death-threats-to-top-celebs-may-force-industrys-relocation"
+        }
+      ]
+    }
+  ],
+  "panchang": {
+    "tithi": "Shukla Saptami",
+    "paksha": "Shukla",
+    "nakshatra": "Purva Bhadrapada",
+    "masa": "Margashirsha",
+    "coming_up": [
+      {
+        "date": "2026-12-20",
+        "name": "Shukla Ekadashi"
+      },
+      {
+        "date": "2026-12-23",
+        "name": "Purnima"
+      }
+    ]
+  },
+  "deep_dive": null
+}
