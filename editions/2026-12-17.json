@@ -1,0 +1,214 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T10:33:07Z",
+  "sections": [
+    {
+      "id": "packaging",
+      "title": "Advanced packaging",
+      "stories": [
+        {
+          "headline": "Intel taps Toray for custom bonding machines to scale EMIB",
+          "summary": "Nikkei-sourced report says Intel is working with Toray Engineering on bonding tools for EMIB packaging, with substrate quality the main bottleneck ahead of an EMIB-T ramp in late 2027.",
+          "why": "Shows US packaging capacity is limited by substrates and bonding tools, not just by die supply.",
+          "source": "TrendForce",
+          "url": "https://trendforce.com/news/2026/12/16/news-intel-reportedly-taps-japans-toray-for-custom-bonding-equipment-to-scale-emib-amid-substrate-bottlenecks"
+        },
+        {
+          "headline": "TSMC targets 830x AI memory bandwidth by 2029 with stacked SRAM",
+          "summary": "TSMC's roadmap reportedly scales CoWoS to 24 HBM5E stacks on interposers over 12,000 square millimetres, paired with 3D-stacked SRAM.",
+          "why": "Interposers this large push warpage control, panel-level processing and glass or large-format substrates.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram-cowos-roadmap-scales-to-24-hbm5e-stacks-on-massive-interposers-over-12-000-mm2"
+        },
+        {
+          "headline": "SK Hynix weighs up to $3.1B packaging plant and R&D hub in Japan",
+          "summary": "The memory maker is reportedly looking at its first Japanese chip packaging plant instead of a full wafer fab, citing technology-transfer concerns.",
+          "why": "Packaging is becoming a separate, portable investment from wafer fabs, spreading HBM stacking capacity to new regions.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/sk-hynix-eyes-up-to-usd3-1-billion-for-its-first-japanese-chip-packaging-plant-and-r-and-d-hub-memory-giant-passed-on-a-full-wafer-fab-over-tech-transfer-concerns"
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "title": "Semiconductor industry",
+      "stories": [
+        {
+          "headline": "US sets worldwide export curbs on backside power design tools",
+          "summary": "New rules reportedly cover backside power delivery EDA tools and process recipes, affecting Intel's overseas fabs and TSMC A16 customers.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/u-s-imposes-worldwide-export-curbs-on-backside-power-delivery-eda-tools-and-process-node-recipes-rules-hit-intels-overseas-fabs-and-tsmc-a16-customers"
+        },
+        {
+          "headline": "Nvidia pauses China shipments of AI chips that US rules allow",
+          "summary": "Nvidia reportedly suspended shipments of chips permitted under export rules and cancelled planned RTX Pro 5500 servers amid scrutiny of its China business.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business"
+        },
+        {
+          "headline": "Apple to buy US-made Micron memory from 2028 in $8.5B deal",
+          "summary": "The two companies announced an agreement for American-made memory starting in 2028, running beyond 2030.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal"
+        },
+        {
+          "headline": "Samsung reportedly fast-tracks 48GB HBM4E to March 2027",
+          "summary": "Report says Samsung is pulling in its next high-bandwidth memory, keeping a head start over SK Hynix despite reported cuts to Nvidia's Rubin Ultra.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts"
+        }
+      ]
+    },
+    {
+      "id": "visa",
+      "title": "Immigration & visa",
+      "stories": [
+        {
+          "headline": "DHS ends Temporary Protected Status for Sudan",
+          "summary": "DHS says Sudan no longer meets the legal requirements. TPS ends February 16, 2027, and work permits are extended automatically through the 60-day transition.",
+          "source": "USCIS",
+          "url": "https://www.uscis.gov/newsroom/alerts/dhs-terminates-temporary-protected-status-for-sudan"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "US & world",
+      "stories": [
+        {
+          "headline": "Russia and Ukraine each free 500 prisoners of war",
+          "summary": "A multi-day exchange mediated by the US and UAE began and is expected to be the largest swap of the war.",
+          "source": "Democracy Now",
+          "url": "https://www.democracynow.org/2026/12/16/headlines/russia_and_ukraine_each_free_500_prisoners_of_war"
+        },
+        {
+          "headline": "Canada, Mexico and Brazil announce a trade and security bloc",
+          "summary": "The three countries, all hit by US tariffs, plan to deepen cooperation; Brazil's Lula called the tariffs unjustified.",
+          "source": "Democracy Now",
+          "url": "https://www.democracynow.org/2026/12/16/headlines/canada_mexico_and_brazil_announce_new_trade_bloc_in_the_face_of_us_tariffs"
+        },
+        {
+          "headline": "Minnesota charges Border Patrol agent in Alex Pretti shooting",
+          "summary": "Prosecutors filed two counts of second-degree murder over the January death and want Texas to extradite the agent.",
+          "source": "Democracy Now",
+          "url": "https://www.democracynow.org/2026/12/16/headlines/minnesota_prosecutors_charge_border_patrol_agent_in_fatal_shooting_of_alex_pretti"
+        },
+        {
+          "headline": "UK prime minister warns of possible AI catastrophe within months",
+          "summary": "He called for global safeguards, while President Trump opposed broad international AI regulation.",
+          "source": "Democracy Now",
+          "url": "https://www.democracynow.org/2026/12/16/headlines/uk_prime_minister_burnham_warns_catastrophic_event_using_ai_tools_could_be_weeks_away"
+        },
+        {
+          "headline": "Venezuela's acting president pardons over 1,000 prisoners",
+          "summary": "Delcy Rodriguez called it the largest presidential pardon in the country's history; dozens have already been released.",
+          "source": "Democracy Now",
+          "url": "https://www.democracynow.org/2026/12/16/headlines/venezuelas_acting_president_rodriguez_announces_pardons_for_over_1_000_prisoners_accused_of_violence_and_political_crimes"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India: politics & policy",
+      "right": [
+        {
+          "headline": "India and EU sign free trade agreement in Brussels",
+          "summary": "OpIndia reports the pact was signed December 16 with preferential access across 96.8% of EU tariff lines and 90.7% of Indian exports duty-free from day one.",
+          "source": "OpIndia",
+          "url": "https://www.opindia.com/news-updates/india-eu-sign-mother-all-trade-deals-brussels/"
+        },
+        {
+          "headline": "Modi hails India-EU deal as start of a 'new golden age'",
+          "summary": "Republic World reports Modi pitched bigger trade, technology and defence ties after the signing.",
+          "source": "Republic World",
+          "url": "https://www.republicworld.com/global-news/new-golden-age-begins-pm-modi-hails-historic-india-eu-fta-signing-pitches-bigger-trade-technology-defence-ties-2026-12-16-143497"
+        },
+        {
+          "headline": "Chandra Shekhar Aazad files defamation case against Rahul Gandhi",
+          "summary": "OpIndia covers the complaint over Gandhi's remarks about Aazad's stance on the delimitation bill.",
+          "source": "OpIndia",
+          "url": "https://www.opindia.com/news-updates/chandra-shekhar-aazad-defamation-complaint-rahul-gandhi/"
+        }
+      ],
+      "left": [
+        {
+          "headline": "India and EU sign trade deal after nearly two decades of talks",
+          "summary": "Scroll reports tariffs fall on nearly 97% of European exports to India while over 99% of Indian exports get liberalised access to the EU.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1097801/india-european-union-sign-trade-deal"
+        },
+        {
+          "headline": "MP Chandra Shekhar Azad files defamation complaint against Rahul Gandhi",
+          "summary": "The complaint targets a 'traitor' remark linked to accusations he took bribes to back the delimitation bill.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1097808/mp-chandra-shekhar-azad-files-defamation-complaint-against-rahul-gandhi-others-for-traitor-remark"
+        },
+        {
+          "headline": "Punjab assembly demands Gujarat CM's dismissal over gurdwara demolition",
+          "summary": "The resolution follows a December 8 anti-encroachment drive in Visnagar that demolished a place of worship.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1097805/punjab-passes-resolution-demanding-gujarat-cms-dismissal-over-gurdwara-demolition"
+        },
+        {
+          "headline": "Supreme Court extends Delhi voter-roll revision deadline to December 31",
+          "summary": "Enumeration forms can now be submitted 24 days later; final electoral rolls are due January 31.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1097799/delhi-sir-supreme-court-extends-deadline-to-submit-enumeration-forms-by-24-days-to-december-31"
+        }
+      ]
+    },
+    {
+      "id": "mumbai",
+      "title": "Mumbai",
+      "stories": [
+        {
+          "headline": "Second suspect held in Balaji Telefilms firing case",
+          "summary": "A second accused was taken into custody in Chittorgarh, Rajasthan; the alleged shooter is still at large.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-balaji-telefilms-firing-second-accused-jagdish-taken-into-custody-in-rajasthans-chittorgarh"
+        },
+        {
+          "headline": "Election Commission extends Maharashtra voter-roll revision form deadline",
+          "summary": "Distribution of enumeration forms now runs to December 31, with final rolls due February 1.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/maharashtra-sir-eci-extends-special-intensive-revision-enumeration-form-distribution-deadline-to-december-31-final-rolls-on-february-1"
+        },
+        {
+          "headline": "Bombay HC criticises BMC for offering pharmacy graduate an ayah's job",
+          "summary": "The court said higher education cannot be rendered meaningless in a compassionate-appointment case after the applicant's father died.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/higher-education-cannot-be-rendered-meaningless-bombay-hc-raps-bmc-for-offering-bpharm-graduate-ayahs-job-after-fathers-death"
+        },
+        {
+          "headline": "Judge steps aside in Veena Nagar redevelopment cases after bribery claim",
+          "summary": "A cooperative court judge recused from two cases, and Ashok Sarogi has sought contempt action.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/veena-nagar-redevelopment-row-mumbai-court-judge-steps-aside-after-bribery-allegation-ashok-sarogi-seeks-contempt-action"
+        },
+        {
+          "headline": "Navi Mumbai: Belapur residents rely on tankers amid low water pressure",
+          "summary": "An NGO is asking for an audit of the water supply.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/navi-mumbai-belapur-residents-turn-to-water-tankers-amid-low-pressure-ngo-seeks-supply-audit"
+        }
+      ]
+    }
+  ],
+  "panchang": {
+    "tithi": "Shukla Ashtami",
+    "paksha": "Shukla",
+    "nakshatra": "Uttara Bhadrapada",
+    "masa": "Margashirsha",
+    "coming_up": [
+      {
+        "date": "2026-12-20",
+        "name": "Shukla Ekadashi"
+      },
+      {
+        "date": "2026-12-23",
+        "name": "Purnima"
+      }
+    ]
+  },
+  "deep_dive": null
+}
