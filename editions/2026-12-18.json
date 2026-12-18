@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T10:33:24Z",
+  "sections": [
+    {
+      "id": "packaging",
+      "title": "Advanced packaging",
+      "stories": [
+        {
+          "headline": "UMC and Silicon Box show panel-level interposer with silicon bridge",
+          "summary": "The two firms demonstrated a panel-level redistribution-layer interposer with an embedded silicon bridge and deep trench capacitors, and will work on commercializing it.",
+          "source": "UMC",
+          "url": "https://www.umc.com/en/News/press_release/Content/technology_related/20261216",
+          "why": "Panel-level processing with embedded bridges is the same route glass-core and large-format substrates are chasing for bigger AI packages."
+        },
+        {
+          "headline": "Micron plans $25B HBM packaging plant in New York",
+          "summary": "Micron will invest $25 billion in Marcy, New York, for its first U.S. advanced packaging site for high-bandwidth memory, with production expected in 2031.",
+          "source": "Micron",
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx",
+          "why": "Adds a large U.S. HBM stacking and packaging site, a step toward domestic packaging capacity and supply-chain depth."
+        },
+        {
+          "headline": "TSMC's A14 node to use 4.5 micron SoIC bonding pitch",
+          "summary": "At IEDM, TSMC described a second-generation nanosheet process with about 20% more density than N2 and a 4.5 micron 3D bonding pitch, with volume production planned for late 2028.",
+          "source": "SemiEngineering",
+          "url": "https://semiengineering.com/chip-industry-week-in-review-168/",
+          "why": "Tighter hybrid-bonding pitch raises the bar for surface prep, particle control and alignment in 3D stacking."
+        },
+        {
+          "headline": "CEA-Leti and ST hybrid-bond GaN transistors onto 300mm silicon",
+          "summary": "Researchers bonded GaN RF transistors onto 300mm silicon wafers, cutting interconnect area about 12 times compared with copper pillars.",
+          "source": "CEA-Leti",
+          "url": "https://www.leti-cea.com/cea-tech/leti/english/Pages/What%27s-On/Press%20release/PR_HybridBondingST.aspx",
+          "why": "Shows hybrid bonding extending to mixed-material chiplets, where bond quality and thermal budget are the limits."
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "title": "Semiconductor industry",
+      "stories": [
+        {
+          "headline": "US adds export license rules for some chip design software and backside power tech",
+          "summary": "The Commerce Department's BIS published worldwide licensing requirements for certain EDA software and process technology for backside power delivery, plus cryogenic EDA tools.",
+          "source": "Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies"
+        },
+        {
+          "headline": "Senators press Lutnick on Nvidia chip diversion to China",
+          "summary": "In a Senate Banking hearing, lawmakers criticized Commerce over enforcement and the delayed blacklisting of Megaspeed, accused of diverting Nvidia AI chips. Lutnick said he expects indictments.",
+          "source": "NPR Illinois",
+          "url": "https://www.nprillinois.org/2026-12-17/in-combative-senate-banking-committee-hearing-lutnick-defends-his-approach-to-nvidia"
+        },
+        {
+          "headline": "Samsung to raise Texas investment to $133 billion",
+          "summary": "Samsung plans about $75 billion for three more Taylor fabs for 2nm-class chips, HBM base dies and advanced packaging, within a $133 billion Texas total.",
+          "source": "Samsung Semiconductor",
+          "url": "https://semiconductor.samsung.com/sas/local-news/samsung-electronics-to-expand-advanced-semiconductor-manufacturing-investment-in-texas-to-us133-billion"
+        },
+        {
+          "headline": "Micron reports record quarter on AI memory demand",
+          "summary": "Micron reported fiscal first-quarter revenue of $63.6 billion and guided to $68 billion next quarter, saying memory supply should stay tight through 2028.",
+          "source": "Micron",
+          "url": "https://micron.gcs-web.com/news-releases/news-release-details/micron-technology-inc-reports-record-results-first-quarter"
+        }
+      ]
+    },
+    {
+      "id": "visa",
+      "title": "Immigration & visa",
+      "stories": [
+        {
+          "headline": "Labor Department raises minimum wages for H-1B and green card sponsors",
+          "summary": "A final rule lifts required wages for H-1B and certain green card cases, effective Feb. 9, 2027. Analysts say entry-level pay floors for some engineering roles could rise by about a third.",
+          "source": "Federal Register",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25225.htm"
+        },
+        {
+          "headline": "India says US trade deal leaves out H-1B and green cards",
+          "summary": "India's commerce minister said on Dec. 15 that the interim trade deal with the US does not cover H-1B visas, green cards or immigration generally.",
+          "source": "Immigration Analytics",
+          "url": "https://immigration-analytics.com/2026/12/15/india-us-trade-deal-goyal-h-1b-green-cards/"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "US & world",
+      "stories": [
+        {
+          "headline": "Iran says it seeks dignified end to war as Qatar keeps mediating",
+          "summary": "Iran's foreign minister said Tehran will not back down but wants a deal that protects its interests. Qatar's prime minister said Doha continues mediating between the US and Iran.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says"
+        },
+        {
+          "headline": "West Bengal coal mine blast death toll reaches 42",
+          "summary": "Rescuers recovered six more bodies from the Chinakuri mine; carbon monoxide levels are over 40 times safe limits and up to 60 people were initially trapped.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42"
+        },
+        {
+          "headline": "US military strike on Caribbean boat kills three",
+          "summary": "A US military strike on a vessel in the Caribbean killed three people.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people"
+        },
+        {
+          "headline": "Romania says it foiled Russian-linked sabotage attempts",
+          "summary": "Romanian authorities reported stopping several sabotage attempts they link to Russia.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts"
+        },
+        {
+          "headline": "Maduro asks US court to drop charges citing sovereign immunity",
+          "summary": "Venezuela's Maduro is seeking dismissal of US charges, arguing he has sovereign immunity.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India: politics & policy",
+      "right": [
+        {
+          "headline": "India and US conclude interim trade deal at G20",
+          "summary": "Swarajya reports Modi and Trump closed nearly two years of talks. India intends to buy $500 billion of US goods over five years, which Goyal later said is not legally binding; dairy, meat and poultry stay protected.",
+          "source": "Swarajya",
+          "url": "https://swarajyamag.com/news-brief/india-us-conclude-negotiations-on-trade-deal-at-g20-miami"
+        },
+        {
+          "headline": "What the interim trade deal gives Indian exporters",
+          "summary": "Swarajya's analysis says eligible goods face a 17% US tariff, below Bangladesh and Indonesia at 18% and Vietnam at 20%, with about $16 billion of exports exempt from some extra tariffs.",
+          "source": "Swarajya",
+          "url": "https://swarajyamag.com/economics/what-the-interim-trade-deal-gives-indian-exporters-in-america"
+        }
+      ],
+      "left": []
+    },
+    {
+      "id": "mumbai",
+      "title": "Mumbai",
+      "stories": [
+        {
+          "headline": "Mumbai court declares Mehul Choksi a fugitive economic offender",
+          "summary": "A special court ruled Choksi, wanted in the PNB fraud case, a fugitive economic offender, allowing agencies to confiscate his assets. He is held in Belgium.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mehul-choksi-declared-fugitive-economic-offender-by-mumbai-court-in-pnb-fraud-case"
+        },
+        {
+          "headline": "World Hindu Congress opens in Mumbai",
+          "summary": "The three-day congress began with speakers including Amit Shah, RSS chief Mohan Bhagwat and Assam CM Himanta Biswa Sarma.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/world-hindu-congress-2026-begins-in-mumbai-amit-shah-mohan-bhagwat-himanta-biswa-sarma-among-speakers-today"
+        },
+        {
+          "headline": "BMC removed 59,604 illegal banners in 2026 but filed only 6 FIRs",
+          "summary": "Despite 551 complaints, only six police cases were registered, though removals have grown sharply since 2022.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-bmc-removes-59604-illegal-banners-in-2026-but-registers-only-6-firs-against-551-complaints"
+        },
+        {
+          "headline": "Congress says 8,506 Mumbai trees face felling or transplant",
+          "summary": "Congress demanded a white paper from the BMC on a civic plan that could cut or move thousands of trees.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-congress-alleges-8506-trees-face-felling-or-transplantation-demands-white-paper-from-bmc"
+        }
+      ]
+    }
+  ],
+  "panchang": {
+    "tithi": "Shukla Navami",
+    "paksha": "Shukla",
+    "nakshatra": "Revati",
+    "masa": "Margashirsha",
+    "coming_up": [
+      {
+        "date": "2026-12-20",
+        "name": "Shukla Ekadashi"
+      },
+      {
+        "date": "2026-12-23",
+        "name": "Purnima"
+      }
+    ]
+  },
+  "deep_dive": null
+}
