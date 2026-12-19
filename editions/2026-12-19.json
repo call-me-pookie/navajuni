@@ -1,0 +1,252 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T10:33:39Z",
+  "sections": [
+    {
+      "id": "packaging",
+      "title": "Advanced packaging",
+      "stories": [
+        {
+          "headline": "Micron plans $25B memory packaging plant in New York",
+          "summary": "Micron will build its first US advanced packaging site for high-bandwidth memory in Marcy, N.Y. Production is expected around 2031.",
+          "why": "Brings HBM stacking and assembly onshore, widening US demand for packaging process engineers and tools.",
+          "source": "Micron (via SemiEngineering)",
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx"
+        },
+        {
+          "headline": "UMC and Silicon Box show panel-level interposer",
+          "summary": "The two firms described a panel-level redistribution-layer interposer with a silicon bridge and deep trench capacitors, and plan to commercialize it together.",
+          "why": "Panel-level interposers push toward larger formats, the same direction glass-core and panel-level processing are heading.",
+          "source": "UMC",
+          "url": "https://www.umc.com/en/News/press_release/Content/technology_related/20261216"
+        },
+        {
+          "headline": "TSMC A14 details include 4.5 micron SoIC bonding pitch",
+          "summary": "At IEDM, TSMC described its A14 node with second-generation nanosheets, about 20% higher density than N2, and 3D SoIC bonding at 4.5 micron pitch.",
+          "why": "A 4.5 micron hybrid bonding pitch tightens alignment, surface-flatness and particle requirements for 3D stacking.",
+          "source": "IEDM 2026 program (via SemiEngineering)",
+          "url": "https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf"
+        },
+        {
+          "headline": "CEA-Leti and ST bond GaN transistors to 300mm silicon",
+          "summary": "Researchers used hybrid bonding to attach GaN radio-frequency transistors to 300mm silicon wafers, using about 12 times less interconnect area than copper pillars.",
+          "why": "Shows hybrid bonding spreading to heterogeneous integration of non-silicon devices, not just logic and memory.",
+          "source": "CEA-Leti",
+          "url": "https://www.leti-cea.com/cea-tech/leti/english/Pages/What%27s-On/Press%20release/PR_HybridBondingST.aspx"
+        },
+        {
+          "headline": "LG Innotek to invest $2.2B in substrates",
+          "summary": "LG Innotek will spend $2.2 billion on substrate manufacturing, including flip-chip BGA plants in South Korea and Vietnam.",
+          "why": "More organic substrate capacity eases a supply bottleneck for large AI packages while glass cores remain pre-volume.",
+          "source": "LG Innotek (via SemiEngineering)",
+          "url": "https://www.lginnotek.com/news/pressView.do?idx=6614&locale=ko&"
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "title": "Semiconductor industry",
+      "stories": [
+        {
+          "headline": "Samsung plans up to $133B in Texas",
+          "summary": "Samsung says it will invest up to $133 billion in Texas, including about $75 billion for three more Taylor fabs at 2nm and below.",
+          "source": "Samsung Semiconductor",
+          "url": "https://semiconductor.samsung.com/sas/local-news/samsung-electronics-to-expand-advanced-semiconductor-manufacturing-investment-in-texas-to-us133-billion"
+        },
+        {
+          "headline": "TSMC to build $22.6B 2nm fab in Texas",
+          "summary": "TSMC announced a $22.6 billion 2nm fab in Brazos County, Texas, its third US site.",
+          "source": "TSMC",
+          "url": "https://pr.tsmc.com/english/news/3364"
+        },
+        {
+          "headline": "Micron posts record quarter on memory demand",
+          "summary": "Micron reported fiscal first-quarter revenue of $63.6 billion, up 366% from a year earlier, and forecast $68 billion next quarter. It expects memory to stay tight through 2028.",
+          "source": "Micron",
+          "url": "https://micron.gcs-web.com/news-releases/news-release-details/micron-technology-inc-reports-record-results-first-quarter"
+        },
+        {
+          "headline": "US adds export controls on EDA and chip technologies",
+          "summary": "The Commerce Dept's BIS issued rules requiring worldwide licenses for certain chip design software and backside power delivery technologies, plus cryogenic EDA.",
+          "source": "Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies"
+        },
+        {
+          "headline": "House passes Chip EQUIP Act",
+          "summary": "The House passed a bill limiting purchases of equipment from foreign entities of concern for CHIPS-funded projects. It is not yet law.",
+          "source": "US Rep. Obernolte",
+          "url": "https://obernolte.house.gov/media/press-releases/rep-obernoltes-bipartisan-chip-equip-act-passes-house"
+        }
+      ]
+    },
+    {
+      "id": "visa",
+      "title": "Immigration & visa",
+      "stories": [
+        {
+          "headline": "USCIS updates naturalization form with more vetting questions",
+          "summary": "The new edition of Form N-400 asks applicants for more information, including social media usernames.",
+          "source": "USCIS",
+          "url": "https://www.uscis.gov/newsroom/alerts/uscis-updates-naturalization-application-to-collect-additional-vetting-information"
+        },
+        {
+          "headline": "DHS ends Temporary Protected Status for Sudan",
+          "summary": "DHS terminated Sudan's TPS designation, effective February 16, 2027, 60 days after Federal Register publication.",
+          "source": "USCIS",
+          "url": "https://www.uscis.gov/newsroom/alerts/dhs-terminates-temporary-protected-status-for-sudan"
+        },
+        {
+          "headline": "Higher wage floors for H-1B and PERM start Feb. 9, 2027",
+          "summary": "The Labor Department's final rule (published Dec. 11) raises prevailing wage levels, with the entry level moving from the 17th to the 34th percentile. It applies to filings on or after the effective date.",
+          "source": "Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "US & world",
+      "stories": [
+        {
+          "headline": "Two tankers burn in Strait of Hormuz after hitting mines, Iran's IRGC says",
+          "summary": "Iran's Revolutionary Guards say two tankers are still on fire after striking mines, one near Oman's Umm al-Ghanam island.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons"
+        },
+        {
+          "headline": "Trump threatens to pull US troops from South Korea over trade deficit",
+          "summary": "Trump raised withdrawing American forces from South Korea, tying it to the trade imbalance.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit"
+        },
+        {
+          "headline": "White House accused of bypassing Congress on $6B Israel arms sale",
+          "summary": "Critics say the administration circumvented Congress to push through a $6 billion weapons sale to Israel.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel"
+        },
+        {
+          "headline": "US judge bars holding deportees at Guantanamo",
+          "summary": "A US judge blocked the government from detaining immigrants awaiting deportation at Guantanamo Bay.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation"
+        },
+        {
+          "headline": "UN to name caretaker leader after failing to pick secretary-general",
+          "summary": "With no new secretary-general chosen, the UN will install an interim leader.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India: politics & policy",
+      "right": [
+        {
+          "headline": "Amit Shah visits Sharad Pawar at his Mumbai home",
+          "summary": "The Union Home Minister met the NCP chief at his residence after Pawar's recent hospitalisation.",
+          "source": "Republic World",
+          "url": "https://www.republicworld.com/india/union-home-minister-amit-shah-meets-sharad-pawar-at-his-mumbai-residence-after-the-ncp-chief-s-recent-hospitalisation-2026-12-18-143629"
+        },
+        {
+          "headline": "Varanasi officials get notices over missing voter-roll revision records",
+          "summary": "Three officials were issued notices over missing SIR records, and a viral video allegedly showed SIR forms used as disposable plates.",
+          "source": "Republic World",
+          "url": "https://www.republicworld.com/india/uttar-pradesh-three-officials-issued-notices-over-missing-sir-records-in-varanasi-2026-12-18-143609"
+        },
+        {
+          "headline": "BJP to hold national executive meeting Dec. 19-20",
+          "summary": "The party's two-day national executive meeting is set for Dec. 19-20, and PM Modi is expected to attend.",
+          "source": "Republic World",
+          "url": "https://www.republicworld.com/india/bjp-to-hold-two-day-national-executive-meet-on-dec-19-20-pm-modi-likely-to-attend-2026-12-18-143584"
+        },
+        {
+          "headline": "Rijiju calls all-party meeting before winter session",
+          "summary": "Parliamentary Affairs Minister Kiren Rijiju called an all-party meeting on Dec. 20 ahead of Parliament's winter session.",
+          "source": "Republic World",
+          "url": "https://www.republicworld.com/india/kiren-rijiju-calls-all-party-meeting-on-december-20-ahead-of-parliament-s-winter-session-2026-12-18-143579"
+        }
+      ],
+      "left": [
+        {
+          "headline": "Congress revives 'suit boot ki sarkar' jibe over Modi's shoes",
+          "summary": "Rahul Gandhi claimed the PM wore calfskin shoes worth Rs 1.65 lakh, and Congress posted a 2015 photo of Modi's striped suit, alleging hypocrisy.",
+          "source": "The Wire",
+          "url": "https://m.thewire.in/article/politics/rahul-revives-suit-boot-ki-sarkar-jibe-claims-modi-wore-calf-leather-shoes-worth-rs-1-65-lakh"
+        },
+        {
+          "headline": "NCP(SP) calls Rahul Gandhi's remark on Sharad Pawar 'deeply insulting'",
+          "summary": "The party said Pawar refused a 2019 BJP offer and accused Congress of helping bring down the Maha Vikas Aghadi government, as ties between the two fray.",
+          "source": "The Wire",
+          "url": "https://m.thewire.in/article/politics/lecturing-on-loyalty-ncpsp-on-rahul-gandhis-corruption-remark-about-sharad-pawar-as-ties-fray"
+        },
+        {
+          "headline": "Supreme Court asks Bengal to revisit welfare cut-off for voters removed in SIR",
+          "summary": "The court asked the state to rethink orders tying welfare to electoral-roll presence, citing its Bihar judgment. Next hearing is Jan. 4, 2027.",
+          "source": "The Wire",
+          "url": "https://m.thewire.in/article/law/supreme-court-asks-bengal-to-revisit-orders-that-cut-off-welfare-for-voters-struck-off-in-sir-what-were-they"
+        },
+        {
+          "headline": "In Modi call, Israel's Eisenkot flags Iran threat; India's readout omits Iran",
+          "summary": "Israel's readout said PM Gadi Eisenkot raised Iran's nuclear program in his first call with Modi; India's statement did not mention Iran.",
+          "source": "The Wire",
+          "url": "https://m.thewire.in/article/diplomacy/in-call-to-modi-eisenkot-flags-iranian-nuclear-threat-indias-readout-omits-iran-reference"
+        }
+      ]
+    },
+    {
+      "id": "mumbai",
+      "title": "Mumbai",
+      "stories": [
+        {
+          "headline": "Mumbai mega block: 288 Western Railway locals cancelled tomorrow",
+          "summary": "Western Railway cancels 288 local trains, and Central Railway runs blocks on its main and harbour lines.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-mega-block-update-288-western-railway-locals-cancelled-tomorrow-central-railway-blocks-on-main-harbour-lines-too"
+        },
+        {
+          "headline": "IIM Mumbai reports Rs 74.2 lakh top placement package",
+          "summary": "The 2025-27 batch averaged about Rs 33 lakh, with Microsoft the top recruiter.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/iim-mumbai-records-742-lakh-highest-placement-package-as-microsoft-emerges-top-recruiter-average-salary-at-33-lakh"
+        },
+        {
+          "headline": "MCOCA court acquits Ejaz Lakdawala in Rs 1 crore extortion case",
+          "summary": "A special court cleared the gangster, his brother and two others in a builder extortion case.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-mcoca-court-acquits-gangster-ejaz-lakdawala-brother-and-two-others-in-1-crore-builder-extortion-case"
+        },
+        {
+          "headline": "Congress's Sapkal targets Sharad Pawar amid delimitation dispute",
+          "summary": "Maharashtra Congress leader Harshwardhan Sapkal said Pawar left Congress in 1999 to become PM, as Congress and NCP(SP) argue over delimitation.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/sharad-pawar-left-congress-in-1999-with-ambition-to-become-pm-harshwardhan-sapkal-targets-ncpsp-chief-amid-delimitation-dispute-with-congress"
+        },
+        {
+          "headline": "Vasai: woman's body found with limbs tied",
+          "summary": "Police are investigating after a decomposed body of a 26-year-old woman was found in Vasai.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/foul-stench-limbs-tied-disturbing-details-around-discovery-of-26-year-old-womans-decomposed-body-in-vasai-probe-underway"
+        }
+      ]
+    }
+  ],
+  "panchang": {
+    "tithi": "Shukla Dashami",
+    "paksha": "Shukla",
+    "nakshatra": "Ashwini",
+    "masa": "Margashirsha",
+    "coming_up": [
+      {
+        "date": "2026-12-20",
+        "name": "Shukla Ekadashi"
+      },
+      {
+        "date": "2026-12-23",
+        "name": "Purnima"
+      }
+    ]
+  },
+  "deep_dive": null
+}
