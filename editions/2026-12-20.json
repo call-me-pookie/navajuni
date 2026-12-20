@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T10:33:20Z",
+  "sections": [
+    {
+      "id": "packaging",
+      "title": "Advanced packaging",
+      "stories": [
+        {
+          "headline": "Broadcom and TOPPAN may add a glass substrate pilot line in 2027",
+          "summary": "Reports say the two firms could start a pilot line in Singapore making about 15,000 glass sheets a month. Neither company has confirmed the plan.",
+          "source": "Tom's Hardware",
+          "url": "https://tomshardware.com/tech-industry/manufacturing/broadcom-is-reportedly-adding-a-glass-substrate-pilot-line-to-its-ai-chip-supply-chain-toppan-joint-venture-plans-a-15-000-sheet-a-month-line-in-singapore-for-2027",
+          "why": "A second source of glass-core substrates would help move TGV-based packages from pilot lines toward real supply."
+        },
+        {
+          "headline": "Packaging conference: power delivery and interconnects limit AI systems",
+          "summary": "At SEMICON Europa, SEMI projected test equipment sales rising from $11.7B (2025) to $23.5B (2028). Infineon expects racks to go from 18 kW to 1 MW by 2028.",
+          "source": "SemiEngineering",
+          "url": "https://semiengineering.com/advanced-packaging-conference-how-power-and-interconnects-are-driving-ai-system-performance/",
+          "why": "Rising rack power and test spending push package designs toward better power delivery and more test content."
+        },
+        {
+          "headline": "Amkor series links wafer, die and substrate-panel positions through a 2D ID",
+          "summary": "Part 3 of an Amkor series describes tagging each device so test results map to its wafer die and substrate panel position, to see margin across a panel.",
+          "source": "SemiEngineering",
+          "url": "https://semiengineering.com/the-digital-genealogy-of-a-semiconductor-from-wafer-xy-to-substrate-panel-xy/",
+          "why": "Panel-level traceability lets process engineers tie yield loss to panel location, which matters for panel-level processing."
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "title": "Semiconductor industry",
+      "stories": [
+        {
+          "headline": "Samsung raises Texas chip investment to as much as $133 billion",
+          "summary": "Samsung will build three more 2nm-or-better fabs in Texas, up from $37 billion planned, joining two Taylor fabs already underway. Tesla is the anchor customer.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html"
+        },
+        {
+          "headline": "Tesla's Terafab R&D chip fab estimate rises to $8 billion",
+          "summary": "Tom's Hardware reports the planned research fab's cost has jumped 167% in under eight months, in a facility of about 2 million square feet.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex"
+        }
+      ]
+    },
+    {
+      "id": "visa",
+      "title": "Immigration & visa",
+      "stories": [
+        {
+          "headline": "USCIS updates naturalization form to ask for social media handles",
+          "summary": "The new N-400 edition asks for usernames used in the past five years. From January 19, 2027 USCIS will accept only the 01/30/26 edition.",
+          "source": "USCIS",
+          "url": "https://www.uscis.gov/newsroom/alerts/uscis-updates-naturalization-application-to-collect-additional-vetting-information"
+        },
+        {
+          "headline": "DHS ends Temporary Protected Status for Sudan",
+          "summary": "The designation ends February 16, 2027. Work permits issued under it are automatically extended during the 60-day transition.",
+          "source": "USCIS",
+          "url": "https://www.uscis.gov/newsroom/alerts/dhs-terminates-temporary-protected-status-for-sudan"
+        },
+        {
+          "headline": "DHS ends Family Reunification Parole programs for seven countries",
+          "summary": "Effective December 11, programs for Colombia, Cuba, Ecuador, El Salvador, Guatemala, Haiti and Honduras end. Affected parolees lose parole 60 days after notice.",
+          "source": "USCIS",
+          "url": "https://www.uscis.gov/newsroom/news-releases/dhs-terminates-chain-migration-loopholes-prone-to-fraud-and-abuse-threats-to-national-security"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "US & world",
+      "stories": [
+        {
+          "headline": "Biggest protest yet hits Israel's new government",
+          "summary": "Thousands rallied in Tel Aviv, blocking a highway and lighting bonfires. Al Jazeera reports 43 officers hurt and 45 arrests.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
+        },
+        {
+          "headline": "Houthi drone hits gas facility in Jeddah",
+          "summary": "The Saudi-led coalition says a drone struck an LPG facility, hours after Houthis threatened Red Sea ports over coalition strikes on Ras Isa.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility"
+        },
+        {
+          "headline": "Cyberattack hits Australia's Home Affairs Department",
+          "summary": "Al Jazeera reports a cyberattack on the department on December 20.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department"
+        },
+        {
+          "headline": "Seven killed as Hasina supporters clash with Bangladeshi forces",
+          "summary": "Al Jazeera reports seven deaths in clashes between supporters of former leader Sheikh Hasina and security forces.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces"
+        },
+        {
+          "headline": "JD Vance jeered at a conservative convention",
+          "summary": "Al Jazeera reports the US vice president drew boos as well as applause at a conservative gathering.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India: politics & policy",
+      "right": [
+        {
+          "headline": "NCPCR draft guideline would hold social media platforms accountable for child safety",
+          "summary": "OpIndia explains the draft guideline as a way to protect children online by making platforms responsible for doomscrolling and similar harms.",
+          "source": "OpIndia",
+          "url": "https://www.opindia.com/2026/12/ncpcr-draft-guideline-to-protect-children-social-media-doomscrolling-explained/"
+        },
+        {
+          "headline": "Supreme Court upholds Sambhal Jama Masjid survey; OpIndia gives Hindu side's timeline",
+          "summary": "OpIndia reports the court upheld the survey of the disputed mosque and lays out the Hindu legal battle to reclaim the site.",
+          "source": "OpIndia",
+          "url": "https://www.opindia.com/2026/12/jama-masjid-sambhal-dispute-hindus-fight-to-reclaim-temple-court-verdicts-timeline/"
+        },
+        {
+          "headline": "BJP launches 'Pitch Your Budget' outreach for young people",
+          "summary": "OpIndia describes a nationwide BJP programme to gather young people's input for the Union Budget.",
+          "source": "OpIndia",
+          "url": "https://www.opindia.com/2026/12/pitch-your-budget-bjp-reaches-out-younger-generation/"
+        },
+        {
+          "headline": "Gujarat ATS reports Jaish-linked plot based on suspects' chats",
+          "summary": "OpIndia reports that chats from arrested suspects point to a Jaish-linked terror conspiracy uncovered by Gujarat ATS.",
+          "source": "OpIndia",
+          "url": "https://www.opindia.com/2026/12/gujarat-ats-chats-arrested-jaish-terrorists/"
+        }
+      ],
+      "left": [
+        {
+          "headline": "Rights body proposes curbs on autoplay and personalised ads for children",
+          "summary": "Scroll reports the draft proposals include no autoplay and no personalised ads in social media and gaming for children.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1097864/rights-body-proposes-no-autoplay-personalised-ads-among-social-media-curbs-for-children"
+        },
+        {
+          "headline": "Delhi High Court lets Centre start process to remove heritage tag from mosque near PM's residence",
+          "summary": "Scroll reports the court allowed the Centre to begin the process of removing the heritage status.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1097868/delhi-hc-allows-centre-to-initiate-process-to-remove-heritage-tag-from-mosque-near-pms-residence"
+        },
+        {
+          "headline": "NHRC tells states not to force Sikh and non-Christian students into Christmas events",
+          "summary": "Scroll reports the rights commission asked states to ensure students are not compelled to join Christmas celebrations.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1097869/ensure-sikh-non-christian-students-are-not-forced-to-join-christmas-celebrations-nhrc-tells-states"
+        },
+        {
+          "headline": "India rejects Pakistan's claim that a 'civilian' was killed at Punjab border",
+          "summary": "Scroll reports India says the person was an armed intruder who opened fire first.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1097870/india-rejects-pakistan-claim-of-civilian-killed-at-punjab-border-says-armed-intruder-opened-fire"
+        }
+      ]
+    },
+    {
+      "id": "mumbai",
+      "title": "Mumbai",
+      "stories": [
+        {
+          "headline": "Maharashtra rules out probe into 1,200-acre lease to Sule relative's firm",
+          "summary": "Revenue Minister Bawankule told the Assembly the Haregaon allotment and a 1,500-acre lease to Nibe Group were Cabinet subcommittee policy decisions.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/maharashtra-government-rules-out-probe-into-1200-acre-lease-to-supriya-sules-son-in-laws-firm"
+        },
+        {
+          "headline": "BMC chief says Mumbai is 'safe for all girls' at World Hindu Congress",
+          "summary": "Ashwini Bhide, asked about 'love jihad', said safety features such as CCTV are built into public transport and metro planning.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/world-hindu-congress-to-question-about-love-jihad-bmc-chief-ashwini-bhide-says-mumbai-safe-for-all-girls"
+        },
+        {
+          "headline": "Mangaluru-CSMT Express coach derails in Ratnagiri, no casualties",
+          "summary": "One of 16 coaches left the tracks at Ukshi station. Rear coaches were detached and the train continued toward Mumbai.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mangaluru-csmt-express-derailment-passengers-escape-unhurt-as-coach-goes-off-tracks-on-konkan-railway-route-in-ratnagiri"
+        },
+        {
+          "headline": "Thane schools to get AI, robotics and coding labs",
+          "summary": "About 1,327 Zilla Parishad schools will get labs under the Rs 200-crore Saksham Shala Abhiyan, with full rollout expected by January 2028.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/maharashtra-thane-zp-schools-to-introduce-ai-robotics-coding-for-students-under-saksham-shala-abhiyan"
+        }
+      ]
+    }
+  ],
+  "panchang": {
+    "tithi": "Shukla Ekadashi",
+    "paksha": "Shukla",
+    "nakshatra": "Bharani",
+    "masa": "Margashirsha",
+    "coming_up": [
+      {
+        "date": "2026-12-23",
+        "name": "Purnima"
+      }
+    ]
+  },
+  "deep_dive": null
+}
