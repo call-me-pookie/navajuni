@@ -1,0 +1,259 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T10:33:59Z",
+  "sections": [
+    {
+      "id": "packaging",
+      "title": "Advanced packaging",
+      "stories": [
+        {
+          "headline": "Micron plans $25 billion HBM packaging plant in New York",
+          "summary": "Micron announced its first US advanced packaging site for high-bandwidth memory in Marcy, New York. Production is expected around 2031.",
+          "source": "Micron / Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/micron-announces-usd25-billion-hbm-packaging-facility-in-new-york-state-site-expected-to-begin-production-in-2031-create-18-000-jobs",
+          "why": "Adds major US back-end capacity for stacked memory, which has mostly been packaged in Asia."
+        },
+        {
+          "headline": "UMC and Silicon Box show panel-level interposer with silicon bridges",
+          "summary": "The two firms demonstrated a panel-level redistribution-layer interposer with embedded silicon bridges and deep trench capacitors, and will work on commercialization.",
+          "source": "UMC",
+          "url": "https://www.umc.com/en/News/press_release/Content/technology_related/20261216",
+          "why": "Panel-level processing is the same route glass-core substrates need to cut cost per package."
+        },
+        {
+          "headline": "SK hynix eyes up to $3.1 billion packaging plant in Japan",
+          "summary": "SK hynix is reportedly planning its first Japanese back-end plant and R&D hub focused on next-generation memory packaging.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/sk-hynix-eyes-up-to-usd3-1-billion-for-its-first-japanese-chip-packaging-plant-and-r-and-d-hub-memory-giant-passed-on-a-full-wafer-fab-over-tech-transfer-concerns",
+          "why": "More packaging capacity and tooling demand outside Taiwan, with Japan's materials ecosystem nearby."
+        },
+        {
+          "headline": "IEDM roundup: TSMC SoIC at 4.5 micron pitch, Sony stacks at 6 micron",
+          "summary": "Papers at IEDM include TSMC's A14 with a 4.5 micron SoIC bonding pitch and Sony stacking logic under an image sensor with 6 micron copper-to-copper bonding.",
+          "source": "SemiEngineering",
+          "url": "https://semiengineering.com/chip-industry-week-in-review-168/",
+          "why": "Shows hybrid bonding pitch keeps shrinking, tightening surface flatness and particle limits on process lines."
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "title": "Semiconductor industry",
+      "stories": [
+        {
+          "headline": "Tesla's planned Terafab R&D chip fab now estimated at $8 billion",
+          "summary": "Reported cost of Tesla's chip R&D facility rose 167 percent in under eight months, and the site would be larger than Albany NanoTech.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex"
+        },
+        {
+          "headline": "Huawei asks customers to bring their own HBM as Nvidia pauses shipments",
+          "summary": "Huawei is reportedly telling some buyers to supply their own HBM memory because China's homegrown HBM3E output covers only about 800,000 units.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000"
+        },
+        {
+          "headline": "TSMC announces $22.6 billion 2nm-capable fab in Texas",
+          "summary": "The new Brazos County fab would be TSMC's third US facility.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmc-announces-a-usd22-6-billion-2nm-capable-fab-in-texas-third-tsmc-us-facility-is-around-30-miles-from-elon-musks-terafab"
+        },
+        {
+          "headline": "Samsung expands Taylor, Texas site to five fabs, up to $133 billion",
+          "summary": "Samsung plans three more fabs there, adding 2nm-and-below logic, HBM base dies and packaging support.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/samsung-expands-taylor-texas-site-to-five-fabs-in-up-to-usd133-billion-plan-adds-2nm-and-below-logic-hbm-base-dies-and-packaging-support"
+        },
+        {
+          "headline": "US Senate passes three AI chip export control bills",
+          "summary": "The package adds location tracking for exported chips and tighter limits on sales to China, amid a probe into Nvidia chips reaching China. The House is expected to vote on similar legislation Monday.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal"
+        }
+      ]
+    },
+    {
+      "id": "visa",
+      "title": "Immigration & visa",
+      "stories": [
+        {
+          "headline": "Judge orders State Department to open 2027 diversity visa registration",
+          "summary": "A federal judge ordered registration to open by December 31 and stay open 30 days, with dates announced by December 28. The government has appealed.",
+          "source": "Boundless",
+          "url": "https://www.boundless.com/blog/boundless-weekly-immigration-news"
+        },
+        {
+          "headline": "DHS proposes longer premium processing time for EB-1A and EB-1B",
+          "summary": "The proposal would give USCIS 30 business days instead of 15 to act on premium requests. Nothing has changed yet.",
+          "source": "Boundless",
+          "url": "https://www.boundless.com/blog/boundless-weekly-immigration-news"
+        },
+        {
+          "headline": "DHS ending family reunification parole programs for seven countries",
+          "summary": "Parole generally ends 60 days after a termination notice. People with an I-485 received on or before December 11, 2026 are not affected.",
+          "source": "Boundless",
+          "url": "https://www.boundless.com/blog/boundless-weekly-immigration-news"
+        },
+        {
+          "headline": "Judge orders review of immigrant visa refusals tied to 75-country pause",
+          "summary": "A New York federal judge ordered the State Department to reconsider certain refusals by March 19, 2027. Only refusals based solely on the pause are covered.",
+          "source": "Boundless",
+          "url": "https://www.boundless.com/blog/boundless-weekly-immigration-news"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "US & world",
+      "stories": [
+        {
+          "headline": "Two more ships attacked in Strait of Hormuz as Iran stays defiant",
+          "summary": "Two additional vessels were attacked in the strait while Iran signals it will not back down.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant"
+        },
+        {
+          "headline": "Lebanese judge issues arrest warrant for ex-army chief over Beirut blast",
+          "summary": "The warrant is part of the investigation into the Beirut port explosion and follows arrests of former military officials.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast"
+        },
+        {
+          "headline": "Key coalition pulls support for Malaysia PM Anwar Ibrahim",
+          "summary": "A major political coalition withdrew its backing, putting his government at risk.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim"
+        },
+        {
+          "headline": "China confirms three MERS cases to WHO",
+          "summary": "China reported three MERS infections to the World Health Organization.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who"
+        },
+        {
+          "headline": "Ecuador flood death toll rises to 19",
+          "summary": "Flooding linked to El Nino has killed 19 people in Ecuador.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India: politics & policy",
+      "right": [
+        {
+          "headline": "Three GST amendment bills introduced as Winter Session begins",
+          "summary": "The bills propose to decriminalise some offences and streamline refunds. OpIndia explains the contents.",
+          "source": "OpIndia",
+          "url": "https://www.opindia.com/2026/12/three-gst-amendment-bills-introduced-lok-sabha-winter-session-begins/"
+        },
+        {
+          "headline": "Nepal seeks arms from India; Delhi gives green light",
+          "summary": "OpIndia frames it as Nepal turning from China to India for snipers, drones and armoured vehicles. Quantities and terms are not yet settled.",
+          "source": "OpIndia",
+          "url": "https://www.opindia.com/2026/12/nepal-jolts-china-turns-to-india-for-snipers-machine-guns-rocket-launchers-drones-armoured-vehicles/"
+        },
+        {
+          "headline": "CLAT 2027 counselling paused over answer-key and AI-question row",
+          "summary": "OpIndia reports the law universities consortium halted counselling amid court petitions over wrong answer keys and suspected AI-written questions.",
+          "source": "OpIndia",
+          "url": "https://www.opindia.com/2026/12/clat-2027-controversy-counselling-halted-ai-questions-answer-key-explained/"
+        }
+      ],
+      "left": [
+        {
+          "headline": "Analysis: police have many questions in FIR against Sonia Gandhi",
+          "summary": "After a Delhi magistrate ordered an FIR over her name on electoral rolls, Scroll argues the supporting documents have yet to be found.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/article/1097872/fir-against-sonia-gandhi-police-have-many-questions-to-answer-and-documents-to-find"
+        },
+        {
+          "headline": "TMC faction moves to disqualify 21 MPs over delimitation vote",
+          "summary": "The Mamata Banerjee-led faction filed petitions with the Lok Sabha Speaker over MPs who allegedly defied the party whip.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1097790/tmc-moves-to-disqualify-21-mps-including-kirti-azad-for-backing-delimitation-bill"
+        },
+        {
+          "headline": "Opposition seeks debate on SIR, tribal protests at all-party meeting",
+          "summary": "The Wire reports opposition parties asked for discussion of the voter roll revision, Chhattisgarh tribal protests and the Bengal coal mine blast. Minister Kiren Rijiju said the meeting was only to record views.",
+          "source": "The Wire",
+          "url": "https://m.thewire.in/article/politics/all-party-meet-sir-adivasi-protest-coal-mine-blast-debate-opposition/amp"
+        },
+        {
+          "headline": "Congress promises Rs 3,100 for SC women, free power in Punjab",
+          "summary": "Congress unveiled five poll guarantees for Punjab ahead of the early-2027 Assembly elections.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1097879/punjab-polls-congress-promises-rs-3100-for-sc-women-400-units-free-power"
+        }
+      ]
+    },
+    {
+      "id": "mumbai",
+      "title": "Mumbai",
+      "stories": [
+        {
+          "headline": "MMRDA earns Rs 1,163 crore from 80-year lease of two BKC plots",
+          "summary": "Two residential plots in BKC were leased to SEBI and Bank of Baroda.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mmrda-secures-1163-crore-from-80-year-lease-of-2-bkc-residential-plots-to-sebi-bank-of-baroda"
+        },
+        {
+          "headline": "Fisherfolk begin indefinite sit-in near CSMT over BMC eviction deadline",
+          "summary": "Fish market vendors are protesting the BMC's deadline to vacate.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-fish-market-row-fisherfolk-stage-indefinite-sit-in-protest-near-csmt-against-bmcs-eviction-deadline-video-mumbai-news"
+        },
+        {
+          "headline": "Central Railway nabs 862 local ticket holders on long-distance trains",
+          "summary": "The drive ran December 11 to 19.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/central-railway-cracks-down-on-local-train-passengers-travelling-on-long-distance-trains-862-commuters-nabbed"
+        },
+        {
+          "headline": "NCP (SP) tells Congress it is an ally, not a dependent, amid MVA rift",
+          "summary": "Sharad Pawar's party pushed back as strains show within the opposition alliance.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/we-are-allies-not-dependents-sharad-pawar-led-ncp-sp-hits-back-strongly-at-congress-amid-mva-rift"
+        }
+      ]
+    }
+  ],
+  "panchang": {
+    "tithi": "Shukla Trayodashi",
+    "paksha": "Shukla",
+    "nakshatra": "Krittika",
+    "masa": "Margashirsha",
+    "coming_up": [
+      {
+        "date": "2026-12-23",
+        "name": "Purnima"
+      }
+    ]
+  },
+  "deep_dive": {
+    "title": "This week's deep dive",
+    "intro": "Two hybrid bonding papers (fine-pitch challenges, yield-aware I/O planning), a refresher on through-glass via formation, and one interview question.",
+    "papers": [
+      {
+        "title": "Yield-Aware I/O Planning for Hybrid-Bonded Chiplets",
+        "venue": "arXiv:2612.27558 (cs.AR), 16 Dec 2026",
+        "url": "https://arxiv.org/abs/2612.27558",
+        "explainer": "Hybrid bonding yield is usually modeled as if every pad fails at random. The authors add electrostatic discharge risk, die-edge defects and mechanical stress to the model and show that failures depend on where a pad sits on the die. They then build a planning tool that flags high-risk regions and guides which signals go to which pads. On an example multi-chiplet system, it improves yield by up to 19.9 percentage points over random bump assignment.",
+        "takeaway": "Treat pad location as a yield variable: put critical or redundant signals away from edge and high-stress zones and check defect maps by position."
+      },
+      {
+        "title": "Technical Challenges for Ultra Fine Pitch Hybrid Bonding",
+        "venue": "IMAPS 2026 Symposium proceedings, arXiv:2611.18713 (submitted 7 Nov 2026)",
+        "url": "https://arxiv.org/abs/2611.18713",
+        "explainer": "This review covers what stands in the way of hybrid bonding at pitches approaching single-digit microns and below. It walks through die and wafer alignment, surface flatness and cleanliness, copper dishing and oxide erosion from CMP, and keeping oxide and copper-copper interfaces free of voids. It also covers metrology, defect inspection, thermal management and yield control. It is a review, so it gives no single headline number.",
+        "takeaway": "Use it as a checklist: CMP dishing and particle control usually set the limit before alignment does."
+      }
+    ],
+    "concept": {
+      "name": "TGV formation: laser modification plus etch",
+      "explainer": "A through-glass via (TGV) is a hole through a glass panel that carries a signal or power. One common method uses a short-pulse laser to modify the glass along a narrow line, leaving the material changed but not removed. The panel then goes into a wet etch, usually hydrofluoric acid based, which eats the modified line much faster than the untouched glass and opens the hole. Etch time and chemistry set the via diameter and sidewall taper. Hourglass or tapered shapes make plating harder, so seed and barrier coverage must be checked. Cracks and stress left by the laser can grow during later heating, so inspection after etch matters. Compared with direct laser ablation, this approach gives cleaner walls and handles very many holes per panel."
+    },
+    "question": "You are asked to pick a via-formation method for a glass-core panel. Walk through how you would compare laser-modify-and-etch with direct laser drilling, and which yield risks from this week's hybrid bonding papers would carry over to a glass package."
+  }
+}
