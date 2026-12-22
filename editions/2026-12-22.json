@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T10:32:49Z",
+  "sections": [
+    {
+      "id": "packaging",
+      "title": "Advanced packaging",
+      "stories": []
+    },
+    {
+      "id": "chips",
+      "title": "Semiconductor industry",
+      "stories": [
+        {
+          "headline": "US Senate passes chip export control bills",
+          "summary": "The Senate unanimously passed bills giving Congress more say over advanced AI chip exports and requiring chip tracking. The House is expected to vote next.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal"
+        },
+        {
+          "headline": "Senate approves AI chip export bills, sends them to House",
+          "summary": "The AI Overwatch, Chip Security and MATCH Acts aim to limit China's access to top US AI compute. The push follows scrutiny of Nvidia over a customer under investigation for chip diversion.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+        }
+      ]
+    },
+    {
+      "id": "visa",
+      "title": "Immigration & visa",
+      "stories": [
+        {
+          "headline": "HSI and USCIS run STEM OPT compliance operation near Washington",
+          "summary": "USCIS announced a joint operation with Homeland Security Investigations checking STEM OPT compliance in the National Capital Region, part of wider scrutiny of OPT employers.",
+          "source": "USCIS",
+          "url": "https://www.uscis.gov/newsroom/news-releases/hsi-uscis-interagency-partners-conduct-stem-opt-compliance-operation-in-national-capital-region"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "US & world",
+      "stories": [
+        {
+          "headline": "Iran's Guards say they hit US Patriot site in Kuwait",
+          "summary": "Iran's IRGC claimed it targeted a US Patriot missile site at a Kuwaiti base. Kuwait condemned the attack.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military"
+        },
+        {
+          "headline": "Iran to take UAE to UN Security Council over strikes claim",
+          "summary": "Iran plans to refer the UAE to the Security Council over an official's claim about strikes.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes"
+        },
+        {
+          "headline": "Iraq orders probe after drone strike kills four",
+          "summary": "Iraq opened an investigation after a drone strike south of Baghdad killed an Iraqi fighter and three Iranians.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four"
+        },
+        {
+          "headline": "Storm cancels hundreds of US flights before Christmas",
+          "summary": "A storm disrupted pre-holiday travel, forcing hundreds of flight cancellations across the US.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us"
+        },
+        {
+          "headline": "UN warns of famine in Yemen's Taiz as coalition strikes Houthis",
+          "summary": "The Saudi-led coalition struck Houthi targets while the UN warned of famine in Taiz.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India: politics & policy",
+      "right": [],
+      "left": [
+        {
+          "headline": "Winter Session opens stormy over tribal rights and SIR",
+          "summary": "The Wire reports Rahul Gandhi and Kharge sought debate on Adivasi rights in Chhattisgarh and the SIR voter-roll revision. Kharge was not allowed to speak in the Rajya Sabha and the opposition walked out.",
+          "source": "The Wire",
+          "url": "https://m.thewire.in/article/politics/winter-session-off-to-stormy-start-as-opposition-demands-discussion-on-chhattisgarh-tribal-rights-sir"
+        },
+        {
+          "headline": "Opposition demands Parliament discuss Adivasi rights and SIR",
+          "summary": "Scroll reports opposition members pressed for discussion of Adivasi rights and the electoral roll revision on the session's first day.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1097892/parliament-opposition-demands-discussion-on-adivasi-rights-sir"
+        }
+      ]
+    },
+    {
+      "id": "mumbai",
+      "title": "Mumbai",
+      "stories": [
+        {
+          "headline": "BMC may deepen water cut if state withholds reservoir quota",
+          "summary": "The BMC may raise its 10 percent water supply cut if the state does not release additional reservoir water.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-water-crisis-bmc-may-increase-10-cut-if-state-fails-to-provide-additional-reservoir-quota"
+        },
+        {
+          "headline": "Police lathi-charge on fisherfolk protesting CSM fish market move",
+          "summary": "NCP leader Rohit Pawar called police action against fisherfolk protesting the relocation of the CSM fish market utterly deplorable.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/csm-fish-market-relocation-police-lathi-charge-on-protesting-fisherfolk-utterly-deplorable-says-rohit-pawar"
+        },
+        {
+          "headline": "Woman found dead at Lower Parel lab on day of divorce hearing",
+          "summary": "Police suspect her husband's involvement in the death of a woman found at a Lower Parel lab.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-woman-found-murdered-at-lower-parel-metropolis-lab-had-divorce-hearing-scheduled-today-police-suspect-husbands-involvement"
+        },
+        {
+          "headline": "Balaji Telefilms firing: alleged main shooter held in Guwahati",
+          "summary": "Police arrested a man they say was the main shooter in the firing at the Balaji Telefilms office, based on CCTV footage.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/balaji-telefilms-firing-shooter-main-accused-himanshu-arrested"
+        },
+        {
+          "headline": "Bombay HC commutes Kopardi death sentences to 30 years",
+          "summary": "The High Court upheld two convictions in the 2016 Kopardi case but cut the death sentences to 30 years in jail.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/kopardi-rape-murder-bombay-hc-upholds-conviction-of-2-men-commutes-death-penalty-to-30-years-in-jail"
+        }
+      ]
+    }
+  ],
+  "panchang": {
+    "tithi": "Shukla Chaturdashi",
+    "paksha": "Shukla",
+    "nakshatra": "Rohini",
+    "masa": "Margashirsha",
+    "coming_up": [
+      {
+        "date": "2026-12-23",
+        "name": "Purnima"
+      }
+    ]
+  },
+  "deep_dive": null
+}
