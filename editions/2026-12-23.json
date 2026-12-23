@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T10:32:35Z",
+  "sections": [
+    {
+      "id": "packaging",
+      "title": "Advanced packaging",
+      "stories": [
+        {
+          "headline": "Broadcom reportedly tests Samsung's panel-level chip packaging",
+          "summary": "A Korean report says Broadcom is testing Samsung's panel-level packaging at its Cheonan plant for AI chips that combine logic and high-bandwidth memory. It is not a production commitment.",
+          "source": "Advanced Packaging News",
+          "url": "https://advancedpackaging.news/article/126249/Samsung_tests_packaging_with_Broadcom",
+          "why": "A big AI chip designer evaluating panel-level lines is a sign that larger-format packaging is moving toward real customers."
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "title": "Semiconductor industry",
+      "stories": [
+        {
+          "headline": "US Congress sends chip export-control package to the president",
+          "summary": "The House passed the bills unanimously after the Senate acted. They require tracking of exported AI chips and target chipmaking equipment sales to advanced Chinese fabs.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal"
+        },
+        {
+          "headline": "Chip stocks fall as export-control package heads to the White House",
+          "summary": "Nvidia and AMD shares slipped after the vote. The MATCH Act would press Japan and the Netherlands to adopt similar equipment controls, which drew European criticism.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/22/briefing-room-chip-stocks-export-curbs.html"
+        }
+      ]
+    },
+    {
+      "id": "visa",
+      "title": "Immigration & visa",
+      "stories": [
+        {
+          "headline": "US tells Somali refugees to leave by February 15 or face deportation",
+          "summary": "DHS told more than 4,000 legally admitted Somali refugees to leave voluntarily with a $3,000 payment and free flight. Advocacy groups have challenged the order in federal court.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "US & world",
+      "stories": [
+        {
+          "headline": "Trump says no immediate plan on Iran after meeting Israel's prime minister",
+          "summary": "Trump met Gadi Eisenkot in Florida and said Israel would likely lose $3.8bn in annual US funding. He backed Israeli action in Gaza if Hamas refuses to disarm.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran"
+        },
+        {
+          "headline": "Russia hits Kyiv and Zaporizhzhia hours before a Christmas truce",
+          "summary": "Ukrainian officials say about 30 ballistic missiles killed at least 14 people. The first of three holiday ceasefires is due to start Thursday.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
+        },
+        {
+          "headline": "Clint Eastwood, Oscar-winning director, dies at 96",
+          "summary": "His family's spokesperson said he died of natural causes at his California ranch. He won Oscars for Unforgiven and Million Dollar Baby.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India: politics & policy",
+      "right": [],
+      "left": [
+        {
+          "headline": "Govt agrees to discuss tribal issues after Parliament stalemate",
+          "summary": "The Wire reports that opposition protests stalled Parliament until the government agreed to a discussion on tribal issues.",
+          "source": "The Wire",
+          "url": "https://m.thewire.in/article/politics/amid-opposition-protests-and-parliament-stalemate-govt-agrees-to-discuss-tribal-issues-on-monday/amp"
+        }
+      ]
+    },
+    {
+      "id": "mumbai",
+      "title": "Mumbai",
+      "stories": [
+        {
+          "headline": "Bombay High Court clears demolition of Dawood Ibrahim's former Bhendi Bazar house",
+          "summary": "The court cleared the way for the demolition of the former residence of the fugitive gangster.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/bombay-hc-clears-way-for-demolition-of-dawood-ibrahims-former-residence-in-mumbais-bhendi-bazar"
+        },
+        {
+          "headline": "High Court clears BMC's Rs 2,537 crore Deonar dumping ground plan",
+          "summary": "The plan would treat 1.85 crore tonnes of waste and reclaim 110 hectares.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/deonar-dumping-ground-project-bombay-hc-clears-bmcs-2537-crore-plan-to-treat-185-lakh-tonnes-of-waste-reclaim-110-hectares"
+        },
+        {
+          "headline": "High Court pulls up BMC over open drains and garbage dumping",
+          "summary": "The bench warned it might bring in a strict officer in the mould of Tukaram Mundhe if civic upkeep does not improve.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/we-may-bring-someone-like-tukaram-mundhe-bombay-hc-pulls-up-bmc-over-open-drains-garbage-dumping"
+        },
+        {
+          "headline": "Mumbai's air stays in the severe category despite sunny skies",
+          "summary": "Cool morning winds brought some relief, but smog kept the air quality index in the severe range.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-weather-update-sunny-skies-cool-morning-winds-offer-relief-smog-persists-as-aqi-remains-in-severe-category"
+        },
+        {
+          "headline": "Police cap ride heights at Mahim Mela, so no giant wheels this year",
+          "summary": "Police limited the height of amusement rides at the fair.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/no-giant-wheels-tora-tora-rides-at-mahim-mela-this-year-as-police-cap-height-of-amusement-rides"
+        }
+      ]
+    }
+  ],
+  "panchang": {
+    "tithi": "Purnima",
+    "paksha": "Shukla",
+    "nakshatra": "Mrigashira",
+    "masa": "Margashirsha",
+    "coming_up": []
+  },
+  "deep_dive": null
+}
