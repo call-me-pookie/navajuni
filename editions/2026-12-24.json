@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T10:32:37Z",
+  "sections": [
+    {
+      "id": "packaging",
+      "title": "Advanced packaging",
+      "stories": [
+        {
+          "headline": "Qnity to buy a Taiwan campus to expand advanced packaging materials work",
+          "summary": "Qnity signed an agreement to acquire a campus in Taiwan to add capacity and R&D, speeding co-development and qualification for AI chips and advanced packaging.",
+          "source": "3D InCites",
+          "url": "https://www.3dincites.com/2026/12/qnity-enters-agreement-to-acquire-taiwan-campus-to-meet-accelerating-ai-demand-for-advanced-chips-and-advanced-packaging/",
+          "why": "Materials suppliers are building local capacity next to Taiwan packaging lines, which shortens qualification loops for new substrates and process chemistries."
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "title": "Semiconductor industry",
+      "stories": [
+        {
+          "headline": "ASML and EU criticize new US limits on chip equipment sales to China",
+          "summary": "ASML and the EU object to the US MATCH Act, warning that servicing curbs could worsen chip shortages and push China to speed up its own DUV lithography.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/asml-and-eu-condemn-new-us-bans-on-chipmaking-equipment-for-china-warn-servicing-curbs-could-worsen-chip-shortages-and-put-ip-at-risk"
+        },
+        {
+          "headline": "Samsung chip staff get a bonus equal to 100% of base pay for second half of 2026",
+          "summary": "Samsung's semiconductor employees will receive a 100% bonus for H2 2026, matching the first half, with some payouts reaching about $340,000.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/samsungs-semiconductor-employees-get-a-100-percent-bonus-on-base-salary-for-h2-2026-alongside-usd340-000-payouts-previous-bonus-payouts-reduced-productivity-in-other-samsung-electronics-divisions"
+        },
+        {
+          "headline": "Micron says it has no strategic deals with Chinese firms",
+          "summary": "Micron's CEO says China should be under 10% of 2027 revenue and the company holds zero strategic agreements with Chinese companies.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/micron-says-it-holds-zero-strategic-agreements-with-chinese-firms-company-says-china-expected-to-account-for-less-than-10-percent-of-2027-revenue"
+        }
+      ]
+    },
+    {
+      "id": "visa",
+      "title": "Immigration & visa",
+      "stories": [
+        {
+          "headline": "Federal agencies check 16 STEM OPT employers near Washington, DC",
+          "summary": "HSI and USCIS visited 16 STEM OPT employers on Nov 12-17 and issued audit notices covering nearly 700 Form I-9 records. Officials say enforcement will continue.",
+          "source": "USCIS",
+          "url": "https://www.uscis.gov/newsroom/news-releases/hsi-uscis-interagency-partners-conduct-stem-opt-compliance-operation-in-national-capital-region"
+        },
+        {
+          "headline": "Law firm summary: STEM OPT sweep flagged possible program abuse",
+          "summary": "Murthy Law Firm details the regional operation, noting investigators reported possible abuse and that many STEM OPT applications remain delayed.",
+          "source": "Murthy Law Firm",
+          "url": "https://www.murthy.com/2026/12/22/newsflash-hsi-and-uscis-detail-stem-opt-compliance-sweep-in-national-capital-region/"
+        },
+        {
+          "headline": "Fake immigration attorney indicted on federal fraud charges",
+          "summary": "A person accused of defrauding clients of millions of dollars while posing as an immigration attorney has been indicted.",
+          "source": "USCIS",
+          "url": "https://www.uscis.gov/newsroom/news-releases/fake-immigration-attorney-accused-of-defrauding-clients-out-of-millions-indicted-on-federal-fraud"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "US & world",
+      "stories": [
+        {
+          "headline": "Iran's Guards say three tankers hit near Strait of Hormuz",
+          "summary": "Iran's Revolutionary Guards say three tankers were struck, one by an explosion and two by mines, in the latest day of the Iran war.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz"
+        },
+        {
+          "headline": "Malaysia's king tells resigned ministers to stay on",
+          "summary": "The king asked ministers who quit this week to keep their posts after a coalition partner withdrew support from the prime minister, who says he still has a majority.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row"
+        },
+        {
+          "headline": "Serbia's former central bank chief asked to form government",
+          "summary": "Former central bank governor Dejan Soskic has been tapped to try to form Serbia's next government.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government"
+        },
+        {
+          "headline": "Saudi forces shoot down Houthi missile as fighting continues in Yemen",
+          "summary": "Saudi forces downed a Houthi missile and drones while the Houthis claimed attacks on energy sites.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites"
+        },
+        {
+          "headline": "Finland shoots down flying object, probes possible airspace violation",
+          "summary": "Finnish forces downed an airborne object over central Finland and authorities are investigating.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India: politics & policy",
+      "right": [],
+      "left": [
+        {
+          "headline": "Gujarat draft voter rolls gain over 12 lakh names after deletions",
+          "summary": "The Wire reports Gujarat lost 68.12 lakh voters in the revision, then gained over 12 lakh through Form 6 once a disputed declaration was dropped. Final rolls are due Jan 18, 2027.",
+          "source": "The Wire",
+          "url": "https://m.thewire.in/article/politics/after-sweeping-deletions-over-12-lakh-voters-added-to-gujarats-draft-rolls-ahead-of-2027-polls/amp"
+        },
+        {
+          "headline": "Assam chief minister deletes post blaming kidney disease on 'fertiliser jihad'",
+          "summary": "The Wire reports Himanta Biswa Sarma posted the claim on Dec 23, deleted it, and later blamed excess fertiliser and chemical use.",
+          "source": "The Wire",
+          "url": "https://m.thewire.in/article/communalism/assam-cm-himanta-biswa-sarma-kidney-diseases-fertiliser-jihad/amp"
+        }
+      ]
+    },
+    {
+      "id": "mumbai",
+      "title": "Mumbai",
+      "stories": [
+        {
+          "headline": "Heavy police security outside Raj Thackeray's home amid MNS-BJP row",
+          "summary": "Police deployed outside Shivtirth as tensions between the MNS and BJP continued.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-heavy-police-security-deployed-outside-raj-thackerays-shivtirth-residence-amid-mns-bjp-row-video-mumbai-news"
+        },
+        {
+          "headline": "Metro Line 9 stretch in Mira-Bhayandar set to open in January 2027",
+          "summary": "The 3.7-km Kashigaon to Shaheed Bhagat Singh Maidan section is expected to open in January 2027.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-metro-line-9s-37-km-kashigaon-to-shaheed-bhagat-singh-maidan-stretch-set-to-open-in-january-2027"
+        },
+        {
+          "headline": "Vasai-Virar civic body proposes 20% rent hike for 20 grounds",
+          "summary": "VVMC wants higher rents for grounds despite an earlier ban on private events after an electrocution tragedy.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/vvmc-proposes-20-rent-hike-for-20-vasai-virar-grounds-despite-earlier-ban-on-private-events-after-electrocution-tragedy"
+        },
+        {
+          "headline": "Mumbra chawl collapse: angry residents confront local corporator",
+          "summary": "Residents confronted AIMIM corporator Seher Shaikh after the collapse, demanding accountability.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbra-chawl-collapse-news-aimim-corporator-seher-shaikh-faces-angry-residents-demanding-khoon-ke-badle-khoon-video"
+        },
+        {
+          "headline": "Fire at Thane tower burns cables and scrap on upper floors",
+          "summary": "A blaze broke out at Agarsen Tower in Thane, engulfing electrical cables and scrap on the fifth and sixth floors.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-fire-blaze-breaks-out-at-thanes-agarsen-tower-engulfs-electrical-cables-and-scrap-materials-on-fifth-sixth-floors"
+        }
+      ]
+    }
+  ],
+  "panchang": {
+    "tithi": "Krishna Pratipada",
+    "nakshatra": "Ardra",
+    "paksha": "Krishna",
+    "masa": "Margashirsha",
+    "coming_up": []
+  },
+  "deep_dive": null
+}
