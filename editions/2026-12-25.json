@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T10:32:10Z",
+  "sections": [
+    {
+      "id": "packaging",
+      "title": "Advanced packaging",
+      "stories": [
+        {
+          "headline": "Broadcom reportedly tests Samsung's panel-level packaging for AI chips",
+          "summary": "Korean press reports say Broadcom is validating Samsung's panel-level packaging line in Cheonan for a future AI accelerator with many memory stacks. Samsung's order status and volume start have not been disclosed.",
+          "source": "TrendForce",
+          "url": "https://www.trendforce.com/news/2026/12/23/news-samsung-broadcom-reportedly-advance-panel-level-packaging-for-ai-xpus-with-12-hbm-stacks/",
+          "why": "Panel-level processing is a second source of big-package capacity beyond TSMC, and warpage and alignment control on large panels decide whether it pays off."
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "title": "Semiconductor industry",
+      "stories": [
+        {
+          "headline": "Congress passes tighter export controls on AI chips to China",
+          "summary": "After the defense bill stalled, lawmakers split out an export controls bill. It requires Commerce to give Congress 15 days notice for some chip licenses and makes Commerce responsible for stopping diversion to countries of concern.",
+          "source": "OPB",
+          "url": "https://www.opb.org/article/2026/12/22/heres-whats-in-the-new-bill-limiting-nvidia-chip-sales-to-china/"
+        }
+      ]
+    },
+    {
+      "id": "visa",
+      "title": "Immigration & visa",
+      "stories": [
+        {
+          "headline": "Senate bill would write OPT into law and let F-1 students pursue green cards",
+          "summary": "A bill introduced in the Senate would put Optional Practical Training into the Immigration and Nationality Act and allow F-1 students with pending green card petitions to keep status. It does not change current rules.",
+          "source": "Business Standard",
+          "url": "https://www.business-standard.com/amp/immigration/green-card-for-foreign-students-us-bill-seeks-to-protect-opt-programme-126122200798_1.html"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "US & world",
+      "stories": [
+        {
+          "headline": "US and China extend their trade truce by six months",
+          "summary": "The Trump administration said the two countries agreed to extend the truce to July 10, 2027, pushing back a January 10 expiry.",
+          "source": "BNN Bloomberg",
+          "url": "https://www.bnnbloomberg.ca/business/international/2026/12/23/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/"
+        },
+        {
+          "headline": "Russia-Ukraine Christmas ceasefire takes effect",
+          "summary": "A 48-hour truce brokered with US involvement began on Christmas Eve. Ukraine says it supports it and is preparing a large prisoner exchange.",
+          "source": "Anadolu Agency",
+          "url": "https://aa.com.tr/en/russia-ukraine-war/christmas-ceasefire-between-russia-ukraine-goes-into-effect/4169217"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India: politics & policy",
+      "right": [],
+      "left": []
+    },
+    {
+      "id": "mumbai",
+      "title": "Mumbai",
+      "stories": [
+        {
+          "headline": "MNS workers pelt stones at Mumbai BJP chief's Andheri office",
+          "summary": "MNS workers allegedly threw stones and coconuts at the office, and a journalist covering the protest was injured.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mns-workers-pelt-stones-coconuts-at-mumbai-bjp-chief-ameet-satams-office-journalist-injured-mumbai-news"
+        },
+        {
+          "headline": "Mumbai Metro Line 9 stretch expected to open in January",
+          "summary": "A 3.7 km stretch in Mira-Bhayandar is expected to open in January 2027, according to the evening news roundup.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/india/fpj-quick-take-at-5-pm-mumbai-metro-line-9-stretch-to-open-in-ja-massive-fire-erupts-at-malaysia-factory-your-daily-evening-guide-to-news-headlines-24-december-2026"
+        }
+      ]
+    }
+  ],
+  "panchang": {
+    "tithi": "Krishna Dwitiya",
+    "paksha": "Krishna",
+    "nakshatra": "Punarvasu",
+    "masa": "Margashirsha",
+    "coming_up": []
+  },
+  "deep_dive": null
+}
