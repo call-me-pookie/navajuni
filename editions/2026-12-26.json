@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T10:32:10Z",
+  "sections": [
+    {
+      "id": "packaging",
+      "title": "Advanced packaging",
+      "stories": [
+        {
+          "headline": "Samsung glass substrate reportedly passes Broadcom's first tests",
+          "summary": "TrendForce, citing The Elec, reports Samsung Electro-Mechanics' glass substrate cleared an initial reliability assessment by Broadcom, with TSMC handling packaging and testing. More reliability checks are expected before volume shipments.",
+          "why": "A second glass-core supplier nearing qualification would widen the TGV and glass-substrate supply chain beyond Absolics and Intel.",
+          "source": "TrendForce",
+          "url": "https://trendforce.com/news/2026/12/24/news-samsung-electro-mechanics-glass-substrate-reportedly-passes-broadcoms-initial-tests-packaged-by-tsmc"
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "title": "Semiconductor industry",
+      "stories": [
+        {
+          "headline": "Intel reportedly to use TSMC 2nm for Nova Lake compute dies",
+          "summary": "A Korean report citing Taiwanese media says Intel plans to have TSMC make the main compute dies for its next CPUs on an N2P process, keeping some products on its own process. Neither company has commented.",
+          "source": "Asia Business Daily",
+          "url": "https://view.asiae.co.kr/en/article/2026122411410535912"
+        }
+      ]
+    },
+    {
+      "id": "visa",
+      "title": "Immigration & visa",
+      "stories": [
+        {
+          "headline": "Chip design firm CEO pleads guilty to roughly 85 sham H-1B filings",
+          "summary": "The head of a San Jose chip design company admitted to H-1B petitions for jobs that never existed, filed from 2011 to 2017. She agreed to forfeit over $5.6 million and faces sentencing on May 11, 2027.",
+          "source": "Breitbart",
+          "url": "https://www.breitbart.com/tech/2026/12/24/h-1b-visa-fraud-perfectvips-ceo-pleads-guilty/"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "US & world",
+      "stories": [
+        {
+          "headline": "Russia-Ukraine Christmas truce begins amid mutual violation claims",
+          "summary": "A US-brokered truce took effect Wednesday evening and runs through December 25. Ukraine logged more than 100 Russian violations; Moscow says Ukraine kept attacking. Neither claim is independently verified.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/amp/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+        },
+        {
+          "headline": "Truce holds as Kyiv and allies push for a two-week extension",
+          "summary": "No breaches were reported as of Thursday morning. Separately, SpaceX confirmed it limited Starlink speeds in Ukraine in October over suspected unauthorized drone use, which Ukrainian officials say disrupted operations.",
+          "source": "Taipei Times",
+          "url": "https://www.taipeitimes.com/News/world/archives/2026/12/25/2003870088"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India: politics & policy",
+      "right": [],
+      "left": []
+    },
+    {
+      "id": "mumbai",
+      "title": "Mumbai",
+      "stories": [
+        {
+          "headline": "Elphinstone Bridge to be recreated at Coastal Road using original stones",
+          "summary": "BMC plans a small replica of the demolished bridge in a public garden near Worli, using 74 salvaged basalt blocks. It will also serve as a pedestrian link across a water inlet.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbais-century-old-elphinstone-bridge-to-be-recreated-at-coastal-road-using-74-original-stone-blocks"
+        },
+        {
+          "headline": "Court calls arrest of five MNS workers in office vandalism case illegal",
+          "summary": "A Mumbai court ordered bail for five MNS workers arrested over vandalism at Ameet Satam's office, calling the arrests illegal.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/ameet-satam-office-vandalism-mumbai-court-calls-arrest-of-5-mns-workers-illegal-orders-release-on-bail"
+        },
+        {
+          "headline": "Fake crime branch officers cheat Vile Parle woman, 73, of Rs 8.2 lakh",
+          "summary": "Scammers posing as police used terror-funding threats in a so-called digital arrest fraud against an elderly woman.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-digital-arrest-scam-fake-crime-branch-officers-dupe-73-year-old-woman-of-820-lakh-using-terror-funding-threats"
+        },
+        {
+          "headline": "Central Railway night block and Sunday megablocks affect all three lines",
+          "summary": "Several local services will be cancelled during the night block and Sunday megablocks on Central Railway's lines.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-local-train-update-night-block-on-central-railway-sunday-megablocks-on-all-3-lines-several-services-cancelled"
+        }
+      ]
+    }
+  ],
+  "panchang": {
+    "tithi": "Krishna Tritiya",
+    "paksha": "Krishna",
+    "nakshatra": "Pushya",
+    "masa": "Margashirsha",
+    "coming_up": [
+      {
+        "date": "2027-01-02",
+        "name": "Krishna Ekadashi"
+      }
+    ]
+  },
+  "deep_dive": null
+}
