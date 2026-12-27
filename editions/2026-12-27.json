@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T10:32:25Z",
+ "sections": [
+  {
+   "id": "packaging",
+   "title": "Advanced packaging",
+   "stories": []
+  },
+  {
+   "id": "chips",
+   "title": "Semiconductor industry",
+   "stories": [
+    {
+     "headline": "China warns of shutdowns and 10x fines for rare earth quota violators",
+     "summary": "China's industry ministry is standardizing penalties nationwide as Beijing prepares for retaliation against US chip curbs and tries to stop off-channel rare earth supply.",
+     "source": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply"
+    },
+    {
+     "headline": "Trump to sign bill tightening AI chip and chipmaking tool exports",
+     "summary": "The bill controls exports of AI chips and chip tools. The president reportedly calls it unnecessary, and China has threatened resolute countermeasures.",
+     "source": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures"
+    }
+   ]
+  },
+  {
+   "id": "visa",
+   "title": "Immigration & visa",
+   "stories": []
+  },
+  {
+   "id": "world",
+   "title": "US & world",
+   "stories": [
+    {
+     "headline": "Israeli strike kills Hezbollah chief of staff near Beirut",
+     "summary": "Israel says it targeted and killed Hezbollah's chief of staff in a strike near Beirut.",
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut"
+    },
+    {
+     "headline": "Beirut airport halts flights as Hezbollah sit-in continues",
+     "summary": "Flights were suspended at Beirut airport as Hezbollah staged its longest sit-in yet.",
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet"
+    },
+    {
+     "headline": "Serbia votes for president after deadly factory blasts",
+     "summary": "Serbians head to presidential polls under the shadow of deadly factory explosions.",
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts"
+    },
+    {
+     "headline": "Thousands flee Sudan's Gallabat as army and RSF fight",
+     "summary": "Thousands of civilians are leaving Gallabat as the army and RSF battle near the Ethiopian border.",
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"
+    },
+    {
+     "headline": "Ukraine says Russia fired North Korean missiles at Kyiv power plant",
+     "summary": "Ukraine accuses Russia of using North Korean missiles in an attack on a power plant near Kyiv.",
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant"
+    }
+   ]
+  },
+  {
+   "id": "india",
+   "title": "India: politics & policy",
+   "right": [
+    {
+     "headline": "Makers of film 'King' promise to remove Durga fight scene after backlash",
+     "summary": "OpIndia reports backlash over a sequence showing women dressed as Goddess Durga being beaten; the makers promised to remove it after criticism from public figures.",
+     "source": "OpIndia",
+     "url": "https://www.opindia.com/news-updates/shah-rukh-khans-king-under-fire/"
+    }
+   ],
+   "left": [
+    {
+     "headline": "Hasina says she is returning to Bangladesh, but when and how are unclear",
+     "summary": "The Wire reports the ousted leader said she is coming back without a date, as her party's shutdown turned violent and authorities suspended transport at a border port.",
+     "source": "The Wire",
+     "url": "https://m.thewire.in/article/south-asia/i-am-returning-says-hasina-but-when-and-how-remain-unclear"
+    },
+    {
+     "headline": "Kolkata Christmas sermons urge unity amid anxiety over attacks on churches",
+     "summary": "The Wire reports Christian bodies counted about 60 incidents in a couple of months, with police filing FIRs in only 15 cases.",
+     "source": "The Wire",
+     "url": "https://m.thewire.in/article/communalism/kolkata-christmas-sermons-urge-unity-amid-safety-anxiety-across-bengal"
+    }
+   ]
+  },
+  {
+   "id": "mumbai",
+   "title": "Mumbai",
+   "stories": [
+    {
+     "headline": "BMC disconnects 51 illegal water connections in Kurla West",
+     "summary": "The civic body's crackdown on water theft continues with 51 illegal connections cut in Kurla West.",
+     "source": "Free Press Journal",
+     "url": "https://www.freepressjournal.in/mumbai/bmc-crackdown-on-water-theft-continues-51-illegal-connections-disconnected-in-kurla-west"
+    },
+    {
+     "headline": "BMC studies toll for upcoming Versova-Bhayandar coastal road",
+     "summary": "The civic body is studying toll rates and collection points for motorists on the planned coastal road.",
+     "source": "Free Press Journal",
+     "url": "https://www.freepressjournal.in/mumbai/mumbai-motorists-may-have-to-pay-toll-on-upcoming-versova-bhayandar-coastal-road-bmc-studies-rates-and-collection-points"
+    },
+    {
+     "headline": "16 of 65 Shiv Sena (UBT) corporators skip party meeting, fuelling split talk",
+     "summary": "Sixteen of the party's 65 corporators missed a meeting called by Uddhav Thackeray, prompting speculation of a split.",
+     "source": "Free Press Journal",
+     "url": "https://www.freepressjournal.in/mumbai/16-of-65-shiv-sena-ubt-corporators-skip-uddhav-thackerays-matoshree-meeting-fuel-split-speculation"
+    },
+    {
+     "headline": "Central Railway megablock disrupts Main and Harbour local trains",
+     "summary": "Engineering and maintenance work by Central Railway disrupted suburban services on the Main and Harbour lines.",
+     "source": "Free Press Journal",
+     "url": "https://www.freepressjournal.in/mumbai/mumbai-megablock-news-local-trains-on-main-harbour-lines-disrupted-as-cr-carries-out-engineering-maintenance-work"
+    },
+    {
+     "headline": "Mumbai air quality stays poor at AQI 184 under hazy skies",
+     "summary": "A cool morning gave way to haze, with the air quality index at 184.",
+     "source": "Free Press Journal",
+     "url": "https://www.freepressjournal.in/mumbai/mumbai-weather-update-pleasant-cool-morning-gives-way-to-hazy-skies-aqi-remains-poor-at-184-mumbai-news"
+    }
+   ]
+  }
+ ],
+ "panchang": {
+  "tithi": "Krishna Panchami",
+  "nakshatra": "Ashlesha",
+  "paksha": "Krishna",
+  "masa": "Margashirsha",
+  "coming_up": [
+   {
+    "date": "2027-01-02",
+    "name": "Krishna Ekadashi"
+   }
+  ]
+ },
+ "deep_dive": null
+}
