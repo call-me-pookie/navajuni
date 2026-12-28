@@ -1,0 +1,198 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T10:33:35Z",
+ "sections": [
+  {
+   "id": "packaging",
+   "title": "Advanced packaging",
+   "stories": [
+    {
+     "headline": "Samsung glass substrate reportedly passes Broadcom's first tests",
+     "summary": "Samsung Electro-Mechanics' glass-core substrate reportedly cleared Broadcom's early reliability checks at the finished-package level, with TSMC doing the packaging. Further reliability tests and customer decisions are still needed.",
+     "source": "TrendForce",
+     "url": "https://trendforce.com/news/2026/12/24/news-samsung-electro-mechanics-glass-substrate-reportedly-passes-broadcoms-initial-tests-packaged-by-tsmc",
+     "why": "A named hyperscaler-class customer testing glass cores moves them closer to a real, qualified supply chain."
+    },
+    {
+     "headline": "Panel-level packaging may speed up in 2027 as TSMC eyes tools",
+     "summary": "TSMC is reportedly preparing equipment for its CoPoS panel process, with mass production around 2028. Intel finished a first EMIB-T customer tape-out, and Rapidus showed 121 packages on a 600 x 600 mm panel.",
+     "source": "TrendForce",
+     "url": "https://www.trendforce.com/news/2026/12/28/news-panel-level-packaging-may-accelerate-in-2027-as-tsmc-eyes-copos-tools-samsung-intel-advance-plans/",
+     "why": "Panel-level processing is where glass cores pay off, so tool orders signal where TGV and metallization volume goes."
+    },
+    {
+     "headline": "Ibiden says substrate capacity nearly sold out through 2035",
+     "summary": "Ibiden's president says existing and planned capacity is almost fully booked, with four new plants after 2030 costing about 2 trillion yen. He says glass cores are still over five years from full volume because of cracking.",
+     "source": "TrendForce",
+     "url": "https://www.trendforce.com/news/2026/12/23/news-ibidens-substrate-capacity-reportedly-nearly-sold-out-through-2035-leaving-no-room-for-chinese-customers/",
+     "why": "Organic substrate supply is the bottleneck, and glass cracking is the stated reason glass is not yet a fix."
+    }
+   ]
+  },
+  {
+   "id": "chips",
+   "title": "Semiconductor industry",
+   "stories": [
+    {
+     "headline": "Trump will let US chip export bill become law unsigned",
+     "summary": "The Export Controls Modernization Act, passed unanimously by the House on Dec 21, takes effect Jan 1. It would effectively bar sales of top Nvidia and AMD AI chips to firms operating in China.",
+     "source": "TrendForce",
+     "url": "https://www.trendforce.com/news/2026/12/28/news-trump-wont-sign-ai-chip-export-bill-over-concerns-about-china-ties-but-will-let-it-become-law-on-january-1/"
+    },
+    {
+     "headline": "SK hynix starts mass production of 8-high HBM4E",
+     "summary": "SK hynix finished HBM4E development and began producing the 8-high 32GB version. TrendForce expects its HBM revenue share to fall from 45 percent in 2026 to 32 percent in 2027.",
+     "source": "TrendForce",
+     "url": "https://www.trendforce.com/news/2026/12/28/news-sk-hynix-hits-hbm4e-mass-production-milestone-betting-on-8-high-over-12-high-as-nvidia-demand-reportedly-shifts/"
+    },
+    {
+     "headline": "China's DUV tool stockpile in focus after MATCH Act",
+     "summary": "China's planning agency reportedly asked memory makers CXMT and YMTC to check their lithography tool and spare-part stocks. China had imported about 343 DUV immersion systems by early 2026.",
+     "source": "TrendForce",
+     "url": "https://www.trendforce.com/news/2026/12/23/deep-dive-match-act-puts-chinas-duv-access-in-focus-how-well-stocked-are-cxmt-and-ymtc/"
+    }
+   ]
+  },
+  {
+   "id": "visa",
+   "title": "Immigration & visa",
+   "stories": []
+  },
+  {
+   "id": "world",
+   "title": "US & world",
+   "stories": [
+    {
+     "headline": "Hasina appears at Indian border, vows to return to Bangladesh",
+     "summary": "Ousted Bangladeshi leader Sheikh Hasina, who faces arrest and a death sentence, appeared at the Indian border and said she would return. Dhaka says entry outside extradition would be illegal.",
+     "source": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888"
+    },
+    {
+     "headline": "Student-backed candidate wins Serbia's presidential vote",
+     "summary": "Radomir Saicic, a chemistry professor backed by the student movement, declared victory; the watchdog CRTA projects 83.7 percent. Turnout was about 33 percent and the ruling party boycotted.",
+     "source": "Euronews",
+     "url": "https://www.euronews.com/video/2026/12/28/latest-news-bulletin-december-28th-2026-morning"
+    },
+    {
+     "headline": "Trump raises pressure on Cuba, says it is building drones and missiles",
+     "summary": "Trump said he is not happy about Cuba's weapons and declined to discuss military action. CARICOM and Mexico urged dialogue amid a de facto US oil blockade.",
+     "source": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888"
+    },
+    {
+     "headline": "Iran says three more tankers hit sea mines near Strait of Hormuz",
+     "summary": "Iran's army said three tankers struck mines and caught fire east of the strait overnight. A separate tanker was hit by an unidentified projectile on Sunday, according to UKMTO.",
+     "source": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888"
+    }
+   ]
+  },
+  {
+   "id": "india",
+   "title": "India: politics & policy",
+   "right": [
+    {
+     "headline": "Hasina reportedly tried to enter Bangladesh at Petrapole, was turned back",
+     "summary": "OpIndia reports a claim by an aide to Bangladesh PM Tarique Rahman that Hasina tried to cross at Petrapole and was sent back. It notes the claim is unverified and Indian government sources denied it.",
+     "source": "OpIndia",
+     "url": "https://www.opindia.com/news-updates/sheikh-hasinas-foiled-bangladesh/"
+    },
+    {
+     "headline": "Swarajya relays Bangladesh aide's claim of Hasina border attempt",
+     "summary": "Swarajya reports the same claim from Tarique Rahman's aide that Hasina tried to enter Bangladesh through the Petrapole crossing and was turned back.",
+     "source": "Swarajya",
+     "url": "https://swarajyamag.com/world/sheikh-hasina-tried-to-enter-bangladesh-through-petrapole-border-but-was-turned-back-claims-tarique-rahmans-aide"
+    }
+   ],
+   "left": [
+    {
+     "headline": "India defends security given to Hasina, says she chose to return",
+     "summary": "The Wire reports India called the security a legitimate precaution and said Hasina went back of her own free will. Bangladesh, which wants her extradited, had reportedly sealed the Benapole crossing.",
+     "source": "The Wire",
+     "url": "https://m.thewire.in/article/south-asia/india-defends-security-to-sheikh-hasina-legitimate-precautions"
+    },
+    {
+     "headline": "Wire explainer: what would extradition have changed for Hasina?",
+     "summary": "The Wire argues Hasina faces arrest either way, but extradition would give her legal protections, such as limits on prosecution for other offences, that a voluntary return can forfeit.",
+     "source": "The Wire",
+     "url": "https://m.thewire.in/article/diplomacy/sheikh-hasinas-homecoming-what-difference-does-extradition-make"
+    }
+   ]
+  },
+  {
+   "id": "mumbai",
+   "title": "Mumbai",
+   "stories": [
+    {
+     "headline": "Claim: 12 Shinde Sena MLAs in touch with Uddhav Thackeray",
+     "summary": "Former MP Vinayak Raut claimed 12 MLAs from the Shinde-led Shiv Sena are in touch with Uddhav Thackeray. This is a claim by an opposition figure, not confirmed.",
+     "source": "Free Press Journal",
+     "url": "https://www.freepressjournal.in/mumbai/maharashtra-12-mlas-from-shinde-led-shiv-sena-in-touch-with-uddhav-thackeray-claims-former-mp-vinayak-raut"
+    },
+    {
+     "headline": "Mumbai BJP chief accuses MNS of abusing women corporators",
+     "summary": "Ahead of the civic polls, Mumbai's BJP chief accused the MNS of abusing women corporators, asking whether they have mothers and sisters at home.",
+     "source": "Free Press Journal",
+     "url": "https://www.freepressjournal.in/mumbai/dont-you-have-mothers-sisters-at-home-mumbai-bjp-chief-accuses-mns-of-abusing-women-corporators"
+    },
+    {
+     "headline": "Bullet train: BKC station takes shape above ground",
+     "summary": "Construction of the Mumbai-Ahmedabad bullet train's BKC station is advancing, with the above-ground structure rising as underground work enters an advanced stage.",
+     "source": "Free Press Journal",
+     "url": "https://www.freepressjournal.in/mumbai/mumbai-ahmedabad-bullet-train-project-bkc-station-takes-shape-above-ground-as-underground-construction-enters-advanced-stage"
+    },
+    {
+     "headline": "Grenade-like object near Kandivali society was a film prop",
+     "summary": "An object resembling a grenade found near a residential society in Kandivali turned out to be a wooden film prop.",
+     "source": "Free Press Journal",
+     "url": "https://www.freepressjournal.in/mumbai/mumbai-grenade-like-object-found-near-kandivali-residential-society-turns-out-to-be-wooden-film-prop"
+    }
+   ]
+  }
+ ],
+ "panchang": {
+  "tithi": "Krishna Shashthi",
+  "paksha": "Krishna",
+  "nakshatra": "Purva Phalguni",
+  "masa": "Margashirsha",
+  "coming_up": [
+   {
+    "date": "2027-01-02",
+    "name": "Krishna Ekadashi"
+   }
+  ]
+ },
+ "deep_dive": {
+  "title": "This week's deep dive",
+  "intro": "Three recent papers on TGV metrology and Cu-Cu bonding, a refresher on hybrid bonding surface prep, and one interview question.",
+  "papers": [
+   {
+    "title": "Nondestructive 3D Metrology of Through-Glass Via Geometry and Internal Wall Texture Using Holotomography",
+    "venue": "arXiv 2611.02225 (Nov 2026)",
+    "url": "https://arxiv.org/abs/2611.02225",
+    "explainer": "Cutting open a TGV to see its inside destroys the part. The authors instead use holotomography, which maps the refractive index of the glass in 3D without touching it. They inspect unfilled vias before metallization, fit the geometry to get size and taper, and filter the data to separate the slow wall shape from fine surface texture. The abstract gives no numbers, so check the full paper.",
+    "takeaway": "Wall texture and taper before seed deposition drive void and seed-coverage defects, so a nondestructive check on unfilled vias could replace cross-sections."
+   },
+   {
+    "title": "Cu-Cu Grain Intermixing Quantification for Hybrid Bonding Applications",
+    "venue": "Nanomaterials 16(21):1424 (Nov 2026)",
+    "url": "https://www.mdpi.com/2079-4991/16/21/1424",
+    "explainer": "Whether copper grains grow across a bond line is hard to judge by eye. The authors built Bond IQ, an image-analysis tool for FIB-SEM cross-sections that scores void loading, bridged interface fraction and grain penetration depth. Five copper pairings were bonded at 210 C for 2 h. Coarse-to-coarse grains were weakest with 5.4 nm void loading, while coarse-to-fine thermally dynamic copper bridged 54.5 percent of the interface. These are single cross-sections on blanket films and are not tied to strength or electrical data.",
+    "takeaway": "Copper microstructure, not just anneal temperature, sets bond-line quality, so ask which grain type your plating bath delivers."
+   },
+   {
+    "title": "Investigation of Low-Temperature Cu/Cu Wafer Bonding with Sequential Plasma Activation",
+    "venue": "Micromachines 17(11):1348 (Nov 2026)",
+    "url": "https://www.mdpi.com/2072-666X/17/11/1348",
+    "explainer": "Lower bonding temperature protects fragile packages, but copper oxide gets in the way. The authors bonded 4-inch Cu wafers at 200 C with plasma activation, then annealed 7 h in nitrogen. Bonding in vacuum cut the oxide from about 80 nm in air to about 10 nm, with similar strength near 4 to 5 J per square meter. Fine-grain copper under 100 nm bonded oxide-free and the wafers broke before the bond did, while 200 to 600 nm copper left about 15 nm of oxide and only 0.6 J per square meter.",
+    "takeaway": "Grain size of the plated copper mattered more than atmosphere here, so control it before tuning plasma recipes."
+   }
+  ],
+  "concept": {
+   "name": "Hybrid bonding surface preparation: CMP, dishing and plasma activation",
+   "explainer": "Hybrid bonding joins two wafers directly, oxide to oxide and copper to copper, with no solder. For the oxide to bond at room temperature, the surfaces must be extremely smooth, roughly under 0.5 nm RMS, and very clean, because one particle can leave a void far larger than itself. Chemical-mechanical polishing makes the surface flat, but it also polishes copper slightly faster than oxide, leaving the pads a few nanometers recessed (dishing). That recess is deliberate: during the post-bond anneal copper expands more than oxide and closes the gap, forming the electrical joint. Too deep a recess leaves open joints, too shallow causes copper to push the wafers apart. A plasma step then activates the oxide so the wafers stick on contact, and the anneal finishes the job."
+  },
+  "question": "A hybrid-bonded stack shows scattered open Cu joints after anneal. Walk through how you would separate causes such as pad recess, particles and copper oxide, and say which data you would check first."
+ }
+}
