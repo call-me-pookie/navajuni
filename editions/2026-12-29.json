@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T10:33:14Z",
+  "sections": [
+    {
+      "id": "packaging",
+      "title": "Advanced packaging",
+      "stories": [
+        {
+          "headline": "TSMC, Samsung and Intel push panel-level packaging toward 2027-2028",
+          "summary": "TSMC is expected to raise equipment spending in 2027 ahead of CoPoS mass production around 2028. Intel finished its first EMIB-T customer tape-out, and Samsung is weighing a second panel line.",
+          "source": "TrendForce",
+          "url": "https://www.trendforce.com/news/2026/12/28/news-panel-level-packaging-may-accelerate-in-2027-as-tsmc-eyes-copos-tools-samsung-intel-advance-plans",
+          "why": "Panel-level processing is the same format glass-core substrates need, so tool and supplier choices made now shape that supply chain."
+        },
+        {
+          "headline": "Lam Research proposes a way to measure copper grain mixing in hybrid bonds",
+          "summary": "A paper summarized on SemiEngineering offers an image-based, quantitative measure of Cu-Cu grain intermixing across the bond interface, replacing mostly qualitative checks.",
+          "source": "SemiEngineering",
+          "url": "https://semiengineering.com/quantifying-copper-grain-intermixing-for-hybrid-bonding-using-image-based-metrology-lam-research/",
+          "why": "A numeric metric for bond-interface grain growth could tighten anneal and surface-prep process control in hybrid bonding."
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "title": "Semiconductor industry",
+      "stories": [
+        {
+          "headline": "Trump will let AI chip export curbs on China become law without his signature",
+          "summary": "The Export Controls Modernization Act passed Congress unanimously. Trump called it misguided but will not veto it, so it becomes law without his signature.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority"
+        },
+        {
+          "headline": "Huawei patent hints at a route to 1.4nm-class interconnects without EUV",
+          "summary": "A Huawei patent describes a way to build very fine chip interconnects without EUV lithography, though overlay limits and yields remain open questions.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/huaweis-patent-suggests-a-sanctions-swerving-path-to-1-4nm-class-chip-interconnects-without-euv-even-dry-duv-scanners-could-theoretically-do-the-job-though-overlay-limits-and-yields-loom-large"
+        },
+        {
+          "headline": "Singapore charges Megaspeed over alleged AI server smuggling",
+          "summary": "Singapore has charged the former Nvidia customer over a claimed $162 million in AI server movements. The firm faces fines of up to twice the alleged proceeds.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds"
+        },
+        {
+          "headline": "Nvidia plans its own frontier AI models and renting out AI hardware",
+          "summary": "Nvidia reportedly aims to build frontier AI models and lease hardware to customers, seeking recurring revenue that could rival some of its own customers.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers"
+        }
+      ]
+    },
+    {
+      "id": "visa",
+      "title": "Immigration & visa",
+      "stories": [
+        {
+          "headline": "EB-5 minimum investment rises to $1.25 million on January 1",
+          "summary": "The standard EB-5 minimum goes up $200,000 to $1,250,000, and the rural or high-unemployment amount rises to $937,500, under a Federal Register notice published Dec 28.",
+          "source": "Federal Register",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-28/pdf/2026-26241.pdf"
+        },
+        {
+          "headline": "Weekly immigration update: STEM OPT compliance sweep and Somali refugee ruling",
+          "summary": "USCIS and HSI audited 16 STEM OPT employers near Washington, with nearly 700 I-9s reviewed. A judge also paused removals of Somali refugees through at least Jan 8.",
+          "source": "Cyrus Mehta & Partners",
+          "url": "https://cyrusmehta.com/blog/2026/12/28/immigration-update-december-28-2026/"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "US & world",
+      "stories": [
+        {
+          "headline": "US strikes Cuba; Trump says the US is not finished",
+          "summary": "Trump announced strikes that destroyed a military facility and naval shipyard in Cuba. Cuba cut diplomatic ties and ordered US diplomats out.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
+        },
+        {
+          "headline": "World reacts to the US attack on Cuba, mostly with condemnation",
+          "summary": "The UN chief called the attack a violation of international law, and China and Russia condemned it. Argentina's president backed the strikes.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba"
+        },
+        {
+          "headline": "Russian missiles hit Kyiv right after the Christmas truce ends",
+          "summary": "Strikes killed one person in Kyiv and hospitalized 13, cutting water in large parts of the city. Ukraine said Russia also fired ballistic missiles and 73 drones overnight.",
+          "source": "OPB (AP)",
+          "url": "https://www.opb.org/article/2026/12/26/russia-hits-kyiv-with-missiles-after-christmas-truce-ends/"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India: politics & policy",
+      "right": [
+        {
+          "headline": "Rijiju answers Rahul Gandhi's 'vanvasi' remark in tribal debate",
+          "summary": "OpIndia reports the minister rebuked Gandhi's claim that BJP MPs are not Adivasis, saying the government has several tribal MPs and that Gandhi should not disrespect them.",
+          "source": "OpIndia",
+          "url": "https://www.opindia.com/news-updates/you-may-not-have-tribal-mps-but-we-have-several-kiren-rijijus-sharp-response-to-rahul-gandhi/"
+        },
+        {
+          "headline": "Nishikant Dubey answers Rahul Gandhi on Adani and tribal land",
+          "summary": "OpIndia reports the BJP MP listed Congress-era coal blocks, land allotments and tribal displacement in reply to Gandhi's Adani charge.",
+          "source": "OpIndia",
+          "url": "https://www.opindia.com/news-updates/nishikant-dubey-hits-back-at-rahul-gandhi-over-adani-lists-congress-era-coal-blocks-land-allotments-and-tribal-displacement/"
+        }
+      ],
+      "left": [
+        {
+          "headline": "Rahul Gandhi asks in Lok Sabha why the government is 'saving Adani'",
+          "summary": "The Wire reports Gandhi accused the BJP of handing tribal land to Adani during the 12-hour Lok Sabha debate on tribal issues.",
+          "source": "The Wire",
+          "url": "https://thewire.in/politics/why-are-you-saving-adani-rahul-gandhi-says-in-lok-sabha-accusing-bjp-of-handing-over-tribal-land"
+        },
+        {
+          "headline": "Opposition raises Adivasi anger; minister focuses on attacking Gandhi",
+          "summary": "The Wire says opposition MPs raised police action against land protests and Forest Rights Act concerns, while a Union minister largely targeted Gandhi.",
+          "source": "The Wire",
+          "url": "https://m.thewire.in/article/government/opposition-raises-issue-of-anger-among-adivasi-people"
+        }
+      ]
+    },
+    {
+      "id": "mumbai",
+      "title": "Mumbai",
+      "stories": [
+        {
+          "headline": "Proposed Rs 55,000 crore underground road network for Mumbai",
+          "summary": "A proposed 30 km underground road network would link BKC, the airport and key highways.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-to-get-55000-crore-patal-lok-project-with-30-km-underground-road-network-linking-bkc-airport-and-key-highways"
+        },
+        {
+          "headline": "Bullet train BKC station takes shape about 100 feet underground",
+          "summary": "Some sections have reached roof level, and MMRDA plans a five-hectare financial services hub above the station.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-ahmedabad-bullet-train-project-bkc-station-takes-shape-above-ground-as-underground-construction-enters-advanced-stage"
+        },
+        {
+          "headline": "Mumbai Police decode Gen Z slang used as drug codewords before New Year",
+          "summary": "Police are monitoring online chats where slang terms reportedly stand for LSD, mephedrone and heroin, with specially trained teams decoding them.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/delulu-for-lsd-pookie-for-heroin-mumbai-police-decode-gen-z-slang-used-as-drug-codewords-ahead-of-new-years-eve-parties"
+        },
+        {
+          "headline": "Koli fisherfolk face Rs 1,000 fine for fish water spills at CSMT",
+          "summary": "The move angers the Koli community amid an ongoing market eviction dispute.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-fisherfolk-to-be-fined-1000-if-fish-water-spills-at-csmt-move-irks-koli-community-amid-market-eviction-row"
+        },
+        {
+          "headline": "Lions to return to Byculla's Rani Baug after 12 years",
+          "summary": "Two pairs from Gujarat are expected by the end of January 2027.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/lions-to-return-to-bycullas-rani-baug-after-12-years-two-pairs-expected-to-arrive-by-january-2027-end"
+        }
+      ]
+    }
+  ],
+  "panchang": {
+    "tithi": "Krishna Saptami",
+    "paksha": "Krishna",
+    "nakshatra": "Uttara Phalguni",
+    "masa": "Margashirsha",
+    "coming_up": [
+      {
+        "date": "2027-01-02",
+        "name": "Krishna Ekadashi"
+      }
+    ]
+  },
+  "deep_dive": null
+}
