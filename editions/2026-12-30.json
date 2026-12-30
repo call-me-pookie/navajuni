@@ -1,0 +1,137 @@
+{
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T10:32:03Z",
+ "sections": [
+  {
+   "id": "packaging",
+   "title": "Advanced packaging",
+   "stories": [
+    {
+     "headline": "Senate passes MATCH Act on China chip-tool exports (Dec 21)",
+     "summary": "The US Senate passed a bill extending export controls to thermocompression and hybrid bonders, TSV tools and immersion DUV systems. Chinese suppliers made under 5% of key HBM equipment as of December 2025.",
+     "source": "TrendForce",
+     "url": "https://www.trendforce.com/news/2026/12/21/news-chinas-hbm-push-faces-new-hurdles-as-u-s-senate-backs-match-act-targeting-tc-and-hybrid-bonders",
+     "why": "Hybrid and thermocompression bonders are now a policy target, which could reshape tool supply and lead times for stacked-die packaging."
+    },
+    {
+     "headline": "UMC and Silicon Box team up on panel-level packaging (Dec 16)",
+     "summary": "The two firms showed Silicon Box's panel-scale interposer working with UMC silicon bridges and deep trench capacitors, as an alternative to wafer interposers. It is reportedly ready to ramp in Singapore.",
+     "source": "Evertiq",
+     "url": "https://evertiq.com/design/2026-12-16-umc-and-silicon-box-team-up-on-panel-level-packaging-for-ai-chips",
+     "why": "Panel-level processing is the same format glass-core substrates need, so a ramping panel line helps build that supply chain."
+    }
+   ]
+  },
+  {
+   "id": "chips",
+   "title": "Semiconductor industry",
+   "stories": [
+    {
+     "headline": "Tougher US chip curbs on China become law without Trump's signature",
+     "summary": "The Export Controls Modernization Act bans Blackwell chip sales to China and requires location verification on shipments. It becomes law January 1, and China has vowed to retaliate.",
+     "source": "CNBC",
+     "url": "https://cnbc.com/2026/12/29/chip-export-bill-us-china.html"
+    }
+   ]
+  },
+  {
+   "id": "visa",
+   "title": "Immigration & visa",
+   "stories": [
+    {
+     "headline": "2026 recap: H-1B weighted lottery, fee fights and wage rules",
+     "summary": "The H-1B lottery now favors higher wages, and the $100,000 fee on new petitions remains blocked by courts. Infosys cut registrations about 91% and TCS about 95%.",
+     "source": "American Bazaar",
+     "url": "https://americanbazaaronline.com/2026/12/28/h-1b-in-2026-every-major-immigration-change-that-affected-indians-495526/"
+    },
+    {
+     "headline": "Labor Department raises prevailing wage levels for H-1B and green cards (Dec 10)",
+     "summary": "The final rule moves the lowest wage level from the 17th to the 34th percentile and the top level from the 67th to the 88th. It takes effect 60 days after Federal Register publication.",
+     "source": "NEP York",
+     "url": "https://nepyork.com/2026/12/10/u-s-labor-department-finalizes-major-wage-increase-for-h-1b-and-green-card-programs/"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "US & world",
+   "stories": [
+    {
+     "headline": "UN chief condemns US strikes on Cuba",
+     "summary": "Guterres said the strikes on Havana military sites violated international law and urged talks. Trump said he was not aware of such allegations.",
+     "source": "US News (Reuters)",
+     "url": "https://www.usnews.com/news/world/articles/2026-12-28/un-chief-guterres-condemns-us-strikes-on-cuba-calls-for-de-escalation"
+    }
+   ]
+  },
+  {
+   "id": "india",
+   "title": "India: politics & policy",
+   "right": [
+    {
+     "headline": "Hasina reaches Petrapole border in first public appearance in 28 months",
+     "summary": "Organiser reports the former Bangladesh PM arrived amid heavy security and Awami League gatherings, rejecting her in-absentia death sentence as political.",
+     "source": "Organiser",
+     "url": "https://organiser.org/2026/12/28/435041/international/bangladesh-sheikh-hasina-arrives-at-petrapole-border-makes-first-public-appearance-in-28-months/"
+    }
+   ],
+   "left": [
+    {
+     "headline": "After Hasina's border appearance, where do India-Bangladesh ties go?",
+     "summary": "The Wire asks what her appearance at the Petrapole crossing means for relations with Dhaka.",
+     "source": "The Wire",
+     "url": "https://thewire.in/south-asia/after-hasinas-border-appearance-where-do-india-bangladesh-ties-go"
+    },
+    {
+     "headline": "What difference would extradition have made for Hasina?",
+     "summary": "The Wire examines the diplomatic questions around Hasina's border return and the extradition issue.",
+     "source": "The Wire",
+     "url": "https://thewire.in/diplomacy/sheikh-hasinas-homecoming-what-difference-does-extradition-make"
+    }
+   ]
+  },
+  {
+   "id": "mumbai",
+   "title": "Mumbai",
+   "stories": [
+    {
+     "headline": "Mumbai Police decode Gen Z slang used as drug codewords",
+     "summary": "Police are studying slang terms used to sell drugs ahead of New Year's Eve parties.",
+     "source": "Free Press Journal",
+     "url": "https://www.freepressjournal.in/mumbai/delulu-for-lsd-pookie-for-heroin-mumbai-police-decode-gen-z-slang-used-as-drug-codewords-ahead-of-new-years-eve-parties"
+    },
+    {
+     "headline": "Bullet train BKC station takes shape above ground",
+     "summary": "The Mumbai-Ahmedabad bullet train station at BKC is rising above ground as underground work enters an advanced stage.",
+     "source": "Free Press Journal",
+     "url": "https://www.freepressjournal.in/mumbai/mumbai-ahmedabad-bullet-train-project-bkc-station-takes-shape-above-ground-as-underground-construction-enters-advanced-stage"
+    },
+    {
+     "headline": "Nalasopara society clash over Marathi language row",
+     "summary": "A video shows two groups of women clashing in a Nalasopara housing society in a Marathi versus non-Marathi dispute.",
+     "source": "Free Press Journal",
+     "url": "https://www.freepressjournal.in/mumbai/nalasopara-society-turns-into-battleground-as-marathi-non-marathi-row-sparks-clash-between-women-video-surfaces"
+    },
+    {
+     "headline": "BJP seeks apology from Sanjay Raut over Sambhaji remark",
+     "summary": "BJP demanded an apology after Sena (UBT) MP Sanjay Raut's remark about Chhatrapati Sambhaji drew backlash.",
+     "source": "Free Press Journal",
+     "url": "https://www.freepressjournal.in/mumbai/sanjay-rauts-gaddar-remark-on-chhatrapati-sambhaji-draws-backlash-bjp-demands-apology"
+    }
+   ]
+  }
+ ],
+ "panchang": {
+  "tithi": "Krishna Ashtami",
+  "paksha": "Krishna",
+  "nakshatra": "Hasta",
+  "masa": "Margashirsha",
+  "coming_up": [
+   {
+    "date": "2027-01-02",
+    "name": "Krishna Ekadashi"
+   }
+  ]
+ },
+ "deep_dive": null
+}
