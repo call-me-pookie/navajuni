@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T10:33:30Z",
+  "sections": [
+    {
+      "id": "packaging",
+      "title": "Advanced packaging",
+      "stories": [
+        {
+          "headline": "Broadcom's next AI chip packages may draw 3,000 watts",
+          "summary": "Tom's Hardware reports Broadcom's upcoming AI processors could pack about 6,000 square mm of stacked silicon and 12 HBM memory stacks, needing new liquid-jet cooling to handle hotspots.",
+          "why": "Package sizes and power at this level push the case for glass cores, panel-level processing and tighter thermal design.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/liquid-cooling/broadcoms-upcoming-ai-chip-packages-to-consume-3-000w-ai-xpus-pack-6-000-mm2-of-stacked-silicon-and-12-hbm-stacks-frores-multistage-liquidjet-coldplates-step-in-to-cool-extreme-hotspots"
+        },
+        {
+          "headline": "Researchers stand DRAM dies on edge to skip TSVs",
+          "summary": "A proposal stacks 48 DRAM dies on their edges to put 336GB directly on a GPU, aiming for 84GB and 3.1 TB/s per stack at under half the energy of HBM4E.",
+          "why": "An alternative to through-silicon vias in memory stacks would change bonding, alignment and yield trade-offs for 3D integration.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/dram/researchers-stand-48-dram-dies-on-edge-aim-to-put-336gb-of-memory-directly-atop-a-gpu-rivals-hbm4e-without-tsvs-targets-84gb-and-3-1-tb-s-per-stack-at-less-than-half-the-energy"
+        },
+        {
+          "headline": "China's Innosilicon shows DRAM-on-logic chip",
+          "summary": "Innosilicon demonstrated a chip with DRAM stacked on logic, claiming 32 TB/s of bandwidth, comparable to 16 HBM4 stacks. The customer and application were not disclosed.",
+          "why": "Memory directly bonded on logic depends on fine-pitch hybrid bonding, so more suppliers means more demand for those processes.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/dram/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tb-s-of-bandwidth-matches-16-stacks-of-hbm4-mystery-client-and-application-kept-under-wraps"
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "title": "Semiconductor industry",
+      "stories": [
+        {
+          "headline": "SK hynix starts HBM4E mass production early",
+          "summary": "SK hynix began mass production of HBM4E months ahead of Samsung's reported March target, using 8-die 32GB stacks instead of 12 dies.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply"
+        },
+        {
+          "headline": "US removes memory maker CXMT from military-company list",
+          "summary": "The US dropped China's CXMT from its list of barred Chinese military companies, which lets more of its DRAM flow to federal contractors.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies"
+        },
+        {
+          "headline": "Huawei patent hints at 1.4nm-class wiring without EUV",
+          "summary": "A Huawei patent suggests a route to very fine chip interconnects using DUV scanners, though overlay limits and yields remain big open questions.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/huaweis-patent-suggests-a-sanctions-swerving-path-to-1-4nm-class-chip-interconnects-without-euv-even-dry-duv-scanners-could-theoretically-do-the-job-though-overlay-limits-and-yields-loom-large"
+        }
+      ]
+    },
+    {
+      "id": "visa",
+      "title": "Immigration & visa",
+      "stories": [
+        {
+          "headline": "How 2026 changed H-1B and green card rules",
+          "summary": "IANS year-end review: the wage-weighted H-1B lottery began Feb 27, a court set aside the $100,000 payment on some petitions, and a higher prevailing-wage rule starts Feb 9, 2027. EB-2 India cutoff moved to March 1, 2014.",
+          "source": "IANS via Ommcom News",
+          "url": "https://ommcomnews.com/india-news/year-ender-2026-changed-way-us-selected-foreign-professionals-under-h-1b-visa-programme/"
+        },
+        {
+          "headline": "US immigration in 2026: H-1B, green card curbs and more",
+          "summary": "Business Standard's year-end summary of this year's US immigration changes affecting skilled workers, including H-1B and green card restrictions.",
+          "source": "Business Standard",
+          "url": "https://www.business-standard.com/immigration/us-immigration-in-2026-h-1b-green-card-curbs-ice-crackdown-and-more-126122800604_1.html"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "US & world",
+      "stories": [
+        {
+          "headline": "US strikes Cuba: what we know",
+          "summary": "US forces hit military sites in Havana on Dec 28, with Trump saying the aim was Cuba's drone and missile programmes. Cuba cut diplomatic ties with Washington.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know"
+        },
+        {
+          "headline": "UN Security Council airs criticism of Cuba strike, takes no action",
+          "summary": "At an emergency session, members condemned the strike as a breach of international law while the US defended it. No vote or measure followed.",
+          "source": "ITV News",
+          "url": "https://www.itv.com/news/2026-12-29/un-security-council-airs-condemnations-but-takes-no-action-on-cuba-strike-as-us-defends-it"
+        },
+        {
+          "headline": "Russia and Ukraine begin two-day New Year ceasefire",
+          "summary": "The truce followed heavy overnight Russian strikes on Ukrainian energy sites. Each side freed 350 prisoners and another swap is planned.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
+        },
+        {
+          "headline": "Kremlin says new Ukraine peace talks possible in January",
+          "summary": "Moscow said US envoys are working toward a new round of talks, possibly in Abu Dhabi, and that it wants a comprehensive settlement rather than a short ceasefire.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India: politics & policy",
+      "right": [
+        {
+          "headline": "Government constitutes Delimitation Commission with CEC as member",
+          "summary": "OpIndia reports the Centre notified the commission that will redraw constituencies, with the Chief Election Commissioner among its members.",
+          "source": "OpIndia",
+          "url": "https://www.opindia.com/news-updates/modi-govt-constitutes-delimitation-commission-cec-gyanesh-kumar-part-of-the-panel-to-redraw-indias-constituencies-details/"
+        }
+      ],
+      "left": [
+        {
+          "headline": "Centre sets up Delimitation Commission with poll chief as member",
+          "summary": "Scroll reports the commission was set up with Chief Election Commissioner Gyanesh Kumar as a member.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1098114/centre-sets-up-delimitation-commission-with-poll-chief-gyanesh-kumar-as-member"
+        },
+        {
+          "headline": "Opposition says Delimitation Commission appointments inspire no confidence",
+          "summary": "Scroll reports opposition leaders questioning the commission's impartiality over its membership.",
+          "source": "Scroll.in",
+          "url": "https://scroll.in/latest/1098118/delimitation-commission-appointments-inspire-no-confidence-of-impartiality-says-opposition"
+        },
+        {
+          "headline": "Lok Sabha record confirms nine MPs cross-voted on delimitation bill",
+          "summary": "The Wire says official records show nine opposition-aligned or independent MPs backed the amendment, which passed 363 votes against 354 needed.",
+          "source": "The Wire",
+          "url": "https://m.thewire.in/article/politics/official-lok-sabha-record-confirms-nine-mps-cross-voted-on-delimitation-bill"
+        },
+        {
+          "headline": "Govt tells Lok Sabha it will not revive Old Pension Scheme",
+          "summary": "The Wire reports a written reply citing fiscal cost, and that NPS deposits cannot be refunded to states under current law.",
+          "source": "The Wire",
+          "url": "https://m.thewire.in/article/government/no-proposal-to-revive-the-old-pension-scheme-govt-informs-lok-sabha"
+        }
+      ]
+    },
+    {
+      "id": "mumbai",
+      "title": "Mumbai",
+      "stories": [
+        {
+          "headline": "Mumbai property registrations hit 14-year high in 2026",
+          "summary": "Registrations reached 1.58 lakh in 2026, with revenue collection at a record Rs 14,035 crore.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-property-registrations-hit-14-year-high-at-158-lakh-in-2026-revenue-collections-touch-record-14035-crore"
+        },
+        {
+          "headline": "Mumbai has 12 BEST buses per lakh people against benchmark of 60",
+          "summary": "The city faces a shortfall of over 11,000 buses against the national benchmark, FPJ reports.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-public-transport-crisis-city-has-just-12-buses-per-lakh-population-against-national-benchmark-of-60-faces-shortfall-of-over-11000-buses"
+        },
+        {
+          "headline": "Kasara line to get 15-coach locals from January 1",
+          "summary": "Central Railway is adding eight services on the Kasara route using longer 15-coach trains.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-local-train-update-kasara-route-to-get-15-coach-locals-from-january-1-central-railway-adds-8-services"
+        },
+        {
+          "headline": "FDA suspends licences of 18 Mumbai food businesses",
+          "summary": "The Maharashtra FDA's continuing crackdown shut eateries including outlets in Vile Parle and Dadar.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/maharashtra-fda-continues-crackdown-in-mumbai-achija-in-vile-parle-dadars-burger-king-16-other-eateries-shut"
+        },
+        {
+          "headline": "MMRDA to prepare GIS-based plans for four growth hubs",
+          "summary": "Plans will cover Neral, Karjat, Alibaug and Poynad as part of regional development.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mmrda-to-prepare-gis-based-development-plans-for-four-growth-hubs-across-neral-karjat-alibaug-and-poynad"
+        }
+      ]
+    }
+  ],
+  "panchang": {
+    "tithi": "Krishna Navami",
+    "paksha": "Krishna",
+    "nakshatra": "Chitra",
+    "masa": "Margashirsha",
+    "coming_up": [
+      {
+        "date": "2027-01-02",
+        "name": "Krishna Ekadashi"
+      },
+      {
+        "date": "2027-01-07",
+        "name": "Amavasya"
+      }
+    ]
+  },
+  "deep_dive": null
+}
