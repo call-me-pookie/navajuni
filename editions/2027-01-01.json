@@ -1,0 +1,195 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T10:33:34Z",
+  "sections": [
+    {
+      "id": "packaging",
+      "title": "Advanced packaging",
+      "stories": [
+        {
+          "headline": "Goertek's 3 billion yuan glass substrate project gets approval",
+          "summary": "A filing shows Goertek's Foshan project passed provincial investment review. Construction is planned for 2027.",
+          "source": "TrendForce",
+          "url": "https://www.trendforce.com/news/2027/01/01/news-goerteks-rmb-3-billion-glass-substrate-project-received-approval-construction-set-for-2027/",
+          "why": "Another Chinese player moving into glass substrates adds supply-chain competition for glass cores and through-glass via processing."
+        },
+        {
+          "headline": "SK hynix reportedly eyes 2027 prototype stacking DRAM on GPU dies",
+          "summary": "SK hynix is said to target a 2027 sHBM prototype that puts DRAM directly on GPU compute dies, as Samsung and Micron also work on 3D DRAM.",
+          "source": "TrendForce",
+          "url": "https://www.trendforce.com/news/2026/12/30/news-sk-hynix-reportedly-eyes-2027-shbm-prototype-joining-samsung-and-micron-in-3d-dram-race/",
+          "why": "Direct DRAM-on-logic stacking would push hybrid bonding and thermal design well beyond today's HBM stacks."
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "title": "Semiconductor industry",
+      "stories": [
+        {
+          "headline": "Imec study: High-NA EUV allows curved wires that lift clock speed about 2.5%",
+          "summary": "A design study on a 1nm-class process finds curved interconnects made possible by High-NA EUV improve chip frequency by roughly 2.5 percent.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process"
+        },
+        {
+          "headline": "Samsung reportedly plans High-NA EUV trials in 2027 for DRAM",
+          "summary": "Samsung wants to validate High-NA EUV next year and be first to use it in DRAM mass production in 2028, to simplify complex memory manufacturing.",
+          "source": "TrendForce",
+          "url": "https://www.trendforce.com/news/2026/12/31/news-samsung-reportedly-plans-high-na-euv-validation-in-2027-targets-industry-first-dram-mass-production-in-2028/"
+        },
+        {
+          "headline": "SK hynix reportedly orders 6.53 billion euros of ASML DUV tools",
+          "summary": "The order runs through 2028 to support memory expansion and pushes ASML's 2026 orders from SK hynix-related demand past 13 billion euros.",
+          "source": "TrendForce",
+          "url": "https://www.trendforce.com/news/2026/12/31/news-sk-hynix-reportedly-orders-e6-53b-in-duv-tools-through-2028-pushing-2026-asml-orders-past-e13b/"
+        },
+        {
+          "headline": "Whistleblower says Supermicro CEO knew of bribes in AI GPU smuggling",
+          "summary": "A whistleblower alleges the company's CEO knew about bribes tied to an AI GPU smuggling scheme. The claims are allegations, not findings.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/policy/whistleblower-claims-supermicro-ceo-knew-about-bribes-in-ai-gpu-smuggling-scheme-nvidia-inspector-allegedly-paid-off-while-middlemen-offered-colleagues-up-to-usd100-000-to-look-the-other-way-as-illicit-sales-continued-for-years"
+        }
+      ]
+    },
+    {
+      "id": "visa",
+      "title": "Immigration & visa",
+      "stories": [
+        {
+          "headline": "Administration keeps Temporary Protected Status for Ukraine",
+          "summary": "Ukrainians keep TPS legal status even as the US ends it for 15 other countries, which Al Jazeera calls a rare move.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine"
+        },
+        {
+          "headline": "USCIS: San Jose tech CEO pleads guilty to visa fraud and PPP fraud",
+          "summary": "USCIS reports the company CEO pleaded guilty to visa fraud and pandemic-loan fraud charges, part of ongoing employer-fraud enforcement.",
+          "source": "USCIS",
+          "url": "https://www.uscis.gov/newsroom/news-releases/ceo-of-san-jose-technology-company-pleads-guilty-to-visa-fraud-and-ppp-fraud-charges"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "US & world",
+      "stories": [
+        {
+          "headline": "Two tankers hit mines in Hormuz; Tehran to host regional talks",
+          "summary": "Iran's navy says two oil tankers exploded after hitting sea mines. Tehran plans to host six-nation talks while the US weighs strikes.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
+        },
+        {
+          "headline": "US raises tariffs on Canadian autos from 25 to 35 percent",
+          "summary": "Washington is increasing tariffs on vehicles from Canada, effective at the start of the year.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent"
+        },
+        {
+          "headline": "Trump names EPA chief Lee Zeldin acting US ambassador to the UN",
+          "summary": "Zeldin will serve as the acting US envoy to the United Nations.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations"
+        },
+        {
+          "headline": "Trump signs law targeting Chinese vehicle technology",
+          "summary": "The law tightens limits on foreign involvement in the US auto industry over security fears. Beijing has criticised it.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears"
+        },
+        {
+          "headline": "Pakistan says 23 soldiers and 45 fighters killed in two provinces",
+          "summary": "Officials report deaths on both sides in clashes across two Balochistan districts.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India: politics & policy",
+      "right": [
+        {
+          "headline": "Centre sets up Delimitation Commission with two-year mandate",
+          "summary": "Retired Supreme Court judge Satish Chandra Sharma chairs the panel that will redraw Lok Sabha and Assembly seats. The CEC and state election commissioners are ex-officio members.",
+          "source": "Swarajya",
+          "url": "https://swarajyamag.com/politics/centre-constitutes-delimitation-commission-with-two-year-mandate-to-redraw-lok-sabha-and-assembly-constituencies"
+        },
+        {
+          "headline": "OpIndia: CEC's seat on delimitation panel is legal, with precedent since 1952",
+          "summary": "OpIndia argues Congress's outrage ignores that serving chief election commissioners sat on earlier delimitation commissions.",
+          "source": "OpIndia",
+          "url": "https://www.opindia.com/2026/12/congress-outrage-delimitation-commission-notified-cec-gyanesh-kumar-exposed/"
+        }
+      ],
+      "left": [
+        {
+          "headline": "Opposition calls delimitation panel a 'pre-cooked' exercise",
+          "summary": "After the government named the panel, opposition parties questioned including the CEC and a former judge. Rahul Gandhi alleged the report is already prepared.",
+          "source": "The Wire",
+          "url": "https://m.thewire.in/article/politics/pre-cooked-exercise-opposition-on-delimitation-panel/amp"
+        },
+        {
+          "headline": "Haryana Governor Ashim Ghosh abruptly removed from office",
+          "summary": "The Wire reports the President ordered him to leave immediately, with no reason given. Punjab's governor takes over Haryana duties.",
+          "source": "The Wire",
+          "url": "https://m.thewire.in/article/politics/haryana-governor-ashim-ghosh-abruptly-removed-from-office/amp"
+        }
+      ]
+    },
+    {
+      "id": "mumbai",
+      "title": "Mumbai",
+      "stories": [
+        {
+          "headline": "Sahara Star New Year party cancelled after 3,000 tickets sold for 1,000 capacity",
+          "summary": "A Mumbai hotel's New Year event was cancelled after the organiser oversold tickets, leaving attendees angry.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbais-sahara-star-new-year-party-was-cancelled-after-organiser-sold-3000-tickets-for-1000-capacity-venue"
+        },
+        {
+          "headline": "Mumbai traffic police book 246 drunk-driving cases on New Year's Eve",
+          "summary": "Police also logged over 3,000 helmet violations during the New Year's Eve crackdown.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-traffic-police-crack-down-on-violations-on-nye-246-drunken-driving-cases-over-3k-riding-without-helmet"
+        },
+        {
+          "headline": "Mumbai had 246 days of good or satisfactory air in 2026",
+          "summary": "That is the highest count in four years.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-recorded-246-days-of-good-or-satisfactory-air-in-2026-highest-in-past-four-years"
+        },
+        {
+          "headline": "Maharashtra added about 69 lakh vehicles in 2026; Mumbai tops 55 lakh",
+          "summary": "Rising registrations are putting pressure on the city's roads.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/maharashtra-adds-nearly-69-lakh-vehicles-in-2026-mumbais-total-crosses-55-lakh-as-rising-registrations-put-pressure-on-roads"
+        },
+        {
+          "headline": "Sharad Pawar admitted to Breach Candy Hospital again",
+          "summary": "It is his fourth hospitalisation since November.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/sharad-pawar-admitted-to-mumbais-breach-candy-hospital-fourth-hospitalisation-since-november"
+        }
+      ]
+    }
+  ],
+  "panchang": {
+    "tithi": "Krishna Dashami",
+    "paksha": "Krishna",
+    "nakshatra": "Swati",
+    "masa": "Margashirsha",
+    "coming_up": [
+      {
+        "date": "2027-01-02",
+        "name": "Krishna Ekadashi"
+      },
+      {
+        "date": "2027-01-07",
+        "name": "Amavasya"
+      }
+    ]
+  },
+  "deep_dive": null
+}
