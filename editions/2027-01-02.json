@@ -1,0 +1,204 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T10:32:41Z",
+  "sections": [
+    {
+      "id": "packaging",
+      "title": "Advanced packaging",
+      "stories": [
+        {
+          "headline": "Amkor opens large AI chip test plant in South Korea",
+          "summary": "Amkor opened a 46,200 square metre test facility in Songdo for wafer probing and final test of AI and high-performance chips. Packaging itself stays at its Gwangju site.",
+          "source": "SemiEngineering",
+          "url": "https://semiengineering.com/chip-industry-two-weeks-in-review/",
+          "why": "Test capacity next to packaging lines is needed as larger multi-chip packages make known-good-die and final test a bottleneck."
+        },
+        {
+          "headline": "ChipMOS secures $729M loan to expand packaging and test",
+          "summary": "The Taiwanese packaging and test firm signed a seven-year NT$24 billion credit facility, oversubscribed by banks, for equipment and capacity expansion driven by AI memory demand.",
+          "source": "Pulse 2.0",
+          "url": "https://pulse2.com/chipmos-secures-nt24-0-billion-729-million-seven-year-syndicated-credit-facility/",
+          "why": "Shows outsourced packaging and test houses are still spending heavily to absorb HBM and AI chip assembly demand."
+        },
+        {
+          "headline": "Chinese firm shows DRAM stacked directly on logic chip",
+          "summary": "Innosilicon demonstrated a shipping DRAM-on-logic chip with 32 TB/s of bandwidth, which it says matches 16 stacks of HBM4. The customer was not named.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/dram/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tb-s-of-bandwidth-matches-16-stacks-of-hbm4-mystery-client-and-application-kept-under-wraps",
+          "why": "Direct memory-on-logic stacking depends on fine-pitch 3D bonding, a sign of where hybrid bonding demand is heading."
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "title": "Semiconductor industry",
+      "stories": [
+        {
+          "headline": "Chip stocks fall as US export curbs tighten",
+          "summary": "Semiconductor shares ended 2026 lower, with Nvidia down for the year amid tighter US rules on chip equipment and AI chips for China, a Singapore chip-diversion probe and reports of order cancellations.",
+          "source": "Motley Fool",
+          "url": "https://fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout"
+        },
+        {
+          "headline": "imec, Samsung and ASML show curved chip interconnects",
+          "summary": "A study using High-NA EUV lithography showed curved wiring routes that gave an early 2.5 percent frequency gain on a 1nm-class process.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process"
+        },
+        {
+          "headline": "Penang chip sector looks to higher-value work in 2027",
+          "summary": "Malaysia's Penang reported RM23.3 billion of approved manufacturing investment in the first nine months of 2026 and is aiming for higher-value chip activity next year.",
+          "source": "Malay Mail",
+          "url": "https://malaymail.com/news/money/2026/12/31/penangs-semiconductor-industry-rides-ai-wave-in-2026-eyes-higher-value-growth-in-2027/249097"
+        }
+      ]
+    },
+    {
+      "id": "visa",
+      "title": "Immigration & visa",
+      "stories": [
+        {
+          "headline": "Higher H-1B and green card wage levels start Feb 9",
+          "summary": "A Labor Department final rule raises prevailing wage levels for H-1B and PERM filings from February 9, 2027. Level I moves from the 17th to the 34th percentile. Employers are urged to review compliance now.",
+          "source": "NEP York",
+          "url": "https://nepyork.com/2027/01/01/employers-urged-to-review-h-1b-and-l-1-visa-compliance-ahead-of-2027-wage-increases/"
+        },
+        {
+          "headline": "Dutch skilled-migrant salary thresholds rise from Jan 1",
+          "summary": "For 2027 the highly skilled migrant threshold for age 30 and over is EUR 6,168 a month, up from EUR 5,942. The EU Blue Card threshold also rises.",
+          "source": "IamExpat",
+          "url": "https://www.iamexpat.nl/expat-info/dutch-news/the-netherlands-2027-salary-requirements-highly-skilled-migrants"
+        },
+        {
+          "headline": "Where F-1, OPT and H-1B rule changes stand",
+          "summary": "A December tracker says the proposed OPT and H-1B fees remain proposals, and the $100,000 H-1B payment is vacated and not being collected while appeals continue.",
+          "source": "TrackMyOPT",
+          "url": "https://www.trackmyopt.com/blog/f1-opt-h1b-rule-changes-status-tracker"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "US & world",
+      "stories": [
+        {
+          "headline": "US and Israel attack Iran again",
+          "summary": "Fresh coordinated strikes hit cities across Iran and Iran answered with missiles. Trump told the New York Times he believed the strikes killed Iran's supreme leader, which is unconfirmed.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+        },
+        {
+          "headline": "Iran hits Gulf states after new US-Israeli strikes",
+          "summary": "Alerts were issued in Gulf countries as the Revolutionary Guards said they targeted US bases and radar sites. Jordan said it shot down seven ballistic missiles.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes"
+        },
+        {
+          "headline": "What happens next after renewed Iran strikes",
+          "summary": "Al Jazeera looks at how the fighting could develop after the April ceasefire collapsed, with the Strait of Hormuz closed and a US naval blockade in place.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next"
+        },
+        {
+          "headline": "Senior Iranian adviser Saeed Jalili reported dead",
+          "summary": "Press TV said Jalili was killed with his family in the strikes. Al Jazeera profiles the veteran official; other leadership deaths are not confirmed.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India: politics & policy",
+      "right": [
+        {
+          "headline": "US-Israel resume strikes on Iran, Swarajya reports",
+          "summary": "Swarajya describes large-scale strikes on Iranian military targets and Iranian missile and drone retaliation, with Israel declaring a state of emergency.",
+          "source": "Swarajya",
+          "url": "https://swarajyamag.com/world/us-israel-resume-military-operations-against-iran-target-senior-leadership-and-strategic-military-infrastructure"
+        },
+        {
+          "headline": "Modi to hand out 71,000 government job letters",
+          "summary": "Swarajya reports the Rozgar Mela on January 2 and about Rs 3,900 crore in employment incentives under the PM-VBRY scheme for first-time workers and employers.",
+          "source": "Swarajya",
+          "url": "https://swarajyamag.com/politics/pm-modi-to-distribute-over-71000-government-job-appointment-letters-release-rs-3900-crore-in-job-incentives-on-2-january"
+        },
+        {
+          "headline": "Five water disputes resolved in 2026, OpIndia says",
+          "summary": "OpIndia credits the Modi government with brokering agreements on five long-running inter-state water disputes, including the Mahanadi and Yamuna.",
+          "source": "OpIndia",
+          "url": "https://www.opindia.com/2027/01/from-mahanadi-to-yamuna-how-modi-government-helped-resolve-5-long-standing-water-disputes-in-2026/"
+        },
+        {
+          "headline": "OpIndia faults National Herald minority-attacks report",
+          "summary": "OpIndia argues the National Herald's 2026 tally of attacks on minorities leaves out attacks on Hindus.",
+          "source": "OpIndia",
+          "url": "https://www.opindia.com/2027/01/national-herald-minority-attacks-report-omits-hindu-suffering/"
+        }
+      ],
+      "left": [
+        {
+          "headline": "Modi 'deeply concerned' on Iran but does not criticise strikes",
+          "summary": "The Wire notes Modi urged restraint without naming the US or Israel, and that debris from Iranian missile interceptions killed an Indian national in Dubai.",
+          "source": "The Wire",
+          "url": "https://m.thewire.in/article/diplomacy/us-israel-attack-on-iran-modi-says-deeply-concerned"
+        },
+        {
+          "headline": "UP asks neighbouring states to help check duplicate voters",
+          "summary": "The Wire reports the UP election office sought help in about 30 border districts, while opposition parties allege over 80 lakh duplicate voters before the 2027 polls.",
+          "source": "The Wire",
+          "url": "https://m.thewire.in/article/politics/ahead-of-2027-polls-up-seeks-neighbours-help-on-duplicate-voters-as-roll-scrutiny-grows"
+        },
+        {
+          "headline": "Gurez avalanche toll reaches 72 as 13 more die",
+          "summary": "The Wire reports a fresh avalanche in Kashmir's Gurez valley killed at least 13 people, taking the regional toll to 72.",
+          "source": "The Wire",
+          "url": "https://m.thewire.in/article/environment/thirteen-killed-in-fresh-kashmir-avalanche-as-gurez-toll-hits-72"
+        }
+      ]
+    },
+    {
+      "id": "mumbai",
+      "title": "Mumbai",
+      "stories": [
+        {
+          "headline": "Mumbai had 246 good-air days in 2026, a four-year high",
+          "summary": "The BMC says dust control at construction sites helped, up from 185 good or satisfactory days in 2023. Navy Nagar in Colaba had the most days with AQI above 200.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-recorded-246-days-of-good-or-satisfactory-air-in-2026-highest-in-past-four-years"
+        },
+        {
+          "headline": "Minister seeks inquiry into August Kranti Maidan renovation",
+          "summary": "Mangal Prabhat Lodha wrote to BMC Commissioner Ashwini Bhide alleging poor-quality work, leaking ponds and damaged walking tracks, and asked for action.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/maharashtra-minister-mangal-prabhat-lodha-seeks-inquiry-into-august-kranti-maidan-renovation-over-alleged-substandard-work"
+        },
+        {
+          "headline": "Mumbai smog: AQI 169 at Bandra Reclamation",
+          "summary": "Thick smog cut visibility at Bandra Reclamation on January 2, with a maximum temperature of about 32 C forecast.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-weather-update-city-to-record-32c-maximum-temperature-today-thick-smog-blankets-bandra-reclamation-as-aqi-hits-169-mumbai-news"
+        },
+        {
+          "headline": "Mumbai railway year-end review: longer locals, bullet train progress",
+          "summary": "FPJ reviews 2026 on Mumbai rail, including longer local trains, faster express services and bullet train milestones.",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-railway-year-end-review-2026-longer-local-trains-faster-express-services-and-major-bullet-train-milestones"
+        }
+      ]
+    }
+  ],
+  "panchang": {
+    "tithi": "Krishna Ekadashi",
+    "paksha": "Krishna",
+    "nakshatra": "Swati",
+    "masa": "Margashirsha",
+    "coming_up": [
+      {
+        "date": "2027-01-07",
+        "name": "Amavasya"
+      }
+    ]
+  },
+  "deep_dive": null
+}
